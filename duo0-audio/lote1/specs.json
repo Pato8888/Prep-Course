@@ -1,0 +1,476 @@
+[
+ {
+  "slug": "01-hermano",
+  "music": "jugueton.mp3",
+  "closer": [
+   "senalando.mp4",
+   0
+  ],
+  "hook": [
+   [
+    "Hermano,",
+    "EB80"
+   ],
+   [
+    "podés evitarte pelear",
+    "B56"
+   ],
+   [
+    "con tu mujer por $31.000",
+    "B56"
+   ]
+  ],
+  "mid": [
+   [
+    "vienen dos",
+    "EB68"
+   ]
+  ],
+  "mid_emoji": "✨",
+  "remate": [
+   [
+    "Ella va a decir",
+    "EB68"
+   ],
+   [
+    "que fue idea suya.",
+    "EB68"
+   ],
+   [
+    "Dejala.",
+    "B56"
+   ]
+  ],
+  "shots": [
+   [
+    "V",
+    "8772.mov",
+    2.0,
+    1.5
+   ],
+   [
+    "V",
+    "8799.mov",
+    68.0,
+    1.5
+   ],
+   [
+    "V",
+    "8809.mov",
+    18.0,
+    1.5
+   ],
+   [
+    "V",
+    "8795.mov",
+    2.5,
+    1.5
+   ]
+  ]
+ },
+ {
+  "slug": "02-ma",
+  "music": "picaro.mp3",
+  "closer": [
+   "cocina.mp4",
+   0
+  ],
+  "hook": [
+   [
+    "Ma,",
+    "EB80"
+   ],
+   [
+    "podés dejar de limpiar",
+    "B56"
+   ],
+   [
+    "los domingos por $31.000",
+    "B56"
+   ]
+  ],
+  "mid": [
+   [
+    "vienen dos",
+    "EB68"
+   ]
+  ],
+  "mid_emoji": "✨",
+  "remate": [
+   [
+    "La pieza de los chicos",
+    "EB60"
+   ],
+   [
+    "igual va a seguir así.",
+    "EB60"
+   ]
+  ],
+  "shots": [
+   [
+    "V",
+    "8783.mov",
+    4.0,
+    1.5
+   ],
+   [
+    "V",
+    "8794.mov",
+    13.0,
+    1.5
+   ],
+   [
+    "V",
+    "8795.mov",
+    6.0,
+    1.5
+   ],
+   [
+    "V",
+    "8809.mov",
+    25.0,
+    1.5
+   ]
+  ]
+ },
+ {
+  "slug": "03-amiga",
+  "music": "confesion.mp3",
+  "closer": [
+   "balcon.mp4",
+   0
+  ],
+  "hook": [
+   [
+    "Amiga,",
+    "EB80"
+   ],
+   [
+    "podés evitarte la pelea",
+    "B56"
+   ],
+   [
+    "con tu roommate",
+    "B56"
+   ],
+   [
+    "por $31.000",
+    "B56"
+   ]
+  ],
+  "mid": [
+   [
+    "vienen dos",
+    "EB68"
+   ]
+  ],
+  "mid_emoji": "✨",
+  "remate": [
+   [
+    "La pelea por la heladera",
+    "EB60"
+   ],
+   [
+    "sigue siendo de ustedes.",
+    "EB60"
+   ]
+  ],
+  "shots": [
+   [
+    "V",
+    "8773.mov",
+    0.5,
+    1.5
+   ],
+   [
+    "V",
+    "8807.mov",
+    2.0,
+    1.5
+   ],
+   [
+    "V",
+    "8794.mov",
+    26.0,
+    1.5
+   ],
+   [
+    "V",
+    "8795.mov",
+    2.5,
+    1.5
+   ]
+  ]
+ },
+ {
+  "slug": "04-reina-limpiaste",
+  "music": "jugueton.mp3",
+  "closer": [
+   "cierre.mp4",
+   0
+  ],
+  "hook": [
+   [
+    "Reina,",
+    "EB80"
+   ],
+   [
+    "podés evitarte el",
+    "B56"
+   ],
+   [
+    "\"¿y vos qué limpiaste hoy?\"",
+    "B56"
+   ],
+   [
+    "por $31.000",
+    "B56"
+   ]
+  ],
+  "mid": [
+   [
+    "vienen dos",
+    "EB68"
+   ]
+  ],
+  "mid_emoji": "✨",
+  "remate": [
+   [
+    "Él va a decir que ayudó.",
+    "EB60"
+   ],
+   [
+    "Asentí.",
+    "B56"
+   ]
+  ],
+  "shots": [
+   [
+    "V",
+    "8799.mov",
+    9.0,
+    1.5
+   ],
+   [
+    "V",
+    "8799.mov",
+    50.0,
+    1.5
+   ],
+   [
+    "V",
+    "8809.mov",
+    7.0,
+    1.5
+   ],
+   [
+    "V",
+    "8795.mov",
+    2.5,
+    1.5
+   ]
+  ]
+ },
+ {
+  "slug": "05-perro",
+  "music": "picaro.mp3",
+  "closer": [
+   "cama.mp4",
+   0
+  ],
+  "hook": [
+   [
+    "Tu perro no va a limpiar",
+    "EB60"
+   ],
+   [
+    "los pelos que deja.",
+    "EB60"
+   ],
+   [
+    "Nosotras sí.",
+    "B56"
+   ]
+  ],
+  "mid": [
+   [
+    "1 hora · 2 personas",
+    "EB60"
+   ],
+   [
+    "$31.000",
+    "EB68"
+   ]
+  ],
+  "remate": [
+   [
+    "Igual sigue siendo",
+    "EB60"
+   ],
+   [
+    "el mejor de la casa.",
+    "EB60"
+   ]
+  ],
+  "shots": [
+   [
+    "V",
+    "8809.mov",
+    7.0,
+    1.5
+   ],
+   [
+    "V",
+    "8809.mov",
+    12.0,
+    1.5
+   ],
+   [
+    "V",
+    "8772.mov",
+    8.0,
+    1.5
+   ],
+   [
+    "V",
+    "8783.mov",
+    11.5,
+    1.5
+   ]
+  ],
+  "y_remate": 380
+ },
+ {
+  "slug": "06-homeoffice",
+  "music": "confesion.mp3",
+  "closer": [
+   "cocina.mp4",
+   2.0
+  ],
+  "hook": [
+   [
+    "Trabajás desde casa",
+    "EB60"
+   ],
+   [
+    "y la casa te trabaja",
+    "B56"
+   ],
+   [
+    "a vos.",
+    "B56"
+   ]
+  ],
+  "mid": [
+   [
+    "1 hora · 2 personas",
+    "EB60"
+   ],
+   [
+    "$31.000",
+    "EB68"
+   ]
+  ],
+  "remate": [
+   [
+    "La reunión de las 10",
+    "EB60"
+   ],
+   [
+    "te la seguís bancando vos.",
+    "B56"
+   ]
+  ],
+  "shots": [
+   [
+    "V",
+    "8783.mov",
+    4.0,
+    1.5
+   ],
+   [
+    "V",
+    "8807.mov",
+    4.0,
+    1.5
+   ],
+   [
+    "V",
+    "8794.mov",
+    13.0,
+    1.5
+   ],
+   [
+    "V",
+    "8795.mov",
+    6.0,
+    1.5
+   ]
+  ]
+ },
+ {
+  "slug": "07-diciembre",
+  "music": "diciembre.mp3",
+  "closer": [
+   "balcon.mp4",
+   2.0
+  ],
+  "hook": [
+   [
+    "Diciembre:",
+    "EB80"
+   ],
+   [
+    "14 juntadas",
+    "B56"
+   ],
+   [
+    "y una sola casa",
+    "B56"
+   ]
+  ],
+  "mid": [
+   [
+    "vienen dos",
+    "EB68"
+   ]
+  ],
+  "mid_emoji": "✨",
+  "remate": [
+   [
+    "El tupper de tu tía",
+    "EB60"
+   ],
+   [
+    "no lo devolvemos.",
+    "EB60"
+   ]
+  ],
+  "shots": [
+   [
+    "V2",
+    "SF03.mov",
+    23.0,
+    1.5
+   ],
+   [
+    "V2",
+    "SF03.mov",
+    21.0,
+    1.5
+   ],
+   [
+    "V",
+    "8795.mov",
+    2.5,
+    1.5
+   ],
+   [
+    "V",
+    "8809.mov",
+    25.0,
+    1.5
+   ]
+  ]
+ }
+]
