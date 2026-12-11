@@ -12,5 +12,5 @@
 ## Herramientas de este entorno
 - Voz en off: ElevenLabs (clave guardada en el entorno), voz Argie `arMlPrYpUo1XH5F2zM6R`.
 - Clips con IA: Higgsfield API (Kling, image-to-video) solo a partir de fotos reales del equipo.
-- Publicar: Supermetrics (Instagram @_duo0) como Reel de prueba, siempre con mi aprobación del video y del caption antes.
+- Publicar: conector propio `ig-clientes-mcp` (repo Pato8888/ig-clientes-mcp, Netlify), dirección `/pub/<PUBLISH_SECRET>` (la clave está en las variables de Netlify). Herramientas: publish_quota, create_reel (trial auto = Reel de prueba con pase automático), publish_reel, list_comments, reply_comment. Solo cuentas de PUBLISH_ACCOUNTS (hoy _duo0). El video tiene que estar en un link https público. Siempre con mi aprobación del video y del caption antes, y espaciando los Reels de prueba ~1,5 h.
 - Si este entorno se reinicia, puede hacer falta reinstalar whisper.cpp, yt-dlp y el modelo (ver historial de la sesión).
