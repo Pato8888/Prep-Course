@@ -1,8 +1,8 @@
-# Uso: python3 -I publicar.py <slug>  -> sube el video, crea el Reel de prueba y lo publica.
+# Uso: python3 -I publicar.py <slug> [cola.json]  -> sube el video, crea el Reel de prueba y lo publica.
 # La clave del conector se lee de un archivo fuera del repo (nunca va a GitHub).
 import json,subprocess,sys,time,os
 KEYFILE='/tmp/claude-0/pubsecret.txt'
-Q='/home/user/Prep-Course/duo0-audio/lote1/cola.json'; LOG='/home/user/Prep-Course/duo0-audio/lote1/publicados.json'
+Q=sys.argv[2] if len(sys.argv)>2 else '/home/user/Prep-Course/duo0-audio/lote1/cola.json'; LOG=os.path.join(os.path.dirname(os.path.abspath(Q)),'publicados.json')
 URL='https://ig-clientes-mcp.netlify.app/pub/'+open(KEYFILE).read().strip()
 item=next(x for x in json.load(open(Q)) if x['slug']==sys.argv[1])
 log=json.load(open(LOG)) if os.path.exists(LOG) else {}

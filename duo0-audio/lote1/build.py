@@ -24,7 +24,7 @@ def card(path, lines, y, emoji=None):
     im.save(path); return path
 def src(s): return {'V':V,'V2':V2,'HF':HF}[s[0]]+s[1]
 def build(spec):
-    T=f"/tmp/claude-0/lote1/{spec['slug']}/"; os.makedirs(T,exist_ok=True)
+    T=f"/tmp/claude-0/{spec.get('prefix','L1')}/{spec['slug']}/"; os.makedirs(T,exist_ok=True)
     shots=spec['shots']+[('HF',spec['closer'][0],spec['closer'][1],3.0)]
     parts=[]
     for i,(k,f,ss,d) in enumerate(shots):
@@ -47,7 +47,7 @@ def build(spec):
     m=subprocess.run(['ffmpeg','-nostats','-i',tmp,'-af','loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json','-f','null','-'],capture_output=True,text=True).stderr
     d=json.loads(m[m.rindex('{'):m.rindex('}')+1])
     P=f"measured_I={d['input_i']}:measured_TP={d['input_tp']}:measured_LRA={d['input_lra']}:measured_thresh={d['input_thresh']}:offset={d['target_offset']}"
-    out=OUTD+f"duo0-L1-{spec['slug']}.mp4"
+    out=OUTD+f"duo0-{spec.get('prefix','L1')}-{spec['slug']}.mp4"
     run(['ffmpeg','-v','error','-y','-i',tmp,'-c:v','copy','-af',f'loudnorm=I=-14:TP=-1.5:LRA=11:{P}:linear=true','-c:a','aac','-b:a','192k','-ar','48000','-movflags','+faststart',out])
     for t in (1.5,4.5,END-1.5):
         run(['ffmpeg','-v','error','-y','-ss',str(t),'-i',out,'-frames:v','1','-vf','scale=180:-2',f'{T}k{t}.png'])
