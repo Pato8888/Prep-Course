@@ -9,3 +9,4 @@
 | 2026-12-11 09:00 | L1-01 "Hermano" (meme, variante Reina) | "Hermano, podés evitarte pelear con tu mujer por $31.000" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DgzrmxnuWNI/ | 18363110164169724 |
 | 2026-12-11 10:30 | L1-05 "Perro" (meme, otro escenario) | "Tu perro no va a limpiar los pelos que deja. Nosotras sí." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dgz10bIhNz8/ | 18120941240593994 |
 | 2026-12-11 12:00 | L1-08 Franquicia (testimonio real) | Vanesa y Claudia Marcela: "Hay semanas que ganamos $400.000" (con contexto) | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dg0AJfIS-if/ | 18214751749367344 |
+| 2026-12-11 13:30 | L1-02 "Ma" (meme, variante Reina) | "Ma, podés dejar de limpiar los domingos por $31.000" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dg0KaPsRvl-/ | 18164312125501795 |
