@@ -10,3 +10,4 @@
 | 2026-12-11 10:30 | L1-05 "Perro" (meme, otro escenario) | "Tu perro no va a limpiar los pelos que deja. Nosotras sí." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dgz10bIhNz8/ | 18120941240593994 |
 | 2026-12-11 12:00 | L1-08 Franquicia (testimonio real) | Vanesa y Claudia Marcela: "Hay semanas que ganamos $400.000" (con contexto) | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dg0AJfIS-if/ | 18214751749367344 |
 | 2026-12-11 13:30 | L1-02 "Ma" (meme, variante Reina) | "Ma, podés dejar de limpiar los domingos por $31.000" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dg0KaPsRvl-/ | 18164312125501795 |
+| 2026-12-11 15:00 | L1-04 "Reina, ¿y vos qué limpiaste hoy?" (variante Reina) | "Reina, podés evitarte el '¿y vos qué limpiaste hoy?' por $31.000" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dg0UzjRwAuE/ | 18382066021214832 |
