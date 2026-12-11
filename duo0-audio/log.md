@@ -6,3 +6,4 @@
 | 2026-11-18 | Reel 2 "Reina" (meme, solo música) | "Reina, podés evitarte pelear con tu marido por $31.000" (humor + precio) | Reel de prueba, pasa solo si rinde · clave PAZ en caption | https://www.instagram.com/reel/Df3O16TFeDk/ | 18181263253443889 |
 | 2026-11-18 | Reel 3 "Suegra" (meme, solo música) | "POV: tu suegra avisó que viene el domingo" | Reel de prueba, pasa solo si rinde · clave SUEGRA en caption | https://www.instagram.com/reel/Df3QJHJCTwE/ | 18121280192103054 |
 | 2026-11-18 | Reel 4 "Confesión" (meme, solo música) | "Nadie lo admite, pero todos limpiamos antes de que llegue la que limpia" | Reel de prueba, pasa solo si rinde · clave CONFESIÓN en caption | https://www.instagram.com/reel/Df3Q2-SHF64/ | 18108370727357450 |
+| 2026-12-11 09:00 | L1-01 "Hermano" (meme, variante Reina) | "Hermano, podés evitarte pelear con tu mujer por $31.000" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DgzrmxnuWNI/ | 18363110164169724 |
