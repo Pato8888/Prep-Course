@@ -7,3 +7,4 @@
 | 2026-11-18 | Reel 3 "Suegra" (meme, solo música) | "POV: tu suegra avisó que viene el domingo" | Reel de prueba, pasa solo si rinde · clave SUEGRA en caption | https://www.instagram.com/reel/Df3QJHJCTwE/ | 18121280192103054 |
 | 2026-11-18 | Reel 4 "Confesión" (meme, solo música) | "Nadie lo admite, pero todos limpiamos antes de que llegue la que limpia" | Reel de prueba, pasa solo si rinde · clave CONFESIÓN en caption | https://www.instagram.com/reel/Df3Q2-SHF64/ | 18108370727357450 |
 | 2026-12-11 09:00 | L1-01 "Hermano" (meme, variante Reina) | "Hermano, podés evitarte pelear con tu mujer por $31.000" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DgzrmxnuWNI/ | 18363110164169724 |
+| 2026-12-11 10:30 | L1-05 "Perro" (meme, otro escenario) | "Tu perro no va a limpiar los pelos que deja. Nosotras sí." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dgz10bIhNz8/ | 18120941240593994 |
