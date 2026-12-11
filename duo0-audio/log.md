@@ -13,3 +13,4 @@
 | 2026-12-11 15:00 | L1-04 "Reina, ¿y vos qué limpiaste hoy?" (variante Reina) | "Reina, podés evitarte el '¿y vos qué limpiaste hoy?' por $31.000" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dg0UzjRwAuE/ | 18382066021214832 |
 | 2026-12-11 16:30 | L1-09 "Pediste un Duo0" (voz Argie, explicativo) | "Pediste un Duo0. Esto pasa." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dg0fEtQg3Z3/ | 17913049251329727 |
 | 2026-12-11 18:00 | L1-03 "Amiga" (variante Reina) | "Amiga, podés evitarte la pelea con tu roommate por $31.000" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dg0pXh8ouCt/ | 17966048301000228 |
+| 2026-12-11 19:30 | L1-06 "Home office" (otro escenario) | "Trabajás desde casa y la casa te trabaja a vos." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dg0zmlPTQ25/ | 18111874000950560 |
