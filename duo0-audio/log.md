@@ -18,3 +18,4 @@
 | 2026-12-12 09:00 | L2-01 "Papá" (variante Reina) | "Papá, podés dejar de decir 'lo limpio el finde' por $31.000" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dg2QVOiSiaK/ | 18123963263079569 |
 | 2026-12-12 10:30 | L2-05 "Invitados" (otro escenario) | "Tenés invitados a las 21. Son las 19." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dg2amiBCIXu/ | 18050402381828165 |
 | 2026-12-12 12:00 | L2-08 Satisfying (nuevo ángulo) | "Si sentís satisfacción al ver esto" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dg2lAWEBnrV/ | 18115728278622260 |
+| 2026-12-12 13:30 | L2-02 "Reina, los platos" (variante Reina) | "Reina, podés evitarte la discusión de quién lava los platos por $31.000" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dg2vMboy9kK/ | 18167235997504381 |
