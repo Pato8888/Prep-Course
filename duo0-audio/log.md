@@ -22,3 +22,4 @@
 | 2026-12-12 15:00 | L2-06 "Vacaciones" (otro escenario) | "Volviste de vacaciones. La casa no." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dg25iBIxYFs/ | 17915458560605273 |
 | 2026-12-12 17:00 | L2-09 POV (nuevo ángulo; reintento, Higgsfield caído a las 16:30) | "POV: llegaste del laburo y la casa ya estaba limpia" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dg3HPHgO9ZN/ | 18082160180765974 |
 | 2026-12-12 18:00 | L2-03 "Nena" (variante Reina) | "Nena, podés dejar de limpiar antes de que vengan tus viejos por $31.000" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dg3OGYpN1I-/ | 18018526868969702 |
+| 2026-12-12 19:30 | L2-07 "Fin de año" (otro escenario) | "Fin de año: brindis, juntadas y cero ganas de limpiar" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dg3YZFohJ1P/ | 18091708580686962 |
