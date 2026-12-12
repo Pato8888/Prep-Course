@@ -16,3 +16,4 @@
 | 2026-12-11 19:30 | L1-06 "Home office" (otro escenario) | "Trabajás desde casa y la casa te trabaja a vos." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dg0zmlPTQ25/ | 18111874000950560 |
 | 2026-12-11 21:00 | L1-07 "Diciembre" (otro escenario) | "Diciembre: 14 juntadas y una sola casa" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dg096WLhhZm/ | 18103446413402022 |
 | 2026-12-12 09:00 | L2-01 "Papá" (variante Reina) | "Papá, podés dejar de decir 'lo limpio el finde' por $31.000" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dg2QVOiSiaK/ | 18123963263079569 |
+| 2026-12-12 10:30 | L2-05 "Invitados" (otro escenario) | "Tenés invitados a las 21. Son las 19." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dg2amiBCIXu/ | 18050402381828165 |
