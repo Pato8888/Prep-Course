@@ -19,3 +19,4 @@
 | 2026-12-12 10:30 | L2-05 "Invitados" (otro escenario) | "Tenés invitados a las 21. Son las 19." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dg2amiBCIXu/ | 18050402381828165 |
 | 2026-12-12 12:00 | L2-08 Satisfying (nuevo ángulo) | "Si sentís satisfacción al ver esto" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dg2lAWEBnrV/ | 18115728278622260 |
 | 2026-12-12 13:30 | L2-02 "Reina, los platos" (variante Reina) | "Reina, podés evitarte la discusión de quién lava los platos por $31.000" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dg2vMboy9kK/ | 18167235997504381 |
+| 2026-12-12 15:00 | L2-06 "Vacaciones" (otro escenario) | "Volviste de vacaciones. La casa no." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dg25iBIxYFs/ | 17915458560605273 |
