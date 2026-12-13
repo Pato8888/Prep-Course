@@ -29,3 +29,4 @@
 | 2026-12-13 10:30 | L3-05 "Domingo" (otro escenario) | "Domingo: tu único día libre y lo pasás limpiando" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dg4_Yggh0Lb/ | 18478487542136664 |
 | 2026-12-13 12:00 | L3-08 Satisfying "Hacé zoom" (nuevo ángulo) | "Hacé zoom. Vas a querer ver esto otra vez" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dg5JtPeuMKo/ | 18222238225359592 |
 | 2026-12-13 13:30 | L3-02 "Hermano, ¿y vos cuándo limpiás?" (variante Reina) | "Hermano, podés evitarte el ¿y vos cuándo limpiás?" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dg5UGP2htQP/ | 18134836291884214 |
+| 2026-12-13 15:00 | L3-06 "Arbolito" (otro escenario) | "Armaste el arbolito. La casa sigue desarmada" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dg5eSrMB7Hn/ | 18185857489428702 |
