@@ -26,3 +26,4 @@
 | 2026-12-12 21:00 | L2-04 "Che" (variante Reina) | "Che, podés evitarte el 'yo limpié la última vez' por $31.000" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dg3itmNpxY7/ | 18000331098065061 |
 | 2026-12-12 22:30 | L2-10 Cómo reservar (nuevo ángulo, explicativo) | "Cómo reservar un Duo0" en 3 pasos | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dg3tABBoDb6/ | 17929344324529989 |
 | 2026-12-13 09:00 | L3-01 "Reina, sillón" (variante Reina) | "Reina, podés pasar el domingo en el sillón por $31.000" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dg41FwohM3X/ | 18028679660874138 |
+| 2026-12-13 10:30 | L3-05 "Domingo" (otro escenario) | "Domingo: tu único día libre y lo pasás limpiando" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dg4_Yggh0Lb/ | 18478487542136664 |
