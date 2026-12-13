@@ -25,21 +25,14 @@
 9. Una discusión por los platos: 3 días sin hablarse. Un Duo0: 1 hora. → *Elegí.*
 10. Lunes: arrancá la semana con la casa limpia → *El café lo hacés vos.*
 
-## Novedad 13/12: ángulo "de a 1" (CONFIRMADO por la tarjeta de Trello del cliente)
-Fuente: tarjeta Trello Duo0 "uds lo que deben comunicar es que suscribiendote a alguno de los planes de suscripción de duo0, también podés pedir servicios de 1 persona" (11/12).
-Reglas:
-- La opción de 1 persona es SOLO con plan de suscripción (FAN, Ahorro, HOST). Nunca decir que se puede en OnDemand.
-- SIN precios en pantalla ni en caption para 1 persona: solo "menor costo / pagás menos". No usar $15.500.
-- CTA de este ángulo: "Escribinos/Comentá PLAN" (así se mide aparte de INFO). Alguien tiene que responder PLAN.
-- Beneficios aprobados: más liviano (mantenimiento o depto chico), menor costo, más ágil para algo puntual.
-- Tomas: una sola chica trabajando (pasillo aspirando, ventanal, baño, mesada). Evitar las dos juntas salvo el cierre.
-- Cobertura: 5 provincias (Córdoba, Buenos Aires, Mendoza, Santa Fe y Entre Ríos).
-Cupo: 2 por día desde el lote 4 (salen de los 3 de exploración).
-Hooks (meme, ~9 s):
-1. "Duo0… ¿de a 1?" / "Sí, leíste bien." → remate: "De a 2 o de a 1. Vos elegís."
-2. "Reina, para el depto chico" / "ya no necesitás dos." → remate: "Lo que ahorrás, para vos."
-3. "Vivís solo." / "Que venga una sola." → remate: "La heladera vacía no la limpiamos. La juzgamos."
-4. "Ma, con tu plan" / "ahora podés pedir una sola." → remate: "Igual vas a decir que lo hiciste vos."
-5. "Solo el baño y la cocina." / "¿Para qué dos?" → remate: "Más liviano. Más barato. Más rápido."
-Caption base: "Novedad en Duo0 ✨ Con tu plan de suscripción, ahora también podés pedir el servicio de a 1 persona: más liviano, más económico y perfecto para algo puntual. Comentá PLAN y te contamos cuánto te sale. #limpieza #limpiezadecasas #duo0"
-Pendiente aparte (tarjeta Trello, lista "Fechas especiales 26-27/12"): Reel mixto 25-30 s animación + tomas + voz Argie "Ahora también de a 1". Producir para esa fecha.
+## Novedad 13/12: dato "de a 1" (uso LIGHT, no cambia la estrategia)
+Fuente: tarjeta Trello Duo0 (11/12): con un plan de suscripción también se puede pedir 1 persona.
+Cómo usarlo (decisión del usuario 13/12):
+- La estrategia NO cambia: sigue la mezcla 5 "Invitados" / 2 "Ma" / 3 exploración, CTA "Comentá INFO".
+- No hay cupo fijo de "de a 1". Usarlo solo cuando suma, por ejemplo:
+  - como 1 de las 3 de exploración, como mucho una vez cada 2 o 3 días (ej.: "Vivís solo. Que venga una sola." / "Duo0… ¿de a 1?");
+  - o como una línea corta en el caption cuando el escenario es chico (depto chico, vivís solo, algo puntual): "Con plan, también podés pedir de a 1."
+- Nunca sobreexplicar ni convertir el Reel en anuncio de la novedad.
+- Si se menciona, que sea exacto: solo con plan de suscripción, sin precio de 1 persona.
+- Cobertura: 5 provincias (suma Entre Ríos).
+Pendiente aparte (tarjeta Trello, fechas 26-27/12): Reel mixto "Ahora también de a 1", fuera de los Reels de prueba.
