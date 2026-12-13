@@ -24,3 +24,20 @@
 8. POV: tu suegra pasa el dedo por el mueble y no encuentra nada → *Disfrutalo.*
 9. Una discusión por los platos: 3 días sin hablarse. Un Duo0: 1 hora. → *Elegí.*
 10. Lunes: arrancá la semana con la casa limpia → *El café lo hacés vos.*
+
+## Novedad 13/12: ángulo "1 persona, más barato" (PENDIENTE de confirmar precio)
+Lo que dice duo0.co hoy (leído 13/12):
+- Hero: "A cada limpieza van 1 o 2 personas capacitadas y aseguradas. Pagá entre $11.500 y $15.500 por hora/persona."
+- Cobertura: Córdoba, Buenos Aires, Mendoza, Santa Fe **y Entre Ríos** (5 provincias). Usar "5 provincias" desde ya.
+- Precios por persona y hora: OnDemand $15.500 · FAN $13.000 (+$10.000/mes+IVA) · Ahorro y HOST $11.500.
+- Contradicciones en la misma web: "Cada Duo0 son 2 personas… Todos los planes incluyen 2 profesionales", y el cotizador (api.duo0.co) solo cotiza 2 personas ($31.000/h) e ignora cualquier campo de cantidad de personas.
+
+Regla: NO publicar precios de 1 persona hasta que el usuario confirme (deducción: 1 persona 1 h OnDemand = $15.500).
+Cuando se confirme, sumar 2 Reels por día de este ángulo (salen del cupo de exploración).
+Hooks propuestos (esperan OK):
+1. "Reina, no necesitás dos. Con una alcanza." → remate: "La otra mitad del presupuesto, para vos."
+2. "Monoambiente: 1 persona, 1 hora, $15.500." → remate: "Tu monoambiente no necesita un equipo."
+3. "Antes: $31.000. Ahora también: $15.500." → remate: "Mismo Duo0. La mitad de gente."
+4. "Vivís solo. Limpia una sola." → remate: "La heladera vacía no la limpiamos, la juzgamos."
+5. "Ma, ahora podés pedir una sola." → remate: "Igual vas a decir que lo hiciste vos."
+Material: no hay tomas de una persona sola trabajando como "1 persona" (casi todo es de a dos). Usar tomas individuales del Drive (aspirando pasillo, ventanal, baño) y la foto de la que señala.
