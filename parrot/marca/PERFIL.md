@@ -81,3 +81,18 @@ Edad, nivel socioeconómico y si venden en pesos o dólares: {{dato}}.
 
 ## Agregado en la etapa 2 (de su propio Instagram, 27/10/2026)
 - Esquiú 556 = **"EMOLA 1"**. Se publicó con "0% de anticipo y hasta 36 cuotas". {{¿vigente?}} No se usa hasta confirmarlo.
+
+## Agregado en la etapa 3 (13/12/2026)
+**Precios publicados en la web** (parrotdesarrollos.com/esquiu-depto-en-venta, página que no está en el menú; lista de preventa del 30/09/2026, "sujetos a disponibilidad"):
+- Esquiú 556 · Depto 1° C · 1 dormitorio con balcón y asador · 40,17 m² interior + 7,69 m² balcón = **47,86 m² propios** · 14,24 m² comunes · 62,10 m² totales · entrega agosto 2029.
+- **Contado USD 69.922** · 24 cuotas USD 76.914 · 36 cuotas USD 80.410 · cocheras en PB desde USD 18.500 de contado.
+- La landing compara 7 edificios cercanos (de USD 85.000 a USD 114.615 de contado, con nombre). En Reels: sin nombres, hasta que el cliente lo apruebe.
+- La pauta activa dice "0% de anticipo y hasta 36 cuotas de aprox. USD 2.300" y "a metros del Parque José María Paz". {{confirmar vigencia del 0% de anticipo}}.
+
+**Pauta** (Meta Ads, cuenta "Emiliano Kruger", últimos 90 días): Toro la maneja (ver el doc "Informe Paid Media – Parrot").
+- "Seguidores 3" (tráfico al perfil): ARS 223.869, 2.915 visitas al perfil a ARS 76,80. Usa los Reels "Precio de un depto", "Números detrás del proyecto", "Mesa de la inversión" y "Desarrolladora vs. constructora". Esto explica las vistas de la cuenta que no vienen de los posts y los +403 seguidores.
+- "Esquiu 1" (leads a la web): ARS 86.758, 36 contactos a ARS 2.410. Públicos: **Padres, Primera vivienda e Inversor** → los padres sí son un público buscado.
+- Pausadas: "Guarida X 1" y "Valora 1".
+
+**Cara de la marca**: Emiliano "Lora" Kruger (según el doc de dirección creativa).
+**Palabra clave para CTA**: ESQUIU.
