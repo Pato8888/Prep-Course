@@ -25,19 +25,21 @@
 9. Una discusión por los platos: 3 días sin hablarse. Un Duo0: 1 hora. → *Elegí.*
 10. Lunes: arrancá la semana con la casa limpia → *El café lo hacés vos.*
 
-## Novedad 13/12: ángulo "1 persona, más barato" (PENDIENTE de confirmar precio)
-Lo que dice duo0.co hoy (leído 13/12):
-- Hero: "A cada limpieza van 1 o 2 personas capacitadas y aseguradas. Pagá entre $11.500 y $15.500 por hora/persona."
-- Cobertura: Córdoba, Buenos Aires, Mendoza, Santa Fe **y Entre Ríos** (5 provincias). Usar "5 provincias" desde ya.
-- Precios por persona y hora: OnDemand $15.500 · FAN $13.000 (+$10.000/mes+IVA) · Ahorro y HOST $11.500.
-- Contradicciones en la misma web: "Cada Duo0 son 2 personas… Todos los planes incluyen 2 profesionales", y el cotizador (api.duo0.co) solo cotiza 2 personas ($31.000/h) e ignora cualquier campo de cantidad de personas.
-
-Regla: NO publicar precios de 1 persona hasta que el usuario confirme (deducción: 1 persona 1 h OnDemand = $15.500).
-Cuando se confirme, sumar 2 Reels por día de este ángulo (salen del cupo de exploración).
-Hooks propuestos (esperan OK):
-1. "Reina, no necesitás dos. Con una alcanza." → remate: "La otra mitad del presupuesto, para vos."
-2. "Monoambiente: 1 persona, 1 hora, $15.500." → remate: "Tu monoambiente no necesita un equipo."
-3. "Antes: $31.000. Ahora también: $15.500." → remate: "Mismo Duo0. La mitad de gente."
-4. "Vivís solo. Limpia una sola." → remate: "La heladera vacía no la limpiamos, la juzgamos."
-5. "Ma, ahora podés pedir una sola." → remate: "Igual vas a decir que lo hiciste vos."
-Material: no hay tomas de una persona sola trabajando como "1 persona" (casi todo es de a dos). Usar tomas individuales del Drive (aspirando pasillo, ventanal, baño) y la foto de la que señala.
+## Novedad 13/12: ángulo "de a 1" (CONFIRMADO por la tarjeta de Trello del cliente)
+Fuente: tarjeta Trello Duo0 "uds lo que deben comunicar es que suscribiendote a alguno de los planes de suscripción de duo0, también podés pedir servicios de 1 persona" (11/12).
+Reglas:
+- La opción de 1 persona es SOLO con plan de suscripción (FAN, Ahorro, HOST). Nunca decir que se puede en OnDemand.
+- SIN precios en pantalla ni en caption para 1 persona: solo "menor costo / pagás menos". No usar $15.500.
+- CTA de este ángulo: "Escribinos/Comentá PLAN" (así se mide aparte de INFO). Alguien tiene que responder PLAN.
+- Beneficios aprobados: más liviano (mantenimiento o depto chico), menor costo, más ágil para algo puntual.
+- Tomas: una sola chica trabajando (pasillo aspirando, ventanal, baño, mesada). Evitar las dos juntas salvo el cierre.
+- Cobertura: 5 provincias (Córdoba, Buenos Aires, Mendoza, Santa Fe y Entre Ríos).
+Cupo: 2 por día desde el lote 4 (salen de los 3 de exploración).
+Hooks (meme, ~9 s):
+1. "Duo0… ¿de a 1?" / "Sí, leíste bien." → remate: "De a 2 o de a 1. Vos elegís."
+2. "Reina, para el depto chico" / "ya no necesitás dos." → remate: "Lo que ahorrás, para vos."
+3. "Vivís solo." / "Que venga una sola." → remate: "La heladera vacía no la limpiamos. La juzgamos."
+4. "Ma, con tu plan" / "ahora podés pedir una sola." → remate: "Igual vas a decir que lo hiciste vos."
+5. "Solo el baño y la cocina." / "¿Para qué dos?" → remate: "Más liviano. Más barato. Más rápido."
+Caption base: "Novedad en Duo0 ✨ Con tu plan de suscripción, ahora también podés pedir el servicio de a 1 persona: más liviano, más económico y perfecto para algo puntual. Comentá PLAN y te contamos cuánto te sale. #limpieza #limpiezadecasas #duo0"
+Pendiente aparte (tarjeta Trello, lista "Fechas especiales 26-27/12"): Reel mixto 25-30 s animación + tomas + voz Argie "Ahora también de a 1". Producir para esa fecha.
