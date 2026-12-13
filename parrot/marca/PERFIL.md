@@ -78,3 +78,6 @@ Edad, nivel socioeconómico y si venden en pesos o dólares: {{dato}}.
 - **Fotos reales** (se pueden animar con Higgsfield): 6 fotos de obra de Guarida X (`guarida-obra-30`, `-30-1`, `-30-2`, `-30-3`, `-31`, `-31-1`: estructura, ladrillo visto, albañil trabajando, losa vista desde arriba). La foto de Valora (`proj-valora`) parece real → {{confirmar}}.
 - **Renders** (todo lo demás: fachadas, interiores, terrazas con piscina, vista de Córdoba al atardecer). Si se usan, llevan etiqueta visible "Render" / "Imagen ilustrativa".
 - Mapa de zona General Paz (`catamarca-zona`).
+
+## Agregado en la etapa 2 (de su propio Instagram, 27/10/2026)
+- Esquiú 556 = **"EMOLA 1"**. Se publicó con "0% de anticipo y hasta 36 cuotas". {{¿vigente?}} No se usa hasta confirmarlo.
