@@ -31,3 +31,4 @@
 | 2026-12-13 13:30 | L3-02 "Hermano, ¿y vos cuándo limpiás?" (variante Reina) | "Hermano, podés evitarte el ¿y vos cuándo limpiás?" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dg5UGP2htQP/ | 18134836291884214 |
 | 2026-12-13 15:00 | L3-06 "Arbolito" (otro escenario) | "Armaste el arbolito. La casa sigue desarmada" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dg5eSrMB7Hn/ | 18185857489428702 |
 | 2026-12-13 16:30 | L3-09 "Airbnb" (nuevo ángulo: anfitriones) | "Check-out 10:00. Check-in 15:00." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dg5opXGPgiz/ | 18038248160857769 |
+| 2026-12-13 18:00 | L3-03 "Abu" (variante Reina) | "Abu, podés dejar de limpiar para Navidad" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dg5y5CNggtx/ | 17916668769484600 |
