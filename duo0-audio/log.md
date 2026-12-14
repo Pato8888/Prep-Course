@@ -40,3 +40,4 @@
 | 2026-12-14 12:00 | L4-02 "Cita" (motor Invitados) | "Tenés una cita a las 22. Son las 20." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dg7uiIDAH8Z/ | 17924766210528376 |
 | 2026-12-14 13:30 | L4-08 "POV suegra dedo" (exploración POV) | "POV: tu suegra pasa el dedo por el mueble y no encuentra nada" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dg74zYqhD1a/ | 18121588514274172 |
 | 2026-12-14 15:00 | L4-03 "Cumple hijo" (motor Invitados) | "Cumple de tu hijo a las 17. Son las 15." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dg8DH7CoimK/ | 18110672801204421 |
+| 2026-12-14 16:30 | L4-07 "Abu nietos" (motor Ma) | "Abu, podés esperar a los nietos sin limpiar por $31.000" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dg8NZOOOAHx/ | 17971684125232424 |
