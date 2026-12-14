@@ -36,3 +36,4 @@
 | 2026-12-13 21:00 | L3-04 "Amiga, la previa" (variante Reina) | "Amiga, podés evitarte limpiar antes de la previa" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dg6HhfyCjkN/ | 17868169566696889 |
 | 2026-12-13 22:30 | L3-10 "Franquicia" (nuevo ángulo) | "¿Querés trabajar con tus horarios?" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dg6RzSKhlNo/ | 18086186624722183 |
 | 2026-12-14 09:00 | L4-01 "Viejos almuerzo" (motor Invitados) | "Tus viejos vienen a almorzar. Son las 11." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dg7Z4ccC13e/ | 18203629252383681 |
+| 2026-12-14 10:30 | L4-06 "Ma, tu cumple" (motor Ma) | "Ma, podés dejar de limpiar el día de tu cumple por $31.000" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dg7kOqJhvM9/ | 18103476395103820 |
