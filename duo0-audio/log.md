@@ -39,3 +39,4 @@
 | 2026-12-14 10:30 | L4-06 "Ma, tu cumple" (motor Ma) | "Ma, podés dejar de limpiar el día de tu cumple por $31.000" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dg7kOqJhvM9/ | 18103476395103820 |
 | 2026-12-14 12:00 | L4-02 "Cita" (motor Invitados) | "Tenés una cita a las 22. Son las 20." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dg7uiIDAH8Z/ | 17924766210528376 |
 | 2026-12-14 13:30 | L4-08 "POV suegra dedo" (exploración POV) | "POV: tu suegra pasa el dedo por el mueble y no encuentra nada" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dg74zYqhD1a/ | 18121588514274172 |
+| 2026-12-14 15:00 | L4-03 "Cumple hijo" (motor Invitados) | "Cumple de tu hijo a las 17. Son las 15." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dg8DH7CoimK/ | 18110672801204421 |
