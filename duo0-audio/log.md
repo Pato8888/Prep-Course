@@ -48,3 +48,4 @@
 | 2026-12-15 09:00 | L5-01 "Primera cita" (motor Invitados/cita) | "Primera cita en tu casa a las 21. Son las 19." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dg9-s2LhZBX/ | 18157915018533133 |
 | 2026-12-15 10:30 | L5-06 "Tía, sobrinos" (motor Ma) | "Tía, podés esperar a los sobrinos sin limpiar por $31.000" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dg-JBK4sOlQ/ | 18140736277757222 |
 | 2026-12-15 12:00 | L5-02 "Cena, el vino" (motor Invitados/cita) | "Viene a cenar a las 21. Son las 19." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dg-TStuBh9l/ | 17909330844607394 |
+| 2026-12-15 13:30 | L5-08 "POV llegás" (exploración POV) | "POV: llegás del trabajo y la casa está limpia" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dg-dp-MtBFx/ | 18113751986312428 |
