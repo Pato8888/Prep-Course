@@ -102,3 +102,10 @@ Los reels 1 a 8 son los del guion "Wau — 8 reels para grabar" (grabados el 11/
 6. ¿Llevo estas correcciones y el piloto al doc de Toro como sugerencias?
 
 *Benchmarks: los perfiles de referencia del doc de Toro no se pudieron verificar desde acá. Instagram bloquea el acceso, venció la prueba gratis de Supermetrics y la búsqueda web no trae sus métricas. Por eso valido cada ángulo con los datos de la propia cuenta, que es lo más confiable que hay.*
+
+## Actualización 15/12 (respuestas del equipo)
+- **Sin CTA de palabra clave.** No hay guías para mandar ni nadie que responda comentarios en el día. Los CTA son guardar o enviar.
+- **Llamadas actuadas:** aprobada la leyenda "Recreación basada en casos reales", en pantalla y en el texto.
+- **Voz en off:** ElevenLabs, voz "Mauricio" (argentina, neutra).
+- **Las 3 preguntas de la primera reunión** (dichas por WAU en su audio del 17/07, Trello "INST. Un día con Wau"): cómo funciona realmente el negocio, dónde se generan los cuellos de botella y qué oportunidades todavía no se aprovechan.
+- **Reels 1 y 4 del piloto no se grabaron** (no están en Crudo Diciembre). El piloto sale con 8. Detalle en `wau/piloto/PILOTO.md`.

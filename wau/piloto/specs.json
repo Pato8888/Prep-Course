@@ -1,0 +1,536 @@
+[
+ {
+  "slug": "05-precios",
+  "src": "D01",
+  "segs": [
+   [
+    91.33,
+    94.2
+   ],
+   [
+    48.35,
+    63.05
+   ],
+   [
+    68.6,
+    74.35
+   ],
+   [
+    74.35,
+    87.45
+   ],
+   [
+    94.5,
+    95.4
+   ],
+   [
+    96.2,
+    99.8
+   ],
+   [
+    100.4,
+    106.0
+   ],
+   [
+    106.5,
+    114.1
+   ],
+   [
+    155.7,
+    159.9
+   ]
+  ],
+  "prompt": "Hola, chicos. Tengo una distribuidora de bebidas en Córdoba. Facturamos unos 80 millones por mes. Bueno, hagamos la cuenta. Una caja de 100 te dejaba 20 pesos. Ahora la vendés a 90 y te deja 10. O sea que para ganar lo mismo que antes, tenés que vender el doble de cajas. Porque los clientes me decían que estaba caro. ¿Todos, o los que no te compran?",
+  "hook": {
+   "lines": [
+    [
+     "Bajó 10% el precio.",
+     "sans"
+    ],
+    [
+     "Perdió la mitad.",
+     "serif"
+    ]
+   ],
+   "y": 1000,
+   "t": 3.0
+  },
+  "label": "Recreación basada en casos reales",
+  "cta": {
+   "text": [
+    "Guardalo antes",
+    "de bajar el precio."
+   ],
+   "y": 1000,
+   "dur": 3.5
+  },
+  "subs_y": 1330,
+  "fix": {
+   "mesa": "mes",
+   "vendeores": "vendedores",
+   "vendré": "vender",
+   "baje": "bajé",
+   "fíjate": "fijate"
+  },
+  "fix_t": [
+   [
+    52.88,
+    "lograste"
+   ],
+   [
+    53.32,
+    "convencerlos."
+   ]
+  ],
+  "quitar": [
+   [
+    53.0,
+    53.3
+   ]
+  ]
+ },
+ {
+  "slug": "08-cadencia",
+  "segs": [
+   [
+    "D04",
+    8.95,
+    10.85
+   ],
+   [
+    "D04",
+    12.2,
+    18.05
+   ],
+   [
+    "D04",
+    1.25,
+    8.7
+   ],
+   [
+    "D05",
+    0.3,
+    5.15
+   ],
+   [
+    "D06",
+    35.25,
+    42.5
+   ],
+   [
+    "D06",
+    49.45,
+    61.1
+   ],
+   [
+    "D06",
+    108.35,
+    118.7
+   ],
+   [
+    "D06",
+    142.95,
+    148.25
+   ],
+   [
+    "D06",
+    148.25,
+    151.95
+   ],
+   [
+    "D07",
+    1.55,
+    7.95
+   ]
+  ],
+  "prompt": "Te piden un presupuesto el lunes, es viernes y todavía nadie volvió a llamar. Ya estás perdiendo ventas. Seguimiento. WhatsApp. ¿Algo está trabando tu decisión? Le contás una venta análoga. Aportás valor y marcás presencia. ¿Querés que avancemos o lo dejamos para más adelante? Un no a tiempo también sirve, te libera espacio en la agenda. Cliente ganado o cliente perdido. Cuatro fechas, un solo responsable y todo anotado. Si no se registra, nunca pasó.",
+  "hook": {
+   "lines": [
+    [
+     "2 · 7 · 14 · 30",
+     "sans"
+    ],
+    [
+     "el seguimiento",
+     "serif"
+    ],
+    [
+     "que cierra",
+     "serif"
+    ]
+   ],
+   "y": 980,
+   "t": 3.0
+  },
+  "cta": {
+   "text": [
+    "Guardalo para tu",
+    "próximo presupuesto."
+   ],
+   "y": 980,
+   "dur": 3.5
+  },
+  "subs_y": 1330,
+  "fix": {
+   "pido": "piden",
+   "pasó": "pasó",
+   "paso": "pasó",
+   "aportas": "aportás",
+   "marcas": "marcás",
+   "contas": "contás",
+   "piden": "pidieron",
+   "ertrabando": "trabando",
+   "perdida": "pérdida",
+   "análogo": "análoga"
+  },
+  "quitar": [
+   [
+    2.0,
+    3.9
+   ]
+  ]
+ },
+ {
+  "slug": "02-kpis",
+  "src": "D08",
+  "apretar": true,
+  "segs": [
+   [
+    63.0,
+    70.2
+   ],
+   [
+    77.5,
+    84.8
+   ],
+   [
+    89.8,
+    93.55
+   ],
+   [
+    101.45,
+    110.2
+   ],
+   [
+    112.9,
+    117.9
+   ],
+   [
+    131.05,
+    138.95
+   ],
+   [
+    154.7,
+    167.5
+   ],
+   [
+    173.5,
+    176.7
+   ],
+   [
+    181.0,
+    189.7
+   ],
+   [
+    198.3,
+    204.1
+   ],
+   [
+    209.6,
+    216.3
+   ],
+   [
+    219.8,
+    223.3
+   ],
+   [
+    237.3,
+    242.0
+   ],
+   [
+    257.9,
+    266.0
+   ],
+   [
+    268.8,
+    271.9
+   ],
+   [
+    281.7,
+    291.2
+   ],
+   [
+    293.3,
+    297.4
+   ]
+  ],
+  "prompt": "Si en 2027 la única métrica que mirás es la facturación, te vas a enterar muy tarde. Presupuestos enviados por semana. Tasa de cierre. Ticket promedio. Ciclo de venta. Tiempo de primera respuesta. Te perjudica la caja. Cinco números, cada uno con un responsable. Con eso te enterás en marzo, no en diciembre.",
+  "hook": {
+   "lines": [
+    [
+     "5 números que",
+     "sans"
+    ],
+    [
+     "te avisan antes",
+     "serif"
+    ]
+   ],
+   "y": 300,
+   "t": 3.0
+  },
+  "cta": {
+   "text": [
+    "Guardalo para",
+    "el lunes."
+   ],
+   "y": 300,
+   "dur": 3.5
+  },
+  "subs_y": 1330,
+  "fix": {
+   "miras": "mirás",
+   "enteras": "enterás",
+   "baje": "baja",
+   "indefectivamente": "indefectiblemente",
+   "enterará": "enterás",
+   "sin": "Cinco",
+   "conúmeros": "números",
+   "cuantas": "cuántas"
+  }
+ },
+ {
+  "slug": "03-farmacias",
+  "src": "D09",
+  "apretar": true,
+  "segs": [
+   [
+    18.7,
+    27.3
+   ],
+   [
+    33.3,
+    39.9
+   ],
+   [
+    42.8,
+    49.7
+   ],
+   [
+    54.05,
+    63.1
+   ],
+   [
+    70.9,
+    83.0
+   ],
+   [
+    99.6,
+    115.45
+   ],
+   [
+    124.9,
+    131.45
+   ],
+   [
+    141.5,
+    148.8
+   ],
+   [
+    152.5,
+    156.7
+   ],
+   [
+    162.5,
+    175.2
+   ]
+  ],
+  "prompt": "Podés tener 1.200 clientes y no saber cuántos clientes vas a tener el año que viene. Sistema de gestión, farmacias. Crecimiento, fidelización y upselling. Tener clientes no implica necesariamente que una pyme tenga un plan.",
+  "hook": {
+   "lines": [
+    [
+     "1.200 clientes.",
+     "sans"
+    ],
+    [
+     "Ninguna meta escrita.",
+     "serif"
+    ]
+   ],
+   "y": 300,
+   "t": 3.0
+  },
+  "cta": {
+   "text": [
+    "Mandáselo",
+    "a tu socio."
+   ],
+   "y": 300,
+   "dur": 3.5
+  },
+  "subs_y": 1330,
+  "fix": {
+   "puedes": "Podés",
+   "tanar": "Tener",
+   "plano": "plan",
+   "pime": "pyme",
+   "tan": "Tener",
+   "arclientes": "clientes",
+   "implican": "implica"
+  },
+  "fix_t": [
+   [
+    60.62,
+    "pudieron"
+   ],
+   [
+    61.14,
+    "al"
+   ],
+   [
+    61.22,
+    "fin"
+   ]
+  ]
+ },
+ {
+  "slug": "06-mejor-vendedor",
+  "src": "D20",
+  "apretar": true,
+  "segs": [
+   [
+    25.0,
+    44.95
+   ],
+   [
+    45.5,
+    54.1
+   ],
+   [
+    66.6,
+    86.75
+   ],
+   [
+    88.3,
+    117.6
+   ]
+  ],
+  "prompt": "Todo bien, pero tengo una situación: venimos facturando 30K por mes y la semana pasada se me fue mi mejor vendedor. ¿Qué pasó? Se fue a la competencia y creo que se va a llevar a todos sus clientes. ¿Y cuánto vendía más o menos? Casi el 40% de nuestra facturación. ¿Y los clientes tenían vínculo con la empresa o solo con el vendedor? Y, principalmente con él. Lo que pasa es que hace 8 años que los atiende. Bueno, a priori te digo que tenés dos problemas distintos. Uno urgente y otro que resolvería en un futuro. A ver, contame por favor. Primero, recuperar la relación con esos clientes. Yo los llamaría personalmente. A los 10, 15 más importantes les presentaría un nuevo ejecutivo y revisaría todas las operaciones pendientes. ¿Y el otro? Que nunca más el vínculo comercial dependa de una persona. Toda la información tiene que estar en el CRM y los clientes importantes tienen que tener más de un contacto dentro de tu empresa. O sea que tendría que conseguir otro vendedor igual de bueno. No necesariamente. Tenés que conseguir que la empresa sea buena vendiendo, no solamente una persona. ¿Y vos estarías buscando trabajo? No, pero me encantaría ayudarte a armar el proceso comercial de tu empresa.",
+  "hook": {
+   "lines": [
+    [
+     "Se fue con el 40%",
+     "sans"
+    ],
+    [
+     "de la facturación.",
+     "serif"
+    ]
+   ],
+   "y": 330,
+   "t": 3.2
+  },
+  "label": "Recreación basada en casos reales",
+  "cta": {
+   "text": [
+    "Mandáselo a",
+    "quien más vende."
+   ],
+   "y": 330
+  },
+  "fix": {
+   "tienes": "tenés",
+   "concedir": "conseguir",
+   "concebir": "conseguir",
+   "vinculo": "vínculo"
+  },
+  "fix_t": [
+   [
+    0.0,
+    "Todo"
+   ],
+   [
+    4.92,
+    "30K"
+   ],
+   [
+    10.84,
+    "a la"
+   ],
+   [
+    12.58,
+    "llevar"
+   ],
+   [
+    20.0,
+    "tenían"
+   ],
+   [
+    63.02,
+    "buena"
+   ],
+   [
+    66.24,
+    "¿estarías"
+   ]
+  ],
+  "quitar": [
+   [
+    5.2,
+    5.3
+   ],
+   [
+    20.1,
+    20.3
+   ]
+  ]
+ },
+ {
+  "slug": "07-oportunidades",
+  "src": "D02",
+  "apretar": true,
+  "segs": [
+   [
+    73.5,
+    80.0
+   ],
+   [
+    80.2,
+    98.0
+   ],
+   [
+    104.3,
+    121.4
+   ]
+  ],
+  "prompt": "Tu gerente comercial te dice que tiene 40 oportunidades y te aseguro que en realidad no son más que 6. Pasa que muchas veces los equipos comerciales usan estas 3 palabras como si fuesen lo mismo. Un lead en realidad es alguien que simplemente hizo una consulta, y una oportunidad sí o sí tiene 3 componentes. Tiene necesidad muy clara sobre lo que vos ofrecés. Tiene presupuesto y tiene fecha para tomar una decisión. Si le falta una, en realidad no tenés oportunidades. Tenés intereses sin gestionar. Pasá estas 40 oportunidades por el tamiz de estas 3 preguntas y te aseguro que el resultante no son más que 6. Y esas son a las que les tenés que hacer seguimiento y las que podés cerrar hoy.",
+  "hook": {
+   "lines": [
+    [
+     "Tenés 40",
+     "sans"
+    ],
+    [
+     "oportunidades.",
+     "sans"
+    ],
+    [
+     "Son 6.",
+     "serif"
+    ]
+   ],
+   "y": 930,
+   "t": 3.0
+  },
+  "cta": {
+   "text": [
+    "Guardalo y pasá",
+    "el filtro hoy."
+   ],
+   "y": 1000
+  },
+  "fix": {
+   "ofreces": "ofrecés"
+  }
+ }
+]
