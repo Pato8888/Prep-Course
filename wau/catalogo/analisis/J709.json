@@ -1,0 +1,16 @@
+{
+ "duracion": 8.33,
+ "ancho": 1080,
+ "alto": 1920,
+ "orientacion": "vertical",
+ "audio": true,
+ "fecha": "2026-07-17T13:09:17",
+ "ubicacion": "-31.3833-064.1279+411.062/",
+ "transcripcion": [
+  {
+   "ini": 2.5,
+   "fin": 4.5,
+   "texto": "¿Qué te haces en tu agarro?"
+  }
+ ]
+}

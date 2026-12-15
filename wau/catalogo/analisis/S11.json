@@ -1,0 +1,21 @@
+{
+ "duracion": 9.04,
+ "ancho": 1080,
+ "alto": 1920,
+ "orientacion": "vertical",
+ "audio": true,
+ "fecha": "2026-09-11T18:26:55",
+ "ubicacion": "-31.3498-064.2517+447.500/",
+ "transcripcion": [
+  {
+   "ini": 0.0,
+   "fin": 5.6,
+   "texto": "un bloque y renunciable de tiempo, pero no sé qué carajo y después a todos nuestros proyectos"
+  },
+  {
+   "ini": 5.6,
+   "fin": 9.0,
+   "texto": "lo seleccionamos por FASING. Te voy a presentar el FASING."
+  }
+ ]
+}

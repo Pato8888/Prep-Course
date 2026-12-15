@@ -66,16 +66,15 @@ if tiles:
 
 segs = []
 if meta["audio"]:
-    wav = f"/tmp/_wau_{cod}.wav"
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", src, "-ac", "1", "-ar", "16000", wav])
-    try:
+    import numpy as np
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", src, "-map", "0:a:0", "-ac", "1",
+                          "-ar", "16000", "-f", "f32le", "-"], capture_output=True).stdout
+    audio = np.frombuffer(raw, dtype=np.float32)
+    if audio.size:
         from faster_whisper import WhisperModel
         model = WhisperModel("small", device="cpu", compute_type="int8")
-        it, _ = model.transcribe(wav, language="es", vad_filter=True)
+        it, _ = model.transcribe(audio, language="es", vad_filter=True)
         segs = [{"ini": round(s.start, 1), "fin": round(s.end, 1), "texto": s.text.strip()} for s in it]
-    finally:
-        if os.path.exists(wav):
-            os.remove(wav)
 meta["transcripcion"] = segs
 json.dump(meta, open(f"{out}/{cod}.json", "w"), ensure_ascii=False, indent=1)
 print(cod, meta["duracion"], meta["orientacion"], len(segs), "segmentos")

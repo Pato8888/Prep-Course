@@ -1,0 +1,21 @@
+{
+ "duracion": 8.63,
+ "ancho": 1080,
+ "alto": 1920,
+ "orientacion": "vertical",
+ "audio": true,
+ "fecha": "2026-07-16T13:38:21",
+ "ubicacion": "-31.4222-064.1879+411.660/",
+ "transcripcion": [
+  {
+   "ini": 0.6,
+   "fin": 4.6,
+   "texto": "que se han creado para reobrir el vector de onboardings para los..."
+  },
+  {
+   "ini": 4.6,
+   "fin": 8.6,
+   "texto": "¿Cómo, cómo, cómo dice?"
+  }
+ ]
+}

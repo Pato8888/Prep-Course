@@ -1,0 +1,16 @@
+{
+ "duracion": 4.83,
+ "ancho": 1080,
+ "alto": 1920,
+ "orientacion": "vertical",
+ "audio": true,
+ "fecha": "2026-07-16T14:17:17",
+ "ubicacion": "-31.4222-064.1879+412.821/",
+ "transcripcion": [
+  {
+   "ini": 0.0,
+   "fin": 2.6,
+   "texto": "Nos vemos en un día, nos vemos."
+  }
+ ]
+}

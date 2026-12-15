@@ -1,0 +1,26 @@
+{
+ "duracion": 8.3,
+ "ancho": 1080,
+ "alto": 1920,
+ "orientacion": "vertical",
+ "audio": true,
+ "fecha": "2026-07-16T13:38:35",
+ "ubicacion": "-31.4222-064.1880+414.072/",
+ "transcripcion": [
+  {
+   "ini": 0.0,
+   "fin": 3.0,
+   "texto": "para reducir el top de los mormorings alados."
+  },
+  {
+   "ini": 3.0,
+   "fin": 4.0,
+   "texto": "Muy bueno."
+  },
+  {
+   "ini": 4.0,
+   "fin": 8.0,
+   "texto": "Este también, o sea, yo lo veo, me ajusto también mi área de tubo."
+  }
+ ]
+}

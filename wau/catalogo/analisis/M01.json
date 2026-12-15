@@ -1,0 +1,16 @@
+{
+ "duracion": 6.57,
+ "ancho": 1080,
+ "alto": 1920,
+ "orientacion": "vertical",
+ "audio": true,
+ "fecha": "2026-08-28T23:21:37",
+ "ubicacion": "+25.9582-080.1421+003.636/",
+ "transcripcion": [
+  {
+   "ini": 0.0,
+   "fin": 4.4,
+   "texto": "¡Ay, tío!"
+  }
+ ]
+}

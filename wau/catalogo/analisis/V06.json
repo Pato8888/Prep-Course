@@ -1,0 +1,21 @@
+{
+ "duracion": 8.9,
+ "ancho": 1080,
+ "alto": 1920,
+ "orientacion": "vertical",
+ "audio": true,
+ "fecha": "2026-06-16T14:15:42",
+ "ubicacion": "-31.0485-064.0830+506.410/",
+ "transcripcion": [
+  {
+   "ini": 0.0,
+   "fin": 4.0,
+   "texto": "No, no, por eso te digo, es todo lo que te limpia, es todo lo que pasa."
+  },
+  {
+   "ini": 4.0,
+   "fin": 6.0,
+   "texto": "Sí, igual, mucho chacón."
+  }
+ ]
+}

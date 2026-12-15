@@ -13,7 +13,7 @@ Cada dato lleva su fuente. Nada de acá es inventado.
 - **Posicionamiento:** "un socio estratégico que aporta claridad, foco y dirección a aquellos negocios que quieren dejar de improvisar." *(Manual)*
 - **Valores:** transformación, claridad y dirección, innovación, transparencia, impacto, ejecución, excelencia. "Nos obsesiona el impacto." *(Manual)*
 - **Las caras:** Dionisio ("Dioni") y Facundo ("Facu"), socios y mellizos. *(Docs de guiones + Trello)*
-- **Ciudad:** {{¿WAU está en Córdoba? Los guiones y los casos son de Córdoba, pero no lo encontré escrito como dato de WAU}}
+- **Ciudad:** Córdoba, Argentina. Lo confirma el carrusel de clientes (última lámina: "Desde Córdoba, Argentina").
 - **Web:** wauconsultora.com hoy muestra solo un login (es una app privada, no un sitio con información). {{¿Hay otra web pública o el link de la bio es WhatsApp?}}
 
 ## 2. Servicios (solo lo que figura en fuentes)
@@ -42,11 +42,12 @@ Cada dato lleva su fuente. Nada de acá es inventado.
 | Dato | Fuente | Ojo |
 |---|---|---|
 | 40 empresas de distintas industrias | Carrusel de IG del 18/11/2026 | — |
-| Más de 390 profesionales con los que trabajaron | Mismo carrusel | El doc de piezas dice "600 agentes". {{¿Cuál uso: 390 profesionales o 600 agentes?}} |
+| Más de 390 profesionales con los que trabajaron | Mismo carrusel | Confirmado. Desglose: +60 dueños, socios o directores; +60 gerentes o jefes; +270 vendedores. Los "600 agentes" son de un cliente (Mudafy), no de WAU. |
+| 40 empresas acompañadas · 63 directores y dueños | Carrusel de clientes (18/11) | |
 | Proyecto más largo: 12 meses | Doc 33 piezas (caso Edisur) | Solo sin nombre hasta tener permiso |
 | Caso de software para 1.200 farmacias, 4 meses, objetivos y proceso comercial | Doc 33 piezas + Trello | **Aprobado por Dioni sin nombres propios.** Nunca decir "GEMA" |
 
-**Clientes que NO se nombran hasta que Dioni confirme el permiso:** Edisur, Becerra Bursátil (Dioni dijo "tengo que pedir autorización"), Neumáticos Martín, Sanatorio Duarte Quirós, Metalúrgica GHEA. {{¿Alguno ya dio permiso?}}
+**Clientes que NO se nombran hasta que Dioni confirme el permiso:** Edisur, Becerra Bursátil (Dioni dijo "tengo que pedir autorización"), Neumáticos Martín, Sanatorio Duarte Quirós, Metalúrgica GHEA. {{¿Alguno ya dio permiso?}} Ojo: el carrusel del 18/11 ya mostró en público el logo y el nombre de los 40 clientes, entre ellos estos. Lo que sigue sin permiso es contar el caso en detalle con nombre.
 **Nunca usar:** las planillas de leads ni datos de contactos de clientes.
 
 **Datos de la economía** (INDEC, ADIMRA, CAME): sí, pero siempre con fuente y fecha, y actualizados antes de publicar.
@@ -97,9 +98,9 @@ Nota: el doc de 33 piezas llamaba "crema" al `#FFFBE8`; en el manual ese es el *
 
 ## 9. Preguntas para cerrar la etapa
 
-1. Ciudad de WAU (¿Córdoba?).
+1. ~~Ciudad~~ → resuelto: Córdoba.
 2. Texto de la bio y link de Instagram.
-3. ¿390 profesionales o 600 agentes?
+3. ~~390 o 600~~ → resuelto: +390 profesionales (600 era de Mudafy).
 4. ¿Qué clientes se pueden nombrar?
 5. ¿Qué reels del 11/12 se grabaron y dónde están?
 6. ¿Existen las guías/plantillas que prometen los CTAs?
