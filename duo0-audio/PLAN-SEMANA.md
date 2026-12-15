@@ -42,3 +42,8 @@ Mediana de la cuenta ~5.100 vistas.
 - Arriba de la mediana: L2-05 Invitados 303.537 (407 coment., 760 compartidos, 1.008 guardados) · L1-02 Ma 18.707 · L2-09 POV "Esto existe" 8.115 · L2-03 Nena "vienen tus viejos" 7.181 · L2-02 Reina platos 5.845 · L3-01 Reina sillón 5.420 (en 14 h).
 - Patrón ganador: alguien llega a casa con hora/presión (invitados, viejos, POV) + hablarle a un familiar (Ma, Nena, Abu 3.742 en 4 h).
 - Flojos (<400): fin de año/Diciembre (118 y 352), mudanza (290), satisfying repetido (297), perro (199), hermano L1 (170). Evitar fiestas genéricas y satisfying sin gente; no repetir el mismo satisfying.
+
+## Lunes 14 (lote 4) al cierre — usar en lote 5
+- Ganador: L4-02 "Tenés una cita a las 22. Son las 20." 12.386 vistas en 10 h (2,4x mediana). Hacer 2-3 variantes de "cita/plan con hora" (primera cita, aniversario, te viene a buscar).
+- Medio: cumple hijo 2.578 · Abu 2.454 · viejos 1.925 · Ma cumple 1.629.
+- Flojos (<800): POV suegra dedo 508 · inmobiliaria 625 · platos 765 · suegra estacionando 579 (temprano). El tema "suegra" ya se gastó: pausarlo.
