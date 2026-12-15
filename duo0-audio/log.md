@@ -52,3 +52,4 @@
 | 2026-12-15 15:00 | L5-03 "Amigas a las 20" (motor Invitados) | "Vienen tus amigas a las 20. Son las 18." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dg-n4SGhwEg/ | 17913150915598865 |
 | 2026-12-15 16:30 | L5-07 "Ma, la siesta" (motor Ma) | "Ma, podés dormir la siesta mientras limpiamos por $31.000" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dg-yLQdhWx8/ | 18106326803387449 |
 | 2026-12-15 18:00 | L5-04 "Partido, los pibes" (motor Invitados) | "Partido a las 21. Vienen los pibes. Son las 19." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dg-8kCxi2XK/ | 18145421932621258 |
+| 2026-12-15 19:30 | L5-09 "Roommates" (exploración) | "Roommates: 3 meses discutiendo de quién es el turno" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dg_GyUNohHQ/ | 17909370606389589 |
