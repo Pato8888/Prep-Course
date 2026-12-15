@@ -47,3 +47,9 @@ Mediana de la cuenta ~5.100 vistas.
 - Ganador: L4-02 "Tenés una cita a las 22. Son las 20." 12.386 vistas en 10 h (2,4x mediana). Hacer 2-3 variantes de "cita/plan con hora" (primera cita, aniversario, te viene a buscar).
 - Medio: cumple hijo 2.578 · Abu 2.454 · viejos 1.925 · Ma cumple 1.629.
 - Flojos (<800): POV suegra dedo 508 · inmobiliaria 625 · platos 765 · suegra estacionando 579 (temprano). El tema "suegra" ya se gastó: pausarlo.
+
+## Martes 15 (lote 5) — armado 14/12 noche
+Motor "Invitados/cita" (5): Primera cita en tu casa a las 21 · Viene a cenar a las 21 · Vienen tus amigas a las 20 · Partido a las 21, vienen los pibes · Aniversario en casa a las 21.
+Motor "Ma" (2): Tía, los sobrinos · Ma, la siesta.
+Exploración (3): POV llegás del trabajo y la casa está limpia ("Esto existe.") · Roommates, el turno · Cosas que no vas a hacer este sábado: limpiar.
+Suegra en pausa.
