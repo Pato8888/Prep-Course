@@ -121,3 +121,8 @@ Vertical, celular a la altura de los ojos, misma campera, voz cerca del micrófo
 4. Reel 8 completo (5 frases).
 5. En off (solo voz, mismo lugar): textos de los Reels 1, 2, 5 y 6.
 Subir todo a **Piloto Reels / 01 Lora a cámara**.
+
+---
+## Estado del render (15/12)
+- Reel 10, 1 y 2: armados (`parrot-L1-*.mp4`), hoja de vistas `hoja-vistas-L1-parte1.jpg`.
+- Reels 1 y 2 usan **voz provisoria** de ElevenLabs ("Argie", mujer argentina): se reemplaza por la de Lora cuando grabe la hoja de arriba. Script: `build_parrot.py` + `specs.json`.

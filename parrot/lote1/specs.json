@@ -1,0 +1,357 @@
+[
+ {
+  "slug": "10-5-preguntas-pozo",
+  "speed": 1.06,
+  "hook_dur": 3.0,
+  "hook": [
+   "5 PREGUNTAS",
+   "ANTES DE INVERTIR",
+   "EN POZO"
+  ],
+  "keywords": [
+   "pozo",
+   "documentación",
+   "plazos",
+   "precio",
+   "cuotas",
+   "antecedentes",
+   "humana",
+   "transparencia",
+   "render",
+   "desarrollista",
+   "incluido",
+   "fijas",
+   "actualizan",
+   "etapa",
+   "avance"
+  ],
+  "closer_text": [
+   "Guardalo para cuando",
+   "te toque decidir."
+  ],
+  "segments": [
+   {
+    "src": "/tmp/claude-0/s/926565226940/scratchpad/lora/in/v3.mp4",
+    "words": "/tmp/claude-0/s/926565226940/scratchpad/lora/w3.json",
+    "ss": 2.4,
+    "to": 14.4,
+    "fix": {
+     "pos.": "pozo."
+    }
+   },
+   {
+    "src": "/tmp/claude-0/s/926565226940/scratchpad/lora/in/v7.mp4",
+    "words": "/tmp/claude-0/s/926565226940/scratchpad/lora/w7.json",
+    "ss": 0.0,
+    "to": 10.0,
+    "badge": "1 · DOCUMENTACIÓN"
+   },
+   {
+    "src": "/tmp/claude-0/s/926565226940/scratchpad/lora/in/v6.mp4",
+    "words": "/tmp/claude-0/s/926565226940/scratchpad/lora/w6.json",
+    "ss": 0.0,
+    "to": 16.8,
+    "badge": "2 · AVANCE DE OBRA",
+    "fix": {
+     "estima": "estimada",
+     "tapa": "etapa"
+    }
+   },
+   {
+    "src": "/tmp/claude-0/s/926565226940/scratchpad/lora/in/v4.mp4",
+    "words": "/tmp/claude-0/s/926565226940/scratchpad/lora/w4.json",
+    "ss": 0.0,
+    "to": 13.5,
+    "badge": "3 · QUÉ INCLUYE EL PRECIO",
+    "fix": {
+     "pota.": "cuota.",
+     "Tenía": "Tener"
+    }
+   },
+   {
+    "src": "/tmp/claude-0/s/926565226940/scratchpad/lora/in/v5.mp4",
+    "words": "/tmp/claude-0/s/926565226940/scratchpad/lora/w5.json",
+    "ss": 0.0,
+    "to": 12.2,
+    "badge": "4 · CUOTAS FIJAS O AJUSTABLES",
+    "fix": {
+     "se@1.0": "",
+     "haría": "sería",
+     "cuantos": "cuánto"
+    }
+   },
+   {
+    "src": "/tmp/claude-0/s/926565226940/scratchpad/lora/in/v2.mp4",
+    "words": "/tmp/claude-0/s/926565226940/scratchpad/lora/w2.json",
+    "ss": 0.0,
+    "to": 29.8,
+    "badge": "5 · QUIÉN ESTÁ DETRÁS",
+    "fix": {
+     "cuáles": "cuáles son"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "02-asi-va-guarida-x",
+  "hook_dur": 4.4,
+  "hide_subs_in_hook": true,
+  "hook": [
+   "VÉLEZ SARSFIELD",
+   "Y PERÚ.",
+   "ASÍ VA GUARIDA X"
+  ],
+  "keywords": [
+   "guarida",
+   "x",
+   "57",
+   "cincuenta",
+   "siete",
+   "externos",
+   "cochera",
+   "2028",
+   "nueva",
+   "córdoba",
+   "sierras"
+  ],
+  "closer_text": [
+   "Seguinos para ver",
+   "cómo sigue."
+  ],
+  "voice": "/tmp/claude-0/s/926565226940/scratchpad/voz/r02.mp3",
+  "words": "/tmp/claude-0/s/926565226940/scratchpad/voz/er02.json",
+  "stills": [
+   {
+    "a": 0,
+    "b": 4.4,
+    "img": "/tmp/claude-0/s/926565226940/scratchpad/web/img/guarida-obra-30-1.jpeg",
+    "from": [
+     0.5,
+     0.3,
+     1.4
+    ],
+    "to": [
+     0.5,
+     0.3,
+     1.65
+    ],
+    "label": "Foto real de obra"
+   },
+   {
+    "a": 4.4,
+    "b": 7.8,
+    "img": "/tmp/claude-0/s/926565226940/scratchpad/web/img/guarida-obra-30-2.jpeg",
+    "from": [
+     0.4,
+     0.3,
+     1.45
+    ],
+    "to": [
+     0.6,
+     0.3,
+     1.45
+    ],
+    "badge": "57 DEPTOS DE 1 DORMITORIO",
+    "label": "Foto real de obra"
+   },
+   {
+    "a": 7.8,
+    "b": 10.7,
+    "img": "/tmp/claude-0/s/926565226940/scratchpad/web/img/guarida-obra-30.jpeg",
+    "from": [
+     0.4,
+     0.45,
+     1.0
+    ],
+    "to": [
+     0.35,
+     0.45,
+     1.2
+    ],
+    "badge": "EXTERNOS · CON COCHERA",
+    "label": "Foto real de obra"
+   },
+   {
+    "a": 10.7,
+    "b": 14.2,
+    "img": "/tmp/claude-0/s/926565226940/scratchpad/web/img/guarida-obra-31.jpeg",
+    "from": [
+     0.5,
+     0.5,
+     1.0
+    ],
+    "to": [
+     0.5,
+     0.42,
+     1.2
+    ],
+    "badge": "NUEVA CÓRDOBA",
+    "label": "Foto real de obra"
+   },
+   {
+    "a": 14.2,
+    "b": 17.5,
+    "img": "/tmp/claude-0/s/926565226940/scratchpad/web/img/guarida-obra-30-3.jpeg",
+    "from": [
+     0.55,
+     0.5,
+     1.2
+    ],
+    "to": [
+     0.55,
+     0.5,
+     1.0
+    ],
+    "badge": "ENTREGA ABRIL 2028",
+    "label": "Foto real de obra"
+   },
+   {
+    "a": 17.5,
+    "b": 21.0,
+    "img": "/tmp/claude-0/s/926565226940/scratchpad/web/img/guarida-obra-31-1.jpeg",
+    "from": [
+     0.5,
+     0.5,
+     1.0
+    ],
+    "to": [
+     0.5,
+     0.55,
+     1.25
+    ],
+    "label": "Foto real de obra"
+   }
+  ]
+ },
+ {
+  "slug": "01-cuanto-pagarias",
+  "hook_dur": 3.1,
+  "hide_subs_in_hook": true,
+  "hook": [
+   "¿CUÁNTO PAGARÍAS",
+   "POR ESTE DEPTO?"
+  ],
+  "keywords": [
+   "general",
+   "paz",
+   "propios",
+   "balcón",
+   "asador",
+   "piscina",
+   "2029",
+   "esquiu",
+   "plano",
+   "contado"
+  ],
+  "closer_text": [
+   "Comentá ESQUIU",
+   "y te mandamos el plano."
+  ],
+  "voice": "/tmp/claude-0/s/926565226940/scratchpad/voz/r01.mp3",
+  "words": "/tmp/claude-0/s/926565226940/scratchpad/voz/er01.json",
+  "stills": [
+   {
+    "a": 0,
+    "b": 3.1,
+    "img": "/tmp/claude-0/s/926565226940/scratchpad/web/img/esquiu-brochure-facade-dusk-Bvawu7DU.png",
+    "from": [
+     0.56,
+     0.5,
+     1.0
+    ],
+    "to": [
+     0.56,
+     0.5,
+     1.12
+    ],
+    "label": "Imagen de referencia"
+   },
+   {
+    "a": 3.1,
+    "b": 5.8,
+    "img": "/tmp/claude-0/s/926565226940/scratchpad/web/img/esquiu-brochure-rooftop-sunset-BXGzfr5I.png",
+    "from": [
+     0.5,
+     0.55,
+     1.0
+    ],
+    "to": [
+     0.5,
+     0.5,
+     1.12
+    ],
+    "badge": "1 DORMITORIO · GENERAL PAZ",
+    "label": "Imagen de referencia"
+   },
+   {
+    "a": 5.8,
+    "b": 11.1,
+    "card": [
+     "47,86 m²",
+     "PROPIOS",
+     "con balcón y asador"
+    ]
+   },
+   {
+    "a": 11.1,
+    "b": 12.9,
+    "img": "/tmp/claude-0/s/926565226940/scratchpad/web/img/esquiu-brochure-rooftop-sunset-BXGzfr5I.png",
+    "from": [
+     0.45,
+     0.3,
+     1.5
+    ],
+    "to": [
+     0.45,
+     0.28,
+     1.7
+    ],
+    "badge": "TERRAZA CON PISCINA",
+    "label": "Imagen de referencia"
+   },
+   {
+    "a": 12.9,
+    "b": 16.4,
+    "img": "/tmp/claude-0/s/926565226940/scratchpad/web/img/esquiu-brochure-facade-dusk-Bvawu7DU.png",
+    "from": [
+     0.5,
+     0.45,
+     1.15
+    ],
+    "to": [
+     0.62,
+     0.45,
+     1.15
+    ],
+    "badge": "ENTREGA AGOSTO 2029",
+    "label": "Imagen de referencia"
+   },
+   {
+    "a": 16.4,
+    "b": 20.6,
+    "card": [
+     "USD 69.922",
+     "DE CONTADO",
+     "1 dormitorio · Esquiú 556"
+    ]
+   },
+   {
+    "a": 20.6,
+    "b": 24.0,
+    "img": "/tmp/claude-0/s/926565226940/scratchpad/web/img/esquiu-brochure-facade-dusk-Bvawu7DU.png",
+    "from": [
+     0.56,
+     0.5,
+     1.12
+    ],
+    "to": [
+     0.56,
+     0.5,
+     1.0
+    ],
+    "badge": "COMENTÁ ESQUIU",
+    "label": "Imagen de referencia"
+   }
+  ]
+ }
+]
