@@ -13,8 +13,8 @@ Números: todos de parrotdesarrollos.com/esquiu-depto-en-venta y de las páginas
 | 0–3 | Fachada de Esquiú 556 al atardecer, zoom lento | (en off) "¿Cuánto pagarías por este departamento?" | Hook · rótulo "imagen de referencia" |
 | 3–7 | Terraza con piscina | "Un dormitorio en General Paz." | 1 DORMITORIO · GENERAL PAZ |
 | 7–11 | Plano del 1° C | "Cuarenta y ocho metros propios, con balcón y asador." | 47,86 m² PROPIOS · BALCÓN CON ASADOR |
-| 11–14 | S.U.M. | "Piscina y SUM en la terraza. Entrega agosto 2029." | ENTREGA AGOSTO 2029 |
-| 14–18 | Lora a cámara | "Setenta mil dólares de contado. Exactamente, sesenta y nueve mil novecientos veintidós." | **USD 69.922 DE CONTADO** |
+| 11–14 | S.U.M. | "Terraza con piscina. Entrega agosto 2029." | ENTREGA AGOSTO 2029 |
+| 14–18 | Lora a cámara | "Sesenta y nueve mil novecientos veintidós dólares de contado." | **USD 69.922 DE CONTADO** |
 | 18–20 | Logo animado | — | Comentá ESQUIU |
 **CTA:** "Comentá ESQUIU y te mando el plano."
 **Caption, 1ª línea:** 1 dormitorio en General Paz: USD 69.922 de contado. Comentá ESQUIU y te mandamos el plano.
@@ -26,9 +26,9 @@ Números: todos de parrotdesarrollos.com/esquiu-depto-en-venta y de las páginas
 | 0–3 | Foto real de obra desde la esquina (animada, Higgsfield) | "Vélez Sarsfield y Perú. Así va Guarida X." | Hook |
 | 3–7 | Ladrillo visto, foto real | "Cincuenta y siete departamentos de un dormitorio." | 57 DEPTOS DE 1 DORMITORIO |
 | 7–11 | Albañil trabajando (foto real) | "Todos externos y con cochera." | EXTERNOS · CON COCHERA |
-| 11–15 | Losa desde arriba (foto real) | "A metros del Parque Sarmiento y de las facultades." | ENTREGA ABRIL 2028 |
+| 11–15 | Losa desde arriba (foto real) | "En Nueva Córdoba, con vistas a las sierras." | ENTREGA ABRIL 2028 |
 | 15–18 | Logo animado | "El mes que viene, te muestro cómo sigue." | — |
-**CTA:** Mandáselo a quien estudia en Nueva Córdoba.
+**CTA:** Mandáselo a quien quiere invertir en Nueva Córdoba.
 **Caption:** Guarida X, Nueva Córdoba: así está la obra hoy. 57 deptos de 1 dormitorio, entrega abril 2028.
 
 ## 3 · 12:00 · "m² propios, comunes y totales" · 25 s
@@ -57,10 +57,10 @@ Números: todos de parrotdesarrollos.com/esquiu-depto-en-venta y de las páginas
 
 ## 5 · 15:00 · "El más accesible del barrio" · 20 s
 ⚠ **Necesita el OK de Parrot.** Sin nombres de edificios (la guía prohíbe nombrar a otras empresas).
-**Hook:** 7 EDIFICIOS EN VENTA / **A MENOS DE 620 METROS**
+**Hook:** 7 EDIFICIOS EN VENTA / **EN EL BARRIO**
 | Seg | Se ve | Lora dice (en off) | Texto |
 |---|---|---|---|
-| 0–4 | Mapa de General Paz, aparecen 7 puntos grises | "Hay siete edificios en venta a menos de seiscientos metros." | Hook |
+| 0–4 | Mapa de General Paz, aparecen 7 puntos grises | "Hay siete edificios en venta cerca de Esquiú 556." | Hook |
 | 4–10 | Barras finas que crecen: de USD 85.000 a USD 114.615 | "Su departamento de un dormitorio más barato va de ochenta y cinco a ciento catorce mil dólares." | USD 85.000 – 114.615 |
 | 10–15 | Aparece el punto verde: Esquiú 556 | "En Esquiú 556, el de un dormitorio arranca en sesenta y nueve mil novecientos veintidós." | **USD 69.922** |
 | 15–18 | Fachada, imagen de referencia | — | Precios de contado publicados por cada desarrolladora |
@@ -72,8 +72,8 @@ Números: todos de parrotdesarrollos.com/esquiu-depto-en-venta y de las páginas
 | Seg | Se ve | Lora dice (en off) | Texto |
 |---|---|---|---|
 | 0–3 | Foto real de la demolición (animada) | "Esto era una casa en General Paz." | Hook |
-| 3–7 | Toma de hoy, mismo encuadre | "Hoy es el terreno de Esquiú 556." | HOY |
-| 7–12 | Fundido a la fachada (imagen de referencia) | "Ocho pisos, terraza con piscina. Entrega agosto 2029." | AGOSTO 2029 · imagen de referencia |
+| 3–7 | Toma de hoy, mismo encuadre | "Así está hoy. Acá va Esquiú 556." | HOY |
+| 7–12 | Fundido a la fachada (imagen de referencia) | "Ocho plantas y terraza con piscina. Entrega agosto 2029." | AGOSTO 2029 · imagen de referencia |
 | 12–15 | Logo | "Seguinos y lo ves crecer." | — |
 **CTA:** Seguinos para ver cómo sigue.
 
@@ -115,7 +115,7 @@ Número en pantalla por pregunta: 1 DOCUMENTACIÓN · 2 AVANCE DE OBRA · 3 QUÉ
 
 ## Hoja para Lora (una sesión de ~30 min, en la terraza de las "5 preguntas")
 Vertical, celular a la altura de los ojos, misma campera, voz cerca del micrófono. Cada frase, 2 tomas.
-1. "Setenta mil dólares de contado. Exactamente, sesenta y nueve mil novecientos veintidós." (Reel 1)
+1. "Sesenta y nueve mil novecientos veintidós dólares de contado." (Reel 1)
 2. Reel 3 completo (5 frases de la tabla).
 3. "Nosotros lo ponemos en pantalla: sesenta y nueve mil novecientos veintidós dólares." (Reel 4)
 4. Reel 8 completo (5 frases).
