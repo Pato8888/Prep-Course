@@ -50,3 +50,4 @@
 | 2026-12-15 12:00 | L5-02 "Cena, el vino" (motor Invitados/cita) | "Viene a cenar a las 21. Son las 19." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dg-TStuBh9l/ | 17909330844607394 |
 | 2026-12-15 13:30 | L5-08 "POV llegás" (exploración POV) | "POV: llegás del trabajo y la casa está limpia" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dg-dp-MtBFx/ | 18113751986312428 |
 | 2026-12-15 15:00 | L5-03 "Amigas a las 20" (motor Invitados) | "Vienen tus amigas a las 20. Son las 18." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dg-n4SGhwEg/ | 17913150915598865 |
+| 2026-12-15 16:30 | L5-07 "Ma, la siesta" (motor Ma) | "Ma, podés dormir la siesta mientras limpiamos por $31.000" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dg-yLQdhWx8/ | 18106326803387449 |
