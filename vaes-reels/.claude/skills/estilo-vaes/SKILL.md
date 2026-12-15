@@ -5,41 +5,57 @@ description: Estilo de Reels educativos de VAES Propiedades. Usar SIEMPRE que se
 
 # Estilo de Reels educativos VAES
 
-Adaptado del sistema Duo0 (formato A "explicado"), con la identidad de VAES.
+Fuente principal: "GUÍA CLAUDE" de la agencia (Drive › Vaes | Administración › VAES ADMI | Contenido). Si algo de acá choca con esa guía, gana la guía. Cada regla nueva que dé la clienta o la agencia se suma acá.
 
-## Look
-- MP4 vertical 1080x1920, 30 fps, H.264, audio AAC.
-- Paleta: **rojo VAES #C8202C** + **blanco**, y negro para sombras. Nada más.
-- Tipografía: Montserrat (como en sus placas actuales: mayúsculas gruesas).
-  - Título/hook: ExtraBold 72 px, MAYÚSCULAS, blanco con sombra. La palabra clave va en **caja roja con texto blanco** (como su placa "¿SABÉS TODO LO QUE PASA").
-  - Bajada: Regular 44 px, blanco.
-  - Subtítulos: Bold 54 px, blanco, máx. 2 líneas de ~6 palabras.
-  - Datos y números (cuotas, sueldos, %): caja blanca con texto rojo.
-- Zona segura: texto entre y=230 y y=1440, libres los 230 px de la derecha. Nunca texto abajo.
-- Marca de agua: logo VAES blanco, 170 px, 40% opacidad, arriba a la izquierda.
-- Placa final 1 s: fondo blanco, logo VAES rojo + "linktr.ee/Vaesinmobiliaria".
+## Cómo trabajar
+- Castellano simple, sin términos técnicos.
+- Antes de exportar: storyboard o borrador y esperar OK.
+- Solo la tipografía, los logos, la animación del logo y los efectos de sonido de la carpeta de marca (`marca/`). Nunca tocar originales: trabajar sobre copias.
+- La clienta es muy meticulosa: revisar alineaciones, márgenes y tamaños parejos.
 
-## Dos formatos educativos
-| | A · Cara del equipo | B · Voz en off |
-|---|---|---|
-| Cuándo | dudas, mitos, "¿es buen momento?", A vs B | números, comparaciones banco por banco, paso a paso |
-| Imagen | alguien de VAES a cámara (lo graban ellos con el guion que armamos) | tomas de propiedades de VAES + placas con datos |
-| Audio | voz real + música muy baja | voz en off ElevenLabs (voz argentina, a definir) + música suave |
-| Ritmo | cortar pausas >0,1 s, punch-in en cada número | cambio de toma o placa cada 2,5–4 s |
+## Marca
+- Se escribe siempre **VAES**, en mayúsculas.
+- Dos áreas en el mismo feed:
+  - **VAES Propiedades** (compra, venta, créditos): fondos blancos #FFFFFF / #F7F7F7. Serio, con datos concretos.
+  - **VAES Administración** (alquileres): fondos grises. Serio y tranquilizador. Si habla de derechos y obligaciones, letra chica: "En líneas generales. Siempre revisá tu contrato."
+- Colores (ningún otro): rojo **#CF102D**, negro #231F1F, blanco #FFFFFF, gris claro #DFDFDF, gris de fondo #EBEBEB, marrón #544B3E (solo apoyo).
+- Tipografía **Clarity City** (`marca/tipografia/`): ExtraBold títulos y palabras clave; SemiBold o Regular textos; Regular letra chica.
+- Logo (`marca/logo/`): blanco sobre fondos oscuros o fotos, rojo sobre claros. Chico, legible, con aire alrededor.
+- Nada de memes, stickers, emojis en el diseño ni efectos exagerados. Solo íconos finos de línea en rojo.
+- Voseo y tildes ("pagás", "mirá", "escribinos"). Números a la argentina: USD 80.000 · 5,2 %.
 
-## Estructura (25–40 s)
-1. Hook 0–3 s: pregunta o error caro, con número si se puede. "¿Cuánto tenés que ganar para un crédito hipotecario?" / "Seña y reserva NO son lo mismo".
-2. Respuesta corta 3–8 s: el dato principal en caja.
-3. Desarrollo 8–30 s: 2 a 4 puntos, uno por placa.
-4. Cierre: CTA con palabra clave ("Comentá CRÉDITO y te pasamos la simulación") + "Guardalo".
+## Reels hablados a cámara (formato A)
+- 1080x1920, 30 fps, MP4.
+- Cortar pausas, muletillas ("eh", "este", "o sea", "bueno") y frases repetidas.
+- Gancho en los primeros 3 s: pregunta o número, sin saludo. Texto del gancho sin caja: blanco con sombra, una frase entrando de cada lado o con zoom; la voz arranca desde los 0,5 s.
+- Subtítulos de 1 a 3 palabras, sincronizados, que nunca terminen en palabra débil (de, la, que, en…). Alternar dos modos: caja roja por línea con letras blancas / letras blancas con sombra sin caja. Palabras clave en ExtraBold, mismo tamaño. Nunca tapan cara ni cintura.
+- 2 a 4 gráficos de apoyo con la marca (precios, porcentajes, listas), a pantalla completa o en cuadrado arriba o abajo.
+- **Sin música** (se agrega después). Pocos efectos de sonido, solo los de la carpeta, bajos.
+- El CTA lo dice la persona.
+- Cierre: animación del logo (`ANIMACION_LOGO_VAES.mov`, en Drive › video logo) sobre **fondo blanco**, 3 s.
 
-## Fórmulas de hook que ya funcionaron en la cuenta
-- "A o B? No son lo mismo." (boleto vs escritura)
-- "Esto es lo que tenés que ganar para…" (número concreto)
-- "Hicimos la simulación: la cuota queda cerca de un alquiler."
+## Reels sin nadie a cámara (formato B, animación)
+- Proceso: guion para la voz en off + lista de fotos → recibo voz y fotos → storyboard → render.
+- Nunca todo animado: fotos reales con movimiento suave y gráficos encima. Sin fondo gris liso.
+- Música deep house chill de Pixabay, libre de derechos (sin Content ID), sin voces, sin bombo marcado, bien bajita. Ideal: arranca suave y rompe en el dato principal.
+
+## Zonas seguras
+- En 1080x1920: nada importante en los primeros ~250 px de arriba, ni en los últimos ~350 px de abajo, ni en el costado derecho (botones).
+- No repetir fondos ni fotos.
+
+## Estructura educativa (25–40 s)
+1. Gancho 0–3 s: pregunta o error caro, con número si se puede.
+2. Respuesta corta: el dato principal en un gráfico.
+3. Desarrollo: 2 a 4 puntos, uno por gráfico.
+4. Cierre: la persona dice el CTA con palabra clave (CRÉDITO / TASAR / INFO) + "guardalo".
+
+## Lo que ya funcionó en la cuenta (ver voice.md)
+- "A o B? No son lo mismo." (boleto vs escritura, 3.957 vistas)
+- "Esto es lo que tenés que ganar para…" (3.554 vistas, 23 guardados)
+- Simulación de cuota de crédito (3.393 vistas)
+- Consejos sin número → menos de 800 vistas. Evitar.
 
 ## Nunca
 - Consejo sin número o sin ejemplo.
 - Datos de bancos sin fecha de vigencia.
-- Personas hechas con IA. Solo gente real de VAES.
-- Texto abajo de la pantalla.
+- Personas hechas con IA.
