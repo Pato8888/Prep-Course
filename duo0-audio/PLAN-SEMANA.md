@@ -53,3 +53,8 @@ Motor "Invitados/cita" (5): Primera cita en tu casa a las 21 · Viene a cenar a 
 Motor "Ma" (2): Tía, los sobrinos · Ma, la siesta.
 Exploración (3): POV llegás del trabajo y la casa está limpia ("Esto existe.") · Roommates, el turno · Cosas que no vas a hacer este sábado: limpiar.
 Suegra en pausa.
+
+## Martes 15 (lote 5) al cierre (16/12 01:30 UTC) — usar en lote 6
+- Ganador: L5-01 "Primera cita en casa" 24.142 vistas, 31 comentarios (4,7x mediana). Segundo motor "cita" que gana (L4-02 Cita 12.386).
+- Resto flojo (pocas horas aún): Cena vino 3.603 · Partido pibes 1.769 · Tía sobrinos 1.608 · Amigas 1.474 · POV llegás 1.349 · Ma siesta 956 · Roommates 538.
+- Para lote 6: 3 variantes de "cita/pareja con hora límite" (primera cita, cita de Tinder, él/ella viene a conocer tu casa). Bajar roommates y tía.
