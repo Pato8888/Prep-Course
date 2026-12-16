@@ -60,3 +60,4 @@
 | 2026-12-16 12:00 | L6-02 "Conocer casa" (motor cita) | "Viene a conocer tu casa por primera vez. Son las 19." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhA4FppBan_/ | ver lote6/publicados.json |
 | 2026-12-16 13:30 | L6-08 "De a 1" (exploración) | "Solo el baño y la cocina. ¿Para qué dos?" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhBCY5Ft8vP/ | ver lote6/publicados.json |
 | 2026-12-16 15:00 | L6-03 "Ex cosas" (motor cita) | "Viene tu ex a buscar sus cosas. Son las 18." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhBMqMqQI3l/ | ver lote6/publicados.json |
+| 2026-12-16 16:30 | L6-07 "Pa partido" (motor familiar) | "Pa, podés mirar el partido sin limpiar por $31.000" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhBW-HxhsTH/ | ver lote6/publicados.json |
