@@ -58,3 +58,4 @@
 | 2026-12-16 09:00 | L6-01 "Tinder" (motor cita) | "Cita de Tinder en tu casa a las 22. Son las 20." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhAjiHLzQLA/ | ver lote6/publicados.json |
 | 2026-12-16 10:30 | L6-06 "Ma novela" (motor familiar) | "Ma, podés ver tu novela sin limpiar por $31.000" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhAt05FRvzK/ | ver lote6/publicados.json |
 | 2026-12-16 12:00 | L6-02 "Conocer casa" (motor cita) | "Viene a conocer tu casa por primera vez. Son las 19." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhA4FppBan_/ | ver lote6/publicados.json |
+| 2026-12-16 13:30 | L6-08 "De a 1" (exploración) | "Solo el baño y la cocina. ¿Para qué dos?" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhBCY5Ft8vP/ | ver lote6/publicados.json |
