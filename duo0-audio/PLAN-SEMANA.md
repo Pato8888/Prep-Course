@@ -58,3 +58,6 @@ Suegra en pausa.
 - Ganador: L5-01 "Primera cita en casa" 24.142 vistas, 31 comentarios (4,7x mediana). Segundo motor "cita" que gana (L4-02 Cita 12.386).
 - Resto flojo (pocas horas aún): Cena vino 3.603 · Partido pibes 1.769 · Tía sobrinos 1.608 · Amigas 1.474 · POV llegás 1.349 · Ma siesta 956 · Roommates 538.
 - Para lote 6: 3 variantes de "cita/pareja con hora límite" (primera cita, cita de Tinder, él/ella viene a conocer tu casa). Bajar roommates y tía.
+
+## Miércoles 16 (lote 6) — producido 16/12 02:00 UTC
+Mezcla: 5 motor cita/hora límite (Tinder, conocer tu casa, ex busca sus cosas, videollamada jefe, segunda cita) · 2 familiar (Ma novela, Pa partido) · 3 exploración (de a 1 light, POV viernes sin recargo, "mandáselo a quien no lava su taza").
