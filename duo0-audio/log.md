@@ -55,3 +55,4 @@
 | 2026-12-15 19:30 | L5-09 "Roommates" (exploración) | "Roommates: 3 meses discutiendo de quién es el turno" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dg_GyUNohHQ/ | 17909370606389589 |
 | 2026-12-15 21:00 | L5-05 "Aniversario" (motor Invitados/cita) | "Aniversario en casa a las 21. Son las 19." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dg_RJ2AhZ_h/ | ver lote5/publicados.json |
 | 2026-12-15 22:30 | L5-10 "Sábado lista" (exploración) | "Cosas que no vas a hacer este sábado: limpiar." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dg_bbizBf3d/ | ver lote5/publicados.json |
+| 2026-12-16 09:00 | L6-01 "Tinder" (motor cita) | "Cita de Tinder en tu casa a las 22. Son las 20." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhAjiHLzQLA/ | ver lote6/publicados.json |
