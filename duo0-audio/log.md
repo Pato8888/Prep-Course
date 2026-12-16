@@ -57,3 +57,4 @@
 | 2026-12-15 22:30 | L5-10 "Sábado lista" (exploración) | "Cosas que no vas a hacer este sábado: limpiar." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dg_bbizBf3d/ | ver lote5/publicados.json |
 | 2026-12-16 09:00 | L6-01 "Tinder" (motor cita) | "Cita de Tinder en tu casa a las 22. Son las 20." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhAjiHLzQLA/ | ver lote6/publicados.json |
 | 2026-12-16 10:30 | L6-06 "Ma novela" (motor familiar) | "Ma, podés ver tu novela sin limpiar por $31.000" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhAt05FRvzK/ | ver lote6/publicados.json |
+| 2026-12-16 12:00 | L6-02 "Conocer casa" (motor cita) | "Viene a conocer tu casa por primera vez. Son las 19." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhA4FppBan_/ | ver lote6/publicados.json |
