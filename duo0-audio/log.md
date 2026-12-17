@@ -63,3 +63,4 @@
 | 2026-12-16 16:30 | L6-07 "Pa partido" (motor familiar) | "Pa, podés mirar el partido sin limpiar por $31.000" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhBW-HxhsTH/ | ver lote6/publicados.json |
 | 2026-12-16 18:00 | L6-04 "Jefe videollamada" (motor hora límite) | "Videollamada con tu jefe a las 9. Se ve el living." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhBhR6Xzy2b/ | ver lote6/publicados.json |
 | 2026-12-16 19:30 | L6-09 "POV viernes" (exploración) | "POV: es viernes, volvés a casa y ya está limpia" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhBrp3vgRKe/ | ver lote6/publicados.json |
+| 2026-12-16 21:00 | L6-05 "Segunda cita" (motor cita) | "Segunda cita en tu casa a las 21. Son las 19." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhB13XthECM/ | ver lote6/publicados.json |
