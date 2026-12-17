@@ -67,3 +67,6 @@ Mezcla: 5 motor cita/hora límite (Tinder, conocer tu casa, ex busca sus cosas, 
 - Flojos: Conocer casa 2.551 · Jefe 1.576 · Segunda cita 1.317 (pocas horas) · Ma novela 1.003 · De a 1 599 · POV viernes 593 · Pa partido 451.
 - Familiares (Ma/Pa) caen dos días seguidos: bajar a 1 por día. "De a 1" no rindió.
 - L6-10 Taza NO se publicó: el contenedor se reinició y se perdieron el video renderizado, el material crudo y la clave de publicación.
+
+## Jueves 17 (lote 7) — guiones escritos 17/12 02:00 UTC (render y programación pendientes de rearmar el entorno)
+Mezcla ajustada: 6 cita/ex/pareja (ex quiere hablar, se queda a dormir, crush peli, "siempre está así", volvés con tu ex, amigas conocen a tu novio) · 1 familiar (Ma familia) · 3 exploración (POV ex ve tus historias, red flag/green flag, ropa en la silla). Sin "de a 1" (no rindió el 16).
