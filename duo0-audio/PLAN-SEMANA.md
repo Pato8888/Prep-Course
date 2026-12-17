@@ -61,3 +61,9 @@ Suegra en pausa.
 
 ## Miércoles 16 (lote 6) — producido 16/12 02:00 UTC
 Mezcla: 5 motor cita/hora límite (Tinder, conocer tu casa, ex busca sus cosas, videollamada jefe, segunda cita) · 2 familiar (Ma novela, Pa partido) · 3 exploración (de a 1 light, POV viernes sin recargo, "mandáselo a quien no lava su taza").
+
+## Miércoles 16 (lote 6) al cierre (17/12 01:30 UTC)
+- Ganadores: L6-03 "Viene tu ex a buscar sus cosas" 32.127 vistas · L6-01 "Cita de Tinder" 22.875 (44 compartidos). Motor cita/pareja confirmado 3 días seguidos.
+- Flojos: Conocer casa 2.551 · Jefe 1.576 · Segunda cita 1.317 (pocas horas) · Ma novela 1.003 · De a 1 599 · POV viernes 593 · Pa partido 451.
+- Familiares (Ma/Pa) caen dos días seguidos: bajar a 1 por día. "De a 1" no rindió.
+- L6-10 Taza NO se publicó: el contenedor se reinició y se perdieron el video renderizado, el material crudo y la clave de publicación.
