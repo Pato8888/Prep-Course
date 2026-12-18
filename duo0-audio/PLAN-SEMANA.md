@@ -70,3 +70,8 @@ Mezcla: 5 motor cita/hora límite (Tinder, conocer tu casa, ex busca sus cosas, 
 
 ## Jueves 17 (lote 7) — guiones escritos 17/12 02:00 UTC (render y programación pendientes de rearmar el entorno)
 Mezcla ajustada: 6 cita/ex/pareja (ex quiere hablar, se queda a dormir, crush peli, "siempre está así", volvés con tu ex, amigas conocen a tu novio) · 1 familiar (Ma familia) · 3 exploración (POV ex ve tus historias, red flag/green flag, ropa en la silla). Sin "de a 1" (no rindió el 16).
+
+## Viernes 18: recuperación tras reinicio del contenedor
+- Jueves 17 sin publicaciones (material del Drive quedó privado). Material recuperado el viernes 16:45 ART; L6-10 y lote 7 renderizados.
+- Viernes 16:55: la publicación falló. Meta invalidó los tokens ("the user changed their password or Facebook has changed the session"). Hay que regenerar tokens (Explorador + /setup) antes de publicar.
+- Cuando vuelva el token: publicar L6-10 Taza + lote 7 (empezando por ex-hablar, crush-peli, volves-ex, dormir). No escribir lotes nuevos hasta publicar lo ya armado.
