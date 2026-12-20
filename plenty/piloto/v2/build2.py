@@ -29,15 +29,17 @@ def foto(n):
     return Image.open(p).convert('RGB')
 _fotos = {}
 def F(n):
-    if n not in _fotos: _fotos[n] = foto(n)
+    if n not in _fotos: _fotos[n] = Image.open(os.path.join(B, n)).convert('RGB') if isinstance(n, str) else foto(n)
     return _fotos[n]
 
-def cover(src, w, h, z=1.0, f=(0.5, 0.5)):
-    S = src.width; r = w / h
-    cw, ch = (S, S / r) if r > 1 else (S * r, S)
+def caja(src, w, h, z=1.0, f=(0.5, 0.5)):
+    SW, SH = src.size; r = w / h
+    cw, ch = (SW, SW / r) if SW / SH < r else (SH * r, SH)
     cw /= z; ch /= z
-    cx = min(max(f[0] * S, cw / 2), S - cw / 2); cy = min(max(f[1] * S, ch / 2), S - ch / 2)
-    return src.crop((cx - cw / 2, cy - ch / 2, cx + cw / 2, cy + ch / 2)).resize((w, h), Image.BILINEAR)
+    cx = min(max(f[0] * SW, cw / 2), SW - cw / 2); cy = min(max(f[1] * SH, ch / 2), SH - ch / 2)
+    return (cx - cw / 2, cy - ch / 2, cx + cw / 2, cy + ch / 2)
+def cover(src, w, h, z=1.0, f=(0.5, 0.5)):
+    return src.crop(caja(src, w, h, z, f)).resize((w, h), Image.BILINEAR)
 
 def tokens(txt):
     """'HOLA *MUNDO LINDO*' -> [(palabra, resaltada)]"""
@@ -95,18 +97,18 @@ def cabecera(im, oscuro=False):
 def pie(im, col=BLANCO):
     d = ImageDraw.Draw(im); f = fnt('p6', 26); d.text((70, 1390), 'Fábrica de colchones desde 1975', font=f, fill=col + (230,))
 
-def sello(im, txt, t, col=CORAL, y=1000):
+def sello(im, txt, t, col=CORAL, y=1000, size=130):
     if t < 0: return
     p = ease(t / 0.16); sc = 2.2 - 1.2 * p
-    f = fnt('anton', 130); tw = f.getlength(txt)
-    lay = Image.new('RGBA', (int(tw + 120), 230), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
-    d.rounded_rectangle([8, 8, lay.width - 8, 222], 18, outline=col + (255,), width=12)
-    d.text((60, 28), txt, font=f, fill=col + (255,))
+    f = fnt('anton', size); tw = f.getlength(txt); hh = int(size * 1.77)
+    lay = Image.new('RGBA', (int(tw + 120), hh), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+    d.rounded_rectangle([8, 8, lay.width - 8, hh - 8], 18, outline=col + (255,), width=12)
+    d.text((60, int(size * 0.2)), txt, font=f, fill=col + (255,))
     lay = lay.rotate(-9, expand=True, resample=Image.BICUBIC)
     lay = lay.resize((int(lay.width * sc), int(lay.height * sc)), Image.BICUBIC)
     a = lay.split()[3].point(lambda v: int(v * min(1, p * 1.5))); lay.putalpha(a)
     im.alpha_composite(lay, (int(W / 2 - lay.width / 2), int(y - lay.height / 2)))
-    TEXT_BOXES.append((W / 2 - tw / 2, y - 100, W / 2 + tw / 2, y + 100))
+    TEXT_BOXES.append((W / 2 - tw / 2, y - hh * 0.45, W / 2 + tw / 2, y + hh * 0.45))
 
 # ---------- escenas ----------
 def esc_negro(s, t):
@@ -147,7 +149,12 @@ def esc_titulo(s, t):
             tx = ' '.join(w for w, _ in l); d.text((70, y + 22), tx, font=f, fill=txt); TEXT_BOXES.append((70, y + 22, 70 + f.getlength(tx), y + 70)); y += s.get('sub_size', 40) * 1.3
     if s.get('nota'):
         f = fnt('p4', 26); d.text((70, y + 40), s['nota'], font=f, fill=(txt + (200,))); TEXT_BOXES.append((70, y + 40, 70 + f.getlength(s['nota']), y + 75))
-    if s.get('sello'): sello(im, s['sello'][0], t - s['sello'][1], y=s['sello'][2] if len(s['sello']) > 2 else 1000)
+    if s.get('emoji'):
+        p = ease(t / 0.3); sz = int(s.get('emoji_size', 300) * (0.5 + 0.5 * p) * (1 + 0.04 * math.sin(t * 9)))
+        e = Image.new('RGBA', (160, 160), (0, 0, 0, 0)); ImageDraw.Draw(e).text((0, 0), s['emoji'], font=EMO, embedded_color=True)
+        e = e.crop(e.getbbox()).resize((sz, sz)); im.alpha_composite(e, (int(W / 2 - sz / 2), int(s.get('emoji_y', 1000) - sz / 2)))
+    if s.get('sello'):
+        sl = s['sello']; sello(im, sl[0], t - sl[1], col=ROJO if s.get('sello_rojo') else CORAL, y=sl[2] if len(sl) > 2 else 1000, size=s.get('sello_size', 130))
     if s.get('pie', True): pie(im, txt if not s.get('foto') else BLANCO)
     return im
 
@@ -252,7 +259,44 @@ def esc_final(s, t):
     if pp > 0.5: d.text((W / 2, 1010 + 50 * sc), tx, font=f, fill=BLANCO, anchor='mm')
     return im
 
-ESC = {'negro': esc_negro, 'titulo': esc_titulo, 'noticia': esc_noticia, 'lista': esc_lista, 'contador': esc_contador,
+def esc_memoriam(s, t):
+    im = Image.new('RGBA', (W, H), NEGRO + (255,)); d = ImageDraw.Draw(im)
+    d.text((W / 2, 300), 'EN MEMORIA DE', font=fnt('p4', 34), fill=GRIS, anchor='mm'); TEXT_BOXES.append((380, 280, 700, 320))
+    # retrato en blanco y negro con marco
+    fw, fh = 760, 520; x0, y0 = (W - fw) // 2, 370
+    ph = cover(F(s['foto']), fw, fh, 1.0 + 0.06 * t / s['d'], s.get('f', (0.5, 0.5))).convert('L').convert('RGB')
+    d.rectangle([x0 - 34, y0 - 34, x0 + fw + 34, y0 + fh + 34], fill=(70, 60, 45)); d.rectangle([x0 - 22, y0 - 22, x0 + fw + 22, y0 + fh + 22], fill=(200, 185, 150))
+    d.rectangle([x0 - 10, y0 - 10, x0 + fw + 10, y0 + fh + 10], fill=(25, 22, 18)); im.paste(ph, (x0, y0))
+    # cinta negra de luto en la esquina
+    d.polygon([(x0 + fw - 90, y0 - 34), (x0 + fw + 34, y0 - 34), (x0 + fw + 34, y0 + 90)], fill=NEGRO)
+    y = titular(im, s['nombre'], 0, 960, s.get('size', 72), 660, t, color=BLANCO, rate=0.05, center=True, lh=1.2) + 25
+    if t > 0.5: d.text((W / 2, y + 30), s['fechas'], font=fnt('p6', 40), fill=GRIS, anchor='mm'); TEXT_BOXES.append((300, y + 5, 780, y + 55))
+    if t > 1.0:
+        f = fnt('p4', 38)
+        for j, l in enumerate(layout(s['epitafio'], f, 660)):
+            tx = ' '.join(w for w, _ in l); d.text((W / 2, y + 100 + j * 50), tx, font=f, fill=(220, 220, 220), anchor='mm')
+            TEXT_BOXES.append((W / 2 - f.getlength(tx) / 2, y + 75 + j * 50, W / 2 + f.getlength(tx) / 2, y + 125 + j * 50))
+    return im
+
+def esc_lupa(s, t):
+    """Foto a pantalla completa que se acerca a un punto y lo marca con un círculo."""
+    im = Image.new('RGBA', (W, H), NEGRO + (255,)); src = F(s['foto'])
+    z = s.get('z0', 1.0) + (s.get('z1', 1.6) - s.get('z0', 1.0)) * ease(t / (s['d'] * 0.7))
+    bx = caja(src, W, H, z, s['punto']); im.paste(src.crop(bx).resize((W, H), Image.BILINEAR), (0, 0))
+    px = (s['punto'][0] * src.width - bx[0]) / (bx[2] - bx[0]) * W; py = (s['punto'][1] * src.height - bx[1]) / (bx[3] - bx[1]) * H
+    g = Image.new('RGBA', (W, 700), (0, 0, 0, 0)); gd = ImageDraw.Draw(g)
+    for i in range(700): gd.line([(0, i), (W, i)], fill=(0, 0, 0, int(200 * (1 - i / 700))))
+    im.alpha_composite(g, (0, 0)); d = ImageDraw.Draw(im)
+    if t > s.get('t_circ', 0.4):
+        p = ease((t - s.get('t_circ', 0.4)) / 0.3); r = s.get('r', 110) * (1.6 - 0.6 * p) * (1 + 0.05 * math.sin(t * 8))
+        d.ellipse([px - r, py - r, px + r, py + r], outline=CORAL, width=12)
+    cabecera(im)
+    y = 400
+    if s.get('kicker'): d.text((70, y), s['kicker'], font=fnt('p7', 32), fill=CORAL); TEXT_BOXES.append((70, y, 600, y + 40)); y += 60
+    titular(im, s['title'], 70, y, s.get('size', 110), 940, t)
+    return im
+
+ESC = {'memoriam': esc_memoriam, 'lupa': esc_lupa, 'negro': esc_negro, 'titulo': esc_titulo, 'noticia': esc_noticia, 'lista': esc_lista, 'contador': esc_contador,
        'dicc': esc_dicc, 'starter': esc_starter, 'final': esc_final}
 
 def vo_file(voz, texto):

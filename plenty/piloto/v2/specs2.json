@@ -1,144 +1,182 @@
 [
  {
-  "slug": "V01-testamento",
+  "slug": "V01-in-memoriam",
   "musica": "solemne.mp3",
   "mus_vol": 0.6,
   "escenas": [
    {
     "tipo": "negro",
-    "d": 3.2,
+    "d": 2.8,
     "label": "Comunicado oficial",
     "lines": [
-     "Tu colchón viejo",
-     "pidió la palabra."
-    ],
-    "sub": "Leelo hasta el final.",
-    "sfx": "tipeo",
-    "sfx_vol": 0.5
-   },
-   {
-    "tipo": "negro",
-    "d": 3.4,
-    "lines": [
-     "Yo, tu colchón,",
-     "en pleno uso de mis resortes,",
-     "dejo mi testamento:"
+     "Hoy despedimos",
+     "a los colchones que",
+     "nos acompañaron."
     ],
     "sfx": "tipeo",
     "sfx_vol": 0.5
    },
    {
-    "tipo": "negro",
+    "tipo": "memoriam",
     "d": 2.6,
-    "lines": [
-     "A tu lado de la cama:",
-     "le dejo el pozo."
+    "foto": "ia/memoriam-1.png",
+    "f": [
+     0.35,
+     0.55
     ],
-    "sfx": "tipeo",
-    "sfx_vol": 0.5
+    "nombre": "EL DE LA CASA DE LA ABUELA",
+    "fechas": "1987 – 2026",
+    "epitafio": "Tenía un pozo con tu forma. Y la de tu primo.",
+    "sfx": "whoosh",
+    "sfx_vol": 0.4
    },
    {
-    "tipo": "negro",
+    "tipo": "memoriam",
     "d": 2.6,
-    "lines": [
-     "A tu pareja:",
-     "el ruido de cada vuelta."
+    "foto": "ia/memoriam-3.png",
+    "f": [
+     0.25,
+     0.55
     ],
-    "sfx": "tipeo",
-    "sfx_vol": 0.5
+    "nombre": "EL DEL DEPTO DE ESTUDIANTE",
+    "fechas": "1999 – 2026",
+    "epitafio": "Un resorte afuera. Cero quejas.",
+    "sfx": "whoosh",
+    "sfx_vol": 0.4
    },
    {
-    "tipo": "negro",
+    "tipo": "memoriam",
     "d": 2.6,
-    "lines": [
-     "Y a vos:",
-     "las ganas de cambiarme."
+    "foto": "ia/memoriam-2.png",
+    "f": [
+     0.75,
+     0.55
     ],
-    "sfx": "tipeo",
-    "sfx_vol": 0.5
+    "nombre": "EL QUE \"TODAVÍA AGUANTABA\"",
+    "fechas": "2005 – 2026",
+    "epitafio": "No aguantaba.",
+    "sfx": "whoosh",
+    "sfx_vol": 0.4
+   },
+   {
+    "tipo": "memoriam",
+    "d": 2.6,
+    "foto": "ia/memoriam-4.png",
+    "f": [
+     0.67,
+     0.5
+    ],
+    "nombre": "EL DE TU CUARTO",
+    "fechas": "¿? – 2026",
+    "epitafio": "Sigue en funciones. Por ahora.",
+    "sfx": "whoosh",
+    "sfx_vol": 0.4
    },
    {
     "tipo": "negro",
     "d": 3.0,
     "lines": [
-     "Descansé en paz.",
+     "Descansaron en paz.",
      "Ahora te toca a vos."
     ],
     "logo": true,
     "sfx": "boom",
     "sfx_t": 0.9
+   },
+   {
+    "tipo": "titulo",
+    "d": 2.8,
+    "title": "EL PRÓXIMO, QUE SEA *DE FÁBRICA.*",
+    "foto": "ia/cama-indigo.png",
+    "foto_y": 900,
+    "f": [
+     0.5,
+     0.55
+    ],
+    "sub": "16 modelos en la web.",
+    "sfx": "pop"
    }
   ]
  },
  {
-  "slug": "V02-ultimo-momento-calor",
-  "musica": "noticiero.mp3",
-  "mus_vol": 0.35,
+  "slug": "V02-agujerito",
+  "musica": "verano2.mp3",
+  "mus_vol": 0.4,
   "escenas": [
    {
-    "tipo": "noticia",
-    "d": 3.6,
+    "tipo": "lupa",
+    "d": 3.3,
+    "foto": "ia/cama-marino.png",
+    "punto": [
+     0.33,
+     0.62
+    ],
+    "z0": 1.0,
+    "z1": 1.25,
+    "r": 120,
+    "t_circ": 0.5,
+    "kicker": "¿DORMÍS CON CALOR?",
+    "title": "¿PARA QUÉ SIRVE *ESTE AGUJERITO?*",
+    "sfx": "pop",
+    "sfx_t": 0.5
+   },
+   {
+    "tipo": "lupa",
+    "d": 2.8,
+    "foto": "ia/cama-marino.png",
+    "punto": [
+     0.33,
+     0.62
+    ],
+    "z0": 1.25,
+    "z1": 2.2,
+    "r": 150,
+    "t_circ": 0.2,
+    "title": "SE LLAMA *RESPIRADOR LATERAL.*",
+    "sfx": "whoosh"
+   },
+   {
+    "tipo": "titulo",
+    "d": 3.8,
+    "title": "DEJA CIRCULAR EL AIRE *DENTRO DEL COLCHÓN.*",
+    "kicker": "DATO DE LA FICHA",
     "foto": 197,
     "f": [
      0.75,
      0.6
     ],
-    "title": "OLA DE CALOR: LOS COLCHONES TIENEN FIEBRE",
-    "sub": "Vecinos reportan dormir pegados a la sábana.",
-    "sfx": "noticia",
-    "ticker": "Ola de calor en todo el país"
-   },
-   {
-    "tipo": "noticia",
-    "d": 3.4,
-    "foto": 76,
-    "f": [
-     0.5,
-     0.5
-    ],
-    "title": "PIDEN MIRAR EL COSTADO DEL COLCHÓN",
-    "sub": "Ahí puede estar la diferencia.",
-    "sfx": "whoosh",
-    "ticker": "Ola de calor en todo el país"
-   },
-   {
-    "tipo": "titulo",
-    "d": 3.8,
-    "title": "RESPIRADORES LATERALES: *DEJAN CIRCULAR EL AIRE* DENTRO DEL COLCHÓN.",
-    "kicker": "DATO DE LA FICHA",
-    "foto": 188,
     "size": 100,
     "sfx": "pop"
    },
    {
     "tipo": "titulo",
-    "d": 2.6,
-    "title": "LOS TIENEN EL *MARINO* Y EL *AQUA.*",
+    "d": 2.8,
+    "title": "LO TIENEN EL *MARINO* Y EL *AQUA.*",
     "bg": "coral",
-    "sub": "Seguimos informando.",
+    "sub": "Guardalo para cuando elijas colchón.",
     "sfx": "pop"
    }
   ],
   "vo": [
    [
-    0.4,
+    0.3,
     "68F6npFoVK43PWXz9Enh",
-    "Último momento. Ola de calor: los colchones tienen fiebre."
+    "¿Para qué sirve este agujerito del costado del colchón?"
    ],
    [
-    3.9,
+    3.6,
     "68F6npFoVK43PWXz9Enh",
-    "Piden mirar el costado del colchón."
+    "Se llama respirador lateral."
    ],
    [
-    7.2,
+    6.4,
     "68F6npFoVK43PWXz9Enh",
-    "Los respiradores laterales dejan circular el aire dentro del colchón."
+    "Deja circular el aire dentro del colchón."
    ],
    [
-    11.1,
+    10.2,
     "68F6npFoVK43PWXz9Enh",
-    "Los tienen el Marino y el Aqua. Seguimos informando."
+    "Lo tienen el Marino y el Aqua."
    ]
   ]
  },
@@ -201,83 +239,150 @@
   ]
  },
  {
-  "slug": "V04-starter-enero",
-  "musica": "comedia.mp3",
+  "slug": "V04-intentos-fallidos",
+  "musica": "funk.mp3",
   "escenas": [
    {
-    "tipo": "starter",
-    "d": 5.6,
-    "title": "STARTER PACK",
-    "sub": "DORMIR EN ENERO",
-    "items": [
-     [
-      "Ventilador en el 3",
-      "🌬️",
-      null
-     ],
-     [
-      "Un pie afuera de la sábana",
-      "🦶",
-      null
-     ],
-     [
-      "Vaso de agua en la mesita",
-      "🥛",
-      null
-     ],
-     [
-      "Persiana baja desde las 14",
-      "🪟",
-      null
-     ],
-     [
-      "Dar vuelta la almohada",
-      "🔄",
-      null
-     ],
-     [
-      "Colchón con respiradores",
-      "",
-      190
-     ]
+    "tipo": "titulo",
+    "d": 2.4,
+    "title": "DORMIR CON CALOR: *INTENTOS FALLIDOS.*",
+    "size": 120,
+    "emoji": "🥵",
+    "emoji_y": 1050,
+    "emoji_size": 300,
+    "sfx": "boom",
+    "y": 380
+   },
+   {
+    "tipo": "titulo",
+    "d": 1.9,
+    "kicker": "INTENTO N.º 1",
+    "title": "VENTILADOR *EN EL 3.*",
+    "size": 104,
+    "emoji": "🌬️",
+    "emoji_y": 900,
+    "emoji_size": 280,
+    "sello": [
+     "FALLÓ",
+     0.9,
+     1210
     ],
-    "gap": 0.6,
+    "sello_rojo": true,
+    "sello_size": 130,
     "sfx": "pop",
     "sfx_mas": [
      [
-      1.3,
-      "pop"
-     ],
-     [
-      1.9,
-      "pop"
-     ],
-     [
-      2.5,
-      "pop"
-     ],
-     [
-      3.1,
-      "pop"
-     ],
-     [
-      3.7,
-      "check"
+      0.9,
+      "sello",
+      0.9
      ]
-    ]
+    ],
+    "y": 380
+   },
+   {
+    "tipo": "titulo",
+    "d": 1.9,
+    "kicker": "INTENTO N.º 2",
+    "title": "UN PIE *AFUERA DE LA SÁBANA.*",
+    "size": 104,
+    "emoji": "🦶",
+    "emoji_y": 900,
+    "emoji_size": 280,
+    "sello": [
+     "FALLÓ",
+     0.9,
+     1210
+    ],
+    "sello_rojo": true,
+    "sello_size": 130,
+    "sfx": "pop",
+    "sfx_mas": [
+     [
+      0.9,
+      "sello",
+      0.9
+     ]
+    ],
+    "y": 380
+   },
+   {
+    "tipo": "titulo",
+    "d": 1.9,
+    "kicker": "INTENTO N.º 3",
+    "title": "DAR VUELTA *LA ALMOHADA.*",
+    "size": 104,
+    "emoji": "🔄",
+    "emoji_y": 900,
+    "emoji_size": 280,
+    "sello": [
+     "DURÓ 4 MIN",
+     0.9,
+     1210
+    ],
+    "sello_rojo": true,
+    "sello_size": 130,
+    "sfx": "pop",
+    "sfx_mas": [
+     [
+      0.9,
+      "sello",
+      0.9
+     ]
+    ],
+    "y": 380
+   },
+   {
+    "tipo": "titulo",
+    "d": 1.9,
+    "kicker": "INTENTO N.º 4",
+    "title": "DORMIR *EN EL PISO.*",
+    "size": 104,
+    "emoji": "🐕",
+    "emoji_y": 900,
+    "emoji_size": 280,
+    "sello": [
+     "EL PERRO YA ESTABA",
+     0.9,
+     1210
+    ],
+    "sello_rojo": true,
+    "sello_size": 84,
+    "sfx": "pop",
+    "sfx_mas": [
+     [
+      0.9,
+      "sello",
+      0.9
+     ]
+    ],
+    "y": 380
+   },
+   {
+    "tipo": "titulo",
+    "d": 3.2,
+    "title": "LO QUE NADIE REVISÓ: *EL COLCHÓN.*",
+    "foto": "ia/cama-marino.png",
+    "foto_y": 920,
+    "f": [
+     0.4,
+     0.6
+    ],
+    "size": 110,
+    "sfx": "whoosh"
    },
    {
     "tipo": "titulo",
     "d": 3.6,
-    "title": "EL ÚLTIMO NO ES CHISTE: *RESPIRADORES LATERALES.*",
+    "title": "RESPIRADORES LATERALES: *DEJAN CIRCULAR EL AIRE.*",
+    "kicker": "DATO DE LA FICHA",
     "foto": 197,
     "f": [
      0.75,
      0.6
     ],
-    "sub": "Dejan circular el aire dentro del colchón. Los tienen el Marino y el Aqua.",
+    "sub": "Los tienen el Marino y el Aqua.",
     "size": 100,
-    "sfx": "whoosh"
+    "sfx": "pop"
    },
    {
     "tipo": "titulo",
@@ -299,9 +404,13 @@
     "title": "¿QUIÉN HUNDIÓ *ESTE COLCHÓN?*",
     "bg": "crema",
     "kicker": "EXPEDIENTE N.º 2027",
-    "foto": 283,
+    "foto": "ia/memoriam-3.png",
     "foto_y": 980,
-    "sfx": "boom"
+    "sfx": "boom",
+    "f": [
+     0.25,
+     0.55
+    ]
    },
    {
     "tipo": "lista",
@@ -351,13 +460,19 @@
     "title": "CASO CERRADO: *2027 ES EL AÑO.*",
     "bg": "coral",
     "sub": "Mirá los 16 modelos en la web.",
-    "sfx": "pop"
+    "sfx": "pop",
+    "foto": "ia/cama-dluxe.png",
+    "foto_y": 900,
+    "f": [
+     0.45,
+     0.6
+    ]
    }
   ]
  },
  {
   "slug": "V06-cuantos-anos",
-  "musica": "comedia.mp3",
+  "musica": "show.mp3",
   "escenas": [
    {
     "tipo": "titulo",
@@ -395,15 +510,19 @@
     "tipo": "titulo",
     "d": 2.6,
     "title": "…*2027* ES EL AÑO.",
-    "foto": 260,
+    "foto": "ia/cama-indigo.png",
     "size": 150,
-    "sfx": "boom"
+    "sfx": "boom",
+    "f": [
+     0.5,
+     0.55
+    ]
    }
   ]
  },
  {
   "slug": "V07-365-noches",
-  "musica": "comedia.mp3",
+  "musica": "lofi.mp3",
   "escenas": [
    {
     "tipo": "titulo",
@@ -429,11 +548,15 @@
     "title": "$660.898 EN *12 CUOTAS SIN INTERÉS.*",
     "bg": "crema",
     "kicker": "COLCHÓN MARINO · 1 PLAZA",
-    "foto": 190,
+    "foto": "ia/cama-marino.png",
     "foto_y": 1080,
     "nota": "Precio de lista al 20/12/2026, sujeto a cambios.",
     "size": 110,
-    "sfx": "pop"
+    "sfx": "pop",
+    "f": [
+     0.45,
+     0.55
+    ]
    },
    {
     "tipo": "contador",
@@ -457,7 +580,7 @@
  },
  {
   "slug": "V08-diccionario-euro-pillow",
-  "musica": "comedia.mp3",
+  "musica": "pulso.mp3",
   "mus_vol": 0.45,
   "escenas": [
    {
@@ -501,7 +624,7 @@
  },
  {
   "slug": "V09-diccionario-memoria-bonnell",
-  "musica": "comedia.mp3",
+  "musica": "marimba.mp3",
   "mus_vol": 0.45,
   "escenas": [
    {
@@ -546,7 +669,7 @@
  },
  {
   "slug": "V10-sin-chamuyo",
-  "musica": "comedia.mp3",
+  "musica": "fondo.mp3",
   "escenas": [
    {
     "tipo": "titulo",
@@ -599,7 +722,13 @@
     "title": "NO HAY UNO MEJOR PARA TODOS: *DEPENDE DE CÓMO DORMÍS.*",
     "bg": "crema",
     "size": 100,
-    "sfx": "pop"
+    "sfx": "pop",
+    "foto": "ia/cama-azur.png",
+    "foto_y": 900,
+    "f": [
+     0.5,
+     0.5
+    ]
    },
    {
     "tipo": "titulo",
