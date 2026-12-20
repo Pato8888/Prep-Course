@@ -13,3 +13,4 @@
 | 20/12 | Guiones aprobados. Sumados ajustes y variantes del chat de contenido orgánico (sin showroom, cierre fábrica desde 1975). Arranca el render |
 | 20/12 | Render de los 10 Reels (piloto/videos), voz Pablo (Córdoba) de ElevenLabs, música generada con ElevenLabs, hoja de vistas enviada para aprobar |
 | 20/12 | Feedback: los 10 Reels del piloto quedaron aburridos. No aprobados. Pausa hasta retomar |
+| 20/12 | Piloto v2 en el estilo de los carruseles de fiestas (comunicado, último momento, POV, starter pack, detective, contador, diccionario, checklist). 10 Reels en plenty/piloto/v2, enviados para aprobar. Criterios: sin Córdoba, sin showroom, CTA link en bio, sin hashtags |

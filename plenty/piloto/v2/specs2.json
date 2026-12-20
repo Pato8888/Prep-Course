@@ -1,0 +1,614 @@
+[
+ {
+  "slug": "V01-testamento",
+  "musica": "solemne.mp3",
+  "mus_vol": 0.6,
+  "escenas": [
+   {
+    "tipo": "negro",
+    "d": 3.2,
+    "label": "Comunicado oficial",
+    "lines": [
+     "Tu colchón viejo",
+     "pidió la palabra."
+    ],
+    "sub": "Leelo hasta el final.",
+    "sfx": "tipeo",
+    "sfx_vol": 0.5
+   },
+   {
+    "tipo": "negro",
+    "d": 3.4,
+    "lines": [
+     "Yo, tu colchón,",
+     "en pleno uso de mis resortes,",
+     "dejo mi testamento:"
+    ],
+    "sfx": "tipeo",
+    "sfx_vol": 0.5
+   },
+   {
+    "tipo": "negro",
+    "d": 2.6,
+    "lines": [
+     "A tu lado de la cama:",
+     "le dejo el pozo."
+    ],
+    "sfx": "tipeo",
+    "sfx_vol": 0.5
+   },
+   {
+    "tipo": "negro",
+    "d": 2.6,
+    "lines": [
+     "A tu pareja:",
+     "el ruido de cada vuelta."
+    ],
+    "sfx": "tipeo",
+    "sfx_vol": 0.5
+   },
+   {
+    "tipo": "negro",
+    "d": 2.6,
+    "lines": [
+     "Y a vos:",
+     "las ganas de cambiarme."
+    ],
+    "sfx": "tipeo",
+    "sfx_vol": 0.5
+   },
+   {
+    "tipo": "negro",
+    "d": 3.0,
+    "lines": [
+     "Descansé en paz.",
+     "Ahora te toca a vos."
+    ],
+    "logo": true,
+    "sfx": "boom",
+    "sfx_t": 0.9
+   }
+  ]
+ },
+ {
+  "slug": "V02-ultimo-momento-calor",
+  "musica": "noticiero.mp3",
+  "mus_vol": 0.35,
+  "escenas": [
+   {
+    "tipo": "noticia",
+    "d": 3.6,
+    "foto": 197,
+    "f": [
+     0.75,
+     0.6
+    ],
+    "title": "OLA DE CALOR: LOS COLCHONES TIENEN FIEBRE",
+    "sub": "Vecinos reportan dormir pegados a la sábana.",
+    "sfx": "noticia",
+    "ticker": "Ola de calor en todo el país"
+   },
+   {
+    "tipo": "noticia",
+    "d": 3.4,
+    "foto": 76,
+    "f": [
+     0.5,
+     0.5
+    ],
+    "title": "PIDEN MIRAR EL COSTADO DEL COLCHÓN",
+    "sub": "Ahí puede estar la diferencia.",
+    "sfx": "whoosh",
+    "ticker": "Ola de calor en todo el país"
+   },
+   {
+    "tipo": "titulo",
+    "d": 3.8,
+    "title": "RESPIRADORES LATERALES: *DEJAN CIRCULAR EL AIRE* DENTRO DEL COLCHÓN.",
+    "kicker": "DATO DE LA FICHA",
+    "foto": 188,
+    "size": 100,
+    "sfx": "pop"
+   },
+   {
+    "tipo": "titulo",
+    "d": 2.6,
+    "title": "LOS TIENEN EL *MARINO* Y EL *AQUA.*",
+    "bg": "coral",
+    "sub": "Seguimos informando.",
+    "sfx": "pop"
+   }
+  ],
+  "vo": [
+   [
+    0.4,
+    "68F6npFoVK43PWXz9Enh",
+    "Último momento. Ola de calor: los colchones tienen fiebre."
+   ],
+   [
+    3.9,
+    "68F6npFoVK43PWXz9Enh",
+    "Piden mirar el costado del colchón."
+   ],
+   [
+    7.2,
+    "68F6npFoVK43PWXz9Enh",
+    "Los respiradores laterales dejan circular el aire dentro del colchón."
+   ],
+   [
+    11.1,
+    "68F6npFoVK43PWXz9Enh",
+    "Los tienen el Marino y el Aqua. Seguimos informando."
+   ]
+  ]
+ },
+ {
+  "slug": "V03-pov-3am",
+  "musica": "comedia.mp3",
+  "escenas": [
+   {
+    "tipo": "titulo",
+    "d": 2.8,
+    "title": "POV: TU PAREJA SE DA VUELTA A LAS *3 A.M.*",
+    "foto": 87,
+    "foto_y": 900,
+    "shake": [
+     1.1,
+     2.4
+    ],
+    "sfx": "resorte",
+    "sfx_t": 1.0,
+    "sfx_vol": 1.0
+   },
+   {
+    "tipo": "titulo",
+    "d": 2.2,
+    "title": "Y VOS: *DESPIERTO.*",
+    "foto": 92,
+    "foto_y": 900,
+    "size": 150,
+    "sfx": "grillo",
+    "sfx_vol": 0.9
+   },
+   {
+    "tipo": "titulo",
+    "d": 3.4,
+    "title": "HAY COLCHONES CON *AISLANTE ACÚSTICO.*",
+    "bg": "crema",
+    "kicker": "LO QUE NO TE CONTARON",
+    "foto": 91,
+    "foto_y": 1000,
+    "sfx": "whoosh"
+   },
+   {
+    "tipo": "titulo",
+    "d": 3.4,
+    "title": "AMORTIGUA LOS RUIDOS DEL COLCHÓN *CUANDO TE MOVÉS.*",
+    "kicker": "SEGÚN LA FICHA",
+    "size": 104,
+    "sfx": "pop",
+    "foto": 92,
+    "foto_y": 1000
+   },
+   {
+    "tipo": "titulo",
+    "d": 2.8,
+    "title": "LO TIENEN *10 DE NUESTROS 16* MODELOS.",
+    "bg": "coral",
+    "sub": "Etiquetá a quien se mueve toda la noche.",
+    "sfx": "pop"
+   }
+  ]
+ },
+ {
+  "slug": "V04-starter-enero",
+  "musica": "comedia.mp3",
+  "escenas": [
+   {
+    "tipo": "starter",
+    "d": 5.6,
+    "title": "STARTER PACK",
+    "sub": "DORMIR EN ENERO",
+    "items": [
+     [
+      "Ventilador en el 3",
+      "🌬️",
+      null
+     ],
+     [
+      "Un pie afuera de la sábana",
+      "🦶",
+      null
+     ],
+     [
+      "Vaso de agua en la mesita",
+      "🥛",
+      null
+     ],
+     [
+      "Persiana baja desde las 14",
+      "🪟",
+      null
+     ],
+     [
+      "Dar vuelta la almohada",
+      "🔄",
+      null
+     ],
+     [
+      "Colchón con respiradores",
+      "",
+      190
+     ]
+    ],
+    "gap": 0.6,
+    "sfx": "pop",
+    "sfx_mas": [
+     [
+      1.3,
+      "pop"
+     ],
+     [
+      1.9,
+      "pop"
+     ],
+     [
+      2.5,
+      "pop"
+     ],
+     [
+      3.1,
+      "pop"
+     ],
+     [
+      3.7,
+      "check"
+     ]
+    ]
+   },
+   {
+    "tipo": "titulo",
+    "d": 3.6,
+    "title": "EL ÚLTIMO NO ES CHISTE: *RESPIRADORES LATERALES.*",
+    "foto": 197,
+    "f": [
+     0.75,
+     0.6
+    ],
+    "sub": "Dejan circular el aire dentro del colchón. Los tienen el Marino y el Aqua.",
+    "size": 100,
+    "sfx": "whoosh"
+   },
+   {
+    "tipo": "titulo",
+    "d": 2.4,
+    "title": "MANDÁSELO A QUIEN DUERME *CON EL VENTILADOR EN EL 3.*",
+    "bg": "coral",
+    "size": 96,
+    "sfx": "pop"
+   }
+  ]
+ },
+ {
+  "slug": "V05-detective",
+  "musica": "noir.mp3",
+  "escenas": [
+   {
+    "tipo": "titulo",
+    "d": 3.0,
+    "title": "¿QUIÉN HUNDIÓ *ESTE COLCHÓN?*",
+    "bg": "crema",
+    "kicker": "EXPEDIENTE N.º 2027",
+    "foto": 283,
+    "foto_y": 980,
+    "sfx": "boom"
+   },
+   {
+    "tipo": "lista",
+    "d": 4.6,
+    "kicker": "LAS PISTAS",
+    "title": "TODO APUNTA A LO MISMO.",
+    "size": 96,
+    "items": [
+     "Un pozo de tu lado",
+     "Buscás \"el lado bueno\"",
+     "Cruje si te das vuelta"
+    ],
+    "t_items": 0.7,
+    "gap": 1.0,
+    "sfx_mas": [
+     [
+      0.7,
+      "pop"
+     ],
+     [
+      1.7,
+      "pop"
+     ],
+     [
+      2.7,
+      "pop"
+     ]
+    ]
+   },
+   {
+    "tipo": "titulo",
+    "d": 2.8,
+    "title": "EL CULPABLE:",
+    "size": 150,
+    "sello": [
+     "EL TIEMPO",
+     0.9,
+     950
+    ],
+    "sfx": "sello",
+    "sfx_t": 0.9,
+    "sfx_vol": 1.0
+   },
+   {
+    "tipo": "titulo",
+    "d": 2.8,
+    "title": "CASO CERRADO: *2027 ES EL AÑO.*",
+    "bg": "coral",
+    "sub": "Mirá los 16 modelos en la web.",
+    "sfx": "pop"
+   }
+  ]
+ },
+ {
+  "slug": "V06-cuantos-anos",
+  "musica": "comedia.mp3",
+  "escenas": [
+   {
+    "tipo": "titulo",
+    "d": 2.6,
+    "title": "¿CUÁNTOS AÑOS TIENE *TU COLCHÓN?*",
+    "foto": 257,
+    "f": [
+     0.5,
+     0.5
+    ],
+    "sfx": "whoosh"
+   },
+   {
+    "tipo": "contador",
+    "d": 2.8,
+    "label": "Pensalo bien…",
+    "de": 1,
+    "a": 20,
+    "azar": true,
+    "final": "¿?",
+    "fmt": "{} AÑOS",
+    "size": 230,
+    "sfx": "contador"
+   },
+   {
+    "tipo": "titulo",
+    "d": 2.3,
+    "title": "SI TUVISTE QUE *PENSARLO…*",
+    "bg": "coral",
+    "size": 140,
+    "sfx": "grillo",
+    "sfx_vol": 0.7
+   },
+   {
+    "tipo": "titulo",
+    "d": 2.6,
+    "title": "…*2027* ES EL AÑO.",
+    "foto": 260,
+    "size": 150,
+    "sfx": "boom"
+   }
+  ]
+ },
+ {
+  "slug": "V07-365-noches",
+  "musica": "comedia.mp3",
+  "escenas": [
+   {
+    "tipo": "titulo",
+    "d": 2.4,
+    "title": "¿CUÁNTO SALE *DORMIR BIEN?*",
+    "foto": 185,
+    "foto_y": 1000,
+    "size": 130,
+    "sfx": "whoosh"
+   },
+   {
+    "tipo": "contador",
+    "d": 2.6,
+    "label": "Noches que tiene 2027",
+    "de": 0,
+    "a": 365,
+    "size": 330,
+    "sfx": "contador"
+   },
+   {
+    "tipo": "titulo",
+    "d": 3.2,
+    "title": "$660.898 EN *12 CUOTAS SIN INTERÉS.*",
+    "bg": "crema",
+    "kicker": "COLCHÓN MARINO · 1 PLAZA",
+    "foto": 190,
+    "foto_y": 1080,
+    "nota": "Precio de lista al 20/12/2026, sujeto a cambios.",
+    "size": 110,
+    "sfx": "pop"
+   },
+   {
+    "tipo": "contador",
+    "d": 2.8,
+    "bg": "coral",
+    "label": "Por noche, el primer año",
+    "de": 0,
+    "a": 1811,
+    "fmt": "${}",
+    "size": 300,
+    "sfx": "contador"
+   },
+   {
+    "tipo": "titulo",
+    "d": 2.2,
+    "title": "O *30% OFF* POR TRANSFERENCIA.",
+    "size": 130,
+    "sfx": "check"
+   }
+  ]
+ },
+ {
+  "slug": "V08-diccionario-euro-pillow",
+  "musica": "comedia.mp3",
+  "mus_vol": 0.45,
+  "escenas": [
+   {
+    "tipo": "titulo",
+    "d": 2.4,
+    "title": "PALABRAS QUE TE DICEN *Y NADIE TE EXPLICA.*",
+    "kicker": "DICCIONARIO PLENTY",
+    "size": 112,
+    "sfx": "whoosh"
+   },
+   {
+    "tipo": "dicc",
+    "d": 4.6,
+    "palabra": "EURO PILLOW",
+    "def": "Capa de confort extra cosida sobre la cara superior del colchón.",
+    "foto": 66,
+    "sfx": "tipeo",
+    "sfx_t": 0.5,
+    "sfx_vol": 0.5
+   },
+   {
+    "tipo": "dicc",
+    "d": 4.6,
+    "palabra": "DOBLE EURO PILLOW",
+    "size": 120,
+    "def": "Doble capa de confort cosida al colchón, para una superficie más mullida.",
+    "foto": 110,
+    "sfx": "tipeo",
+    "sfx_t": 0.5,
+    "sfx_vol": 0.5
+   },
+   {
+    "tipo": "titulo",
+    "d": 2.4,
+    "title": "GUARDALO PARA CUANDO *VAYAS A COMPRAR.*",
+    "bg": "coral",
+    "size": 110,
+    "sfx": "pop"
+   }
+  ]
+ },
+ {
+  "slug": "V09-diccionario-memoria-bonnell",
+  "musica": "comedia.mp3",
+  "mus_vol": 0.45,
+  "escenas": [
+   {
+    "tipo": "titulo",
+    "d": 2.4,
+    "title": "PALABRAS QUE TE DICEN *Y NADIE TE EXPLICA.*",
+    "kicker": "DICCIONARIO PLENTY · PARTE 2",
+    "size": 112,
+    "sfx": "whoosh"
+   },
+   {
+    "tipo": "dicc",
+    "d": 4.6,
+    "palabra": "ESPUMA CON MEMORIA",
+    "size": 120,
+    "def": "Espuma viscoelástica que se adapta a la forma del cuerpo.",
+    "foto": 154,
+    "sfx": "tipeo",
+    "sfx_t": 0.5,
+    "sfx_vol": 0.5
+   },
+   {
+    "tipo": "dicc",
+    "d": 4.6,
+    "palabra": "RESORTES BONNELL",
+    "size": 124,
+    "def": "Trabajan en conjunto y sostienen el cuerpo de manera pareja.",
+    "foto": 246,
+    "sfx": "tipeo",
+    "sfx_t": 0.5,
+    "sfx_vol": 0.5
+   },
+   {
+    "tipo": "titulo",
+    "d": 2.4,
+    "title": "GUARDALO PARA CUANDO *VAYAS A COMPRAR.*",
+    "bg": "coral",
+    "size": 110,
+    "sfx": "pop"
+   }
+  ]
+ },
+ {
+  "slug": "V10-sin-chamuyo",
+  "musica": "comedia.mp3",
+  "escenas": [
+   {
+    "tipo": "titulo",
+    "d": 2.6,
+    "title": "3 PREGUNTAS ANTES DE GASTAR *EN UN COLCHÓN.*",
+    "foto": 352,
+    "size": 112,
+    "sfx": "whoosh"
+   },
+   {
+    "tipo": "lista",
+    "d": 4.8,
+    "title": "CHECKLIST",
+    "size": 120,
+    "items": [
+     "MEDIDA: la de tu cama",
+     "SOPORTE: resortes o espuma",
+     "CONFORT: la capa de arriba"
+    ],
+    "t_items": 0.6,
+    "gap": 1.1,
+    "sello": [
+     "SIN CHAMUYO",
+     3.9,
+     1240
+    ],
+    "sfx_mas": [
+     [
+      0.6,
+      "check"
+     ],
+     [
+      1.7,
+      "check"
+     ],
+     [
+      2.8,
+      "check"
+     ],
+     [
+      3.9,
+      "sello",
+      1.0
+     ]
+    ]
+   },
+   {
+    "tipo": "titulo",
+    "d": 3.0,
+    "title": "NO HAY UNO MEJOR PARA TODOS: *DEPENDE DE CÓMO DORMÍS.*",
+    "bg": "crema",
+    "size": 100,
+    "sfx": "pop"
+   },
+   {
+    "tipo": "titulo",
+    "d": 2.4,
+    "title": "GUARDALO Y *MANDÁSELO* A QUIEN ESTÁ POR COMPRAR.",
+    "bg": "coral",
+    "size": 100,
+    "sfx": "pop"
+   }
+  ]
+ }
+]
