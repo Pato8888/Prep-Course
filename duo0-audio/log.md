@@ -69,3 +69,4 @@
 | 2026-12-20 14:00 | L8-01 "Técnico" (exploración) | "Viene el técnico entre las 8 y las 20" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhLZAUWORg2/ | ver lote8/publicados.json |
 | 2026-12-20 15:00 | L8-02 "Vieja ratito" (exploración) | "Tu vieja avisó que viene un ratito" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhLf9PXzdV-/ | ver lote8/publicados.json |
 | 2026-12-20 16:00 | L7-03 "Crush peli" (motor cita) | "Tu crush viene a ver una peli a las 21. Son las 19." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhLmuQPyTJY/ | ver lote7/publicados.json |
+| 2026-12-20 17:00 | L8-03 "Asado facu" (exploración) | "Vienen los de la facu a comer asado" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhLtsurI9bK/ | ver lote8/publicados.json |
