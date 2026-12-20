@@ -1,6 +1,15 @@
 # Plenty · Piloto de 10 Reels de prueba — guiones para aprobar
 
-Estado: **borrador para aprobar** (20/12/2026). Nada se renderiza ni se publica hasta tu OK.
+Estado: **aprobados** (20/12/2026), con los ajustes del chat de contenido orgánico de Plenty (abajo). Siguiente paso: render y hoja de vistas. No se publica nada sin OK.
+
+## Ajustes tomados del chat de contenido orgánico (20/12)
+Fuentes: Calendario fiestas (Sheet), Historias y carruseles fiestas, Guiones 3D, Método de video corto y Creativos de pauta.
+- **Sin showroom.** Ese chat definió que no hay showroom: el cierre es WhatsApp o "Comentá COMPARAR". Ningún Reel invita a ir a un local.
+- **Placa final:** logo + "Fábrica de colchones en Córdoba desde 1975".
+- **Hooks reforzados:** R07 usa el mismo remate que la pauta ("Si tuviste que pensarlo, 2027 es el año"); R08 abre con "El piso también es duro. ¿Dormirías ahí?"; R09 cuenta "365 noches de 2027".
+- **Producto en los primeros 2 segundos** en los 10 (regla del Método de video corto).
+- **Banco de variantes R11–R15** para cuando aparezca un motor (al final).
+- **No pisa el feed:** el calendario orgánico ya usa calor (5/1), 12 señales (1/1) y "¿cuántos años tiene tu colchón?" en historias. Los Reels de prueba van a no seguidores, así que se pueden repetir ideas; igual cambiamos imagen y texto.
 
 ## Reglas que cumplen los 10
 - Material: solo fotos reales del Drive "Fotos Plenty" (números del `catalogo/indice-drive.csv`) con zoom y paneo, y algunas esquinas animadas con Kling (sin personas, sin manos). Sin filmación todavía.
@@ -101,7 +110,7 @@ Ojo: no decimos cada cuántos años cambiarlo (no tenemos fuente).
 | --- | --- | --- |
 | 0–3 s | Zoom a la etiqueta bordada (n 257) | **¿Hace cuánto** / **tenés tu colchón?** |
 | 3–6 s | Paneo del D-Luxe (n 254–260) | Si tuviste que pensarlo… |
-| 6–9 s | Esquina animada con Kling (n 264) | **…ya sabés la respuesta.** |
+| 6–9 s | Esquina animada con Kling (n 264) | **…2027 es el año.** |
 | 9–10 s | Placa final | logo · plenty.com.ar |
 
 Caption: "Contanos en comentarios cuántos años tiene el tuyo. Sin mentir."
@@ -110,9 +119,9 @@ CTA: Comentá los años de tu colchón.
 ### R08 · Elegir sin chamuyo · explicado (B, 35 s)
 Imagen: fotos de estudio de un colchón de resortes (Azur) y uno sin resortes (Aqua), sin los dibujos de corte de la web hasta que el cliente confirme que son fieles; después Euro Pillow (Aqua), doble Euro Pillow (Duke), memoria (Iris). Placas con las 3 palabras.
 Voz en off:
-> "Para elegir colchón mirá tres cosas, en este orden. Primero, la medida: la de tu cama. Segundo, el soporte: resortes o espuma. Tercero, el confort, que es la capa de arriba. Euro Pillow es una capa de confort extra cosida sobre la cara superior. Doble Euro Pillow, una superficie más mullida. Y espuma con memoria, una espuma que se adapta a la forma del cuerpo. No hay uno mejor para todos: depende de cómo dormís. Escribinos y te ayudamos a elegir."
+> "El piso también es duro, y no dormirías ahí. Firme no es lo mismo que buen soporte. Para elegir colchón mirá tres cosas, en este orden. Primero, la medida: la de tu cama. Segundo, el soporte: resortes o espuma. Tercero, el confort, que es la capa de arriba. Euro Pillow es una capa de confort extra cosida sobre la cara superior. Doble Euro Pillow, una superficie más mullida. Y espuma con memoria, una espuma que se adapta a la forma del cuerpo. No hay uno mejor para todos: depende de cómo dormís. Escribinos y te ayudamos a elegir."
 
-Texto en pantalla (hook): **Medida, soporte, confort. En ese orden.**
+Texto en pantalla (hook 0–3 s): **El piso también es duro. ¿Dormirías ahí?** Después: **Medida, soporte, confort. En ese orden.**
 Caption: "Sin chamuyo: cómo elegir colchón en tres pasos. Guardalo."
 CTA: Guardalo para cuando vayas a comprar.
 Fuente: definiciones textuales de la web.
@@ -122,13 +131,13 @@ Fuente: definiciones textuales de la web.
 | --- | --- | --- |
 | 0–3 s | Zoom al Marino (n 185) | **¿Cuánto sale dormir bien?** |
 | 3–7 s | Paneo del Marino | Marino 1 plaza: {{precio del día}} / en 12 cuotas sin interés |
-| 7–10 s | Esquina animada | **Son {{precio ÷ 365}} por noche** / durante el primer año. |
+| 7–10 s | Esquina animada | **2027 tiene 365 noches.** / Son {{precio ÷ 365}} por noche. |
 | 10–11 s | Placa | O 30% OFF por transferencia. |
 | 11–12 s | Placa final | logo · plenty.com.ar |
 
 Cuenta con el precio de hoy (20/12): $660.898 ÷ 365 = **$1.811 por noche**. Se recalcula el día que se publica.
 Caption: "Hacé la cuenta con tu medida en plenty.com.ar o escribinos por WhatsApp."
-CTA: Escribinos por WhatsApp.
+CTA: Comentá COMPARAR y te mandamos dos modelos para tu medida.
 Pregunta para vos: ¿te sirve el Marino (el más barato de la línea Blue) o preferís otro modelo para la cuenta?
 
 ### R10 · Hecho en Córdoba desde 1975 (A, 11 s)
@@ -138,14 +147,24 @@ Pregunta para vos: ¿te sirve el Marino (el más barato de la línea Blue) o pre
 | 3–6 s | Otra etiqueta bordada en macro (n 297) | Empezamos haciendo colchones. |
 | 6–9 s | Varios modelos en serie, corte rápido | **Seguimos haciendo colchones.** |
 | 9–10 s | Placa | +50 años · 16 modelos |
-| 10–11 s | Placa final | logo · "Descanso de verdad, hecho en Córdoba" |
+| 10–11 s | Placa final | logo · "Fábrica de colchones en Córdoba desde 1975" |
 
 Caption: "Más de 50 años haciendo colchones en Córdoba. Escribinos y te ayudamos a elegir el tuyo."
 CTA: Escribinos por WhatsApp.
 
 ---
 
-## Cómo sigue después de tu OK
+## Banco de variantes (del chat de contenido orgánico)
+Se usan para hacer 3 variantes del ángulo que resulte motor.
+| # | Ángulo | Hook | Dato que usa (web) |
+| --- | --- | --- | --- |
+| R11 | Funciones | "Tiene funciones que tu celular no tiene." Modo silencio, ventilación, memoria | Aislante acústico, respiradores (Marino, Aqua), espuma con memoria (Iris, Indigo) |
+| R12 | Colchón viejo | "No fue tu culpa. Fueron los resortes." | Sin dato de producto, cierra en WhatsApp |
+| R13 | Elegir | "Cuatro segundos sentado en el borde no cuentan." | Medida, soporte, confort |
+| R14 | Propósitos | "Gimnasio, leer, ordenar el placard. El único que cumplís todas las noches." | Sin dato |
+| R15 | Uso | "Lo usás 8 horas por noche. 2.920 horas por año." | Cuenta 8 × 365 |
+
+## Cómo sigue
 1. Render con un `build.py` propio de Plenty (misma lógica que el de Duo0, adaptada a fotos y a la marca).
 2. Revisión cuadro por cuadro (zona segura, texto que no tape el producto).
 3. Hoja de vistas para aprobar.

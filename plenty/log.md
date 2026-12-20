@@ -10,3 +10,4 @@
 | 2026-12-20 | Etapa 2 catálogo Drive (523 fotos, 0 videos) + etapa 3 auditoría (0 posts en 90 días, último 11/3/2026) | esperando OK |
 | 20/12 | Etapa 4: dirección creativa completa (doc + plenty/direccion-creativa.md), enviada para aprobar |
 | 20/12 | Etapa 4 aprobada. Etapa 5: guiones de los 10 Reels del piloto (piloto/guiones.md), enviados para aprobar |
+| 20/12 | Guiones aprobados. Sumados ajustes y variantes del chat de contenido orgánico (sin showroom, cierre fábrica desde 1975). Arranca el render |
