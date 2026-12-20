@@ -75,3 +75,9 @@ Mezcla ajustada: 6 cita/ex/pareja (ex quiere hablar, se queda a dormir, crush pe
 - Jueves 17 sin publicaciones (material del Drive quedó privado). Material recuperado el viernes 16:45 ART; L6-10 y lote 7 renderizados.
 - Viernes 16:55: la publicación falló. Meta invalidó los tokens ("the user changed their password or Facebook has changed the session"). Hay que regenerar tokens (Explorador + /setup) antes de publicar.
 - Cuando vuelva el token: publicar L6-10 Taza + lote 7 (empezando por ex-hablar, crush-peli, volves-ex, dormir). No escribir lotes nuevos hasta publicar lo ya armado.
+
+## Domingo 20: reconexión con Meta y recuperación (pedido del usuario: menos citas, más volumen hoy y lunes, martes normal 10)
+- Lote 8 (14 nuevos, temas variados: técnico, vieja "un ratito", asado facu, POV hijo, perro, consorcio, cuarto del hijo, cuenta del sábado, vivir solo, Navidad, hermano depto, Ma el 24, vacaciones, mudanza amigo).
+- Domingo cada 1 h (13 a 23): ex-hablar · técnico · vieja ratito · crush · asado · ropa silla · POV hijo · siempre así · perro · red flag · Ma familia (12 con taza).
+- Lunes cada 1 h (9 a 20): consorcio · volvés ex · cuarto hijo · cuenta sábado · dormir · vivir solo · Navidad · amigas novio · hermano depto · Ma 24 · vacaciones · POV ex (12).
+- Martes: 10 normales; máximo 3 de cita/ex/pareja por día. Usar L8-14 mudanza-amigo.
