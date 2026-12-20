@@ -102,6 +102,8 @@ def count_up(txt, q):
     if not m or q >= 1:
         return txt
     num = m.group(0)
+    if float(num.replace('.', '').replace(',', '.')) < 10:
+        return txt
     dec = num.split(',')[1] if ',' in num else ''
     val = float(num.replace('.', '').replace(',', '.')) * (1 - (1 - q) ** 3)
     ent = f"{int(val):,}".replace(',', '.')

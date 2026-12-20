@@ -488,5 +488,473 @@
   ],
   "speed": 1.15,
   "music": "/home/user/Prep-Course/parrot/musica/parrot-fondo-01.mp3"
+ },
+ {
+  "slug": "11-donde-queda-esquiu",
+  "speed": 1.15,
+  "music": "/home/user/Prep-Course/parrot/musica/parrot-fondo-01.mp3",
+  "hook_dur": 3.2,
+  "hide_subs_in_hook": true,
+  "hook": [
+   "¿DÓNDE QUEDA",
+   "ESQUIÚ 556?"
+  ],
+  "keywords": [
+   "esquiú",
+   "556?",
+   "general",
+   "paz,",
+   "parque",
+   "josé",
+   "maría",
+   "paz.",
+   "piscina.",
+   "2029.",
+   "esquiu",
+   "plano.",
+   "ubicación",
+   "dormitorios."
+  ],
+  "closer_text": [
+   "Comentá ESQUIU",
+   "y te mandamos el plano."
+  ],
+  "voice": "/tmp/claude-0/s/926565226940/scratchpad/voz/r11.mp3",
+  "words": "/tmp/claude-0/s/926565226940/scratchpad/voz/er11.json",
+  "stills": [
+   {
+    "a": 0,
+    "b": 1.6,
+    "img": "/home/user/Prep-Course/parrot/material/mapas/esquiu-556-google-maps-ciudad.png",
+    "from": [
+     0.5,
+     0.48,
+     1.0
+    ],
+    "to": [
+     0.5,
+     0.48,
+     1.6
+    ],
+    "pin": [
+     1300,
+     965
+    ],
+    "label": "Google Maps"
+   },
+   {
+    "a": 1.6,
+    "b": 3.2,
+    "img": "/home/user/Prep-Course/parrot/material/mapas/esquiu-556-google-maps.png",
+    "from": [
+     0.5,
+     0.48,
+     1.0
+    ],
+    "to": [
+     0.5,
+     0.48,
+     1.3
+    ],
+    "pin": [
+     1300,
+     965
+    ],
+    "label": "Google Maps"
+   },
+   {
+    "a": 3.2,
+    "b": 5.0,
+    "img": "/home/user/Prep-Course/parrot/material/mapas/esquiu-556-google-maps.png",
+    "from": [
+     0.5,
+     0.48,
+     1.4
+    ],
+    "to": [
+     0.5,
+     0.48,
+     1.8
+    ],
+    "pin": [
+     1300,
+     965
+    ],
+    "badge": "BARRIO GENERAL PAZ",
+    "label": "Google Maps"
+   },
+   {
+    "a": 5.0,
+    "b": 7.4,
+    "img": "/home/user/Prep-Course/parrot/material/mapas/esquiu-556-google-maps.png",
+    "from": [
+     0.52,
+     0.45,
+     1.2
+    ],
+    "to": [
+     0.55,
+     0.4,
+     1.45
+    ],
+    "pin": [
+     1300,
+     965
+    ],
+    "badge": "A METROS DEL PARQUE",
+    "label": "Google Maps"
+   },
+   {
+    "a": 7.4,
+    "b": 9.6,
+    "img": "/tmp/claude-0/s/926565226940/scratchpad/web/img/esquiu-brochure-facade-dusk-Bvawu7DU.png",
+    "from": [
+     0.56,
+     0.5,
+     1.0
+    ],
+    "to": [
+     0.56,
+     0.45,
+     1.15
+    ],
+    "badge": "8 PLANTAS",
+    "label": "Imagen de referencia"
+   },
+   {
+    "a": 9.6,
+    "b": 12.4,
+    "card": [
+     "1 · 2 · 3",
+     "DORMITORIOS",
+     "Esquiú 556 · General Paz"
+    ]
+   },
+   {
+    "a": 12.4,
+    "b": 13.9,
+    "img": "/tmp/claude-0/s/926565226940/scratchpad/web/img/esquiu-brochure-rooftop-sunset-BXGzfr5I.png",
+    "from": [
+     0.45,
+     0.3,
+     1.5
+    ],
+    "to": [
+     0.45,
+     0.28,
+     1.8
+    ],
+    "badge": "TERRAZA CON PISCINA",
+    "label": "Imagen de referencia"
+   },
+   {
+    "a": 13.9,
+    "b": 17.3,
+    "img": "/tmp/claude-0/s/926565226940/scratchpad/web/img/esquiu-brochure-rooftop-sunset-BXGzfr5I.png",
+    "from": [
+     0.5,
+     0.6,
+     1.0
+    ],
+    "to": [
+     0.5,
+     0.5,
+     1.2
+    ],
+    "badge": "ENTREGA AGOSTO 2029",
+    "label": "Imagen de referencia"
+   },
+   {
+    "a": 17.3,
+    "b": 21.6,
+    "img": "/tmp/claude-0/s/926565226940/scratchpad/web/img/esquiu-brochure-facade-dusk-Bvawu7DU.png",
+    "from": [
+     0.5,
+     0.45,
+     1.2
+    ],
+    "to": [
+     0.6,
+     0.45,
+     1.2
+    ],
+    "badge": "COMENTÁ ESQUIU",
+    "label": "Imagen de referencia"
+   }
+  ]
+ },
+ {
+  "slug": "12-frase-render",
+  "speed": 1.0,
+  "music": "/home/user/Prep-Course/parrot/musica/parrot-fondo-01.mp3",
+  "music_vol": 0.16,
+  "hook_dur": 2.4,
+  "hook": [
+   "NO ALCANZA CON",
+   "UN RENDER."
+  ],
+  "keywords": [
+   "render",
+   "personas",
+   "detrás",
+   "proyecto."
+  ],
+  "closer_text": [
+   "Desarrollos",
+   "conscientes."
+  ],
+  "voice": "/tmp/claude-0/s/926565226940/scratchpad/lora/frase12.wav",
+  "words": "/tmp/claude-0/s/926565226940/scratchpad/lora/w12.json",
+  "fix": {
+   "cuáles": "cuáles son"
+  },
+  "stills": [
+   {
+    "a": 0,
+    "b": 2.4,
+    "img": "/tmp/claude-0/s/926565226940/scratchpad/web/img/guarida-facade-2-BjAcgINz.jpg",
+    "from": [
+     0.5,
+     0.5,
+     1.0
+    ],
+    "to": [
+     0.5,
+     0.45,
+     1.15
+    ],
+    "label": "Imagen de referencia"
+   },
+   {
+    "a": 2.4,
+    "b": 4.1,
+    "img": "/tmp/claude-0/s/926565226940/scratchpad/web/img/guarida-obra-30-1.jpeg",
+    "from": [
+     0.5,
+     0.3,
+     1.4
+    ],
+    "to": [
+     0.5,
+     0.3,
+     1.7
+    ],
+    "badge": "ESTO ES LA OBRA REAL",
+    "label": "Foto real de obra · Guarida X"
+   },
+   {
+    "a": 4.1,
+    "b": 5.5,
+    "img": "/tmp/claude-0/s/926565226940/scratchpad/web/img/guarida-obra-30.jpeg",
+    "from": [
+     0.4,
+     0.45,
+     1.0
+    ],
+    "to": [
+     0.4,
+     0.45,
+     1.15
+    ],
+    "badge": "MIRÁ QUIÉN ESTÁ DETRÁS",
+    "label": "Foto real de obra · Guarida X"
+   },
+   {
+    "a": 5.5,
+    "b": 6.7,
+    "img": "/tmp/claude-0/s/926565226940/scratchpad/web/img/guarida-obra-30.jpeg",
+    "from": [
+     0.3,
+     0.35,
+     1.6
+    ],
+    "to": [
+     0.3,
+     0.35,
+     1.85
+    ],
+    "badge": "MIRÁ QUIÉN ESTÁ DETRÁS",
+    "label": "Foto real de obra · Guarida X"
+   },
+   {
+    "a": 6.7,
+    "b": 8.3,
+    "img": "/tmp/claude-0/s/926565226940/scratchpad/web/img/guarida-obra-31-1.jpeg",
+    "from": [
+     0.5,
+     0.5,
+     1.0
+    ],
+    "to": [
+     0.5,
+     0.55,
+     1.25
+    ],
+    "badge": "MIRÁ QUIÉN ESTÁ DETRÁS",
+    "label": "Foto real de obra · Guarida X"
+   }
+  ]
+ },
+ {
+  "slug": "13-noticia-escrituras",
+  "speed": 1.15,
+  "music": "/home/user/Prep-Course/parrot/musica/parrot-fondo-01.mp3",
+  "hook_dur": 3.3,
+  "hide_subs_in_hook": true,
+  "hook": [
+   "CÓRDOBA REGISTRÓ",
+   "5.013 ESCRITURAS",
+   "EN NOVIEMBRE"
+  ],
+  "keywords": [
+   "5.013",
+   "escrituras.",
+   "11%",
+   "pozo?",
+   "escritura",
+   "después.",
+   "cuándo",
+   "cuánto",
+   "cuesta."
+  ],
+  "fix": {
+   "cinco": "5.013",
+   "mil": "",
+   "trece": "",
+   "Once": "11%",
+   "por": "",
+   "ciento": ""
+  },
+  "closer_text": [
+   "Guardalo para cuando",
+   "te toque decidir."
+  ],
+  "voice": "/tmp/claude-0/s/926565226940/scratchpad/voz/r13.mp3",
+  "words": "/tmp/claude-0/s/926565226940/scratchpad/voz/er13.json",
+  "stills": [
+   {
+    "a": 0,
+    "b": 3.3,
+    "img": "/tmp/claude-0/s/926565226940/scratchpad/web/img/guarida-obra-31-1.jpeg",
+    "from": [
+     0.5,
+     0.5,
+     1.0
+    ],
+    "to": [
+     0.5,
+     0.55,
+     1.3
+    ],
+    "label": "Fuente: Colegio de Escribanos de Córdoba"
+   },
+   {
+    "a": 3.3,
+    "b": 6.0,
+    "card": [
+     "5.013",
+     "ESCRITURAS",
+     "en noviembre 2026",
+     "compraventas, hipotecas",
+     "y donaciones"
+    ],
+    "label": "Fuente: Colegio de Escribanos de Córdoba"
+   },
+   {
+    "a": 6.0,
+    "b": 9.8,
+    "card": [
+     "−11,1%",
+     "VS. OCTUBRE",
+     "−0,2% vs. noviembre 2025"
+    ],
+    "label": "Fuente: Colegio de Escribanos de Córdoba"
+   },
+   {
+    "a": 9.8,
+    "b": 12.6,
+    "img": "/tmp/claude-0/s/926565226940/scratchpad/web/img/guarida-obra-30-1.jpeg",
+    "from": [
+     0.5,
+     0.3,
+     1.4
+    ],
+    "to": [
+     0.5,
+     0.3,
+     1.7
+    ],
+    "badge": "¿Y SI COMPRÁS EN POZO?",
+    "label": "Foto real de obra · Guarida X"
+   },
+   {
+    "a": 12.6,
+    "b": 16.3,
+    "img": "/tmp/claude-0/s/926565226940/scratchpad/web/img/guarida-obra-30-3.jpeg",
+    "from": [
+     0.55,
+     0.5,
+     1.0
+    ],
+    "to": [
+     0.55,
+     0.5,
+     1.2
+    ],
+    "badge": "LA ESCRITURA LLEGA DESPUÉS",
+    "label": "Foto real de obra · Guarida X"
+   },
+   {
+    "a": 16.3,
+    "b": 18.6,
+    "img": "/tmp/claude-0/s/926565226940/scratchpad/web/img/guarida-obra-30.jpeg",
+    "from": [
+     0.4,
+     0.45,
+     1.0
+    ],
+    "to": [
+     0.4,
+     0.45,
+     1.15
+    ],
+    "badge": "PREGUNTÁ CUÁNDO Y CUÁNTO",
+    "label": "Foto real de obra · Guarida X"
+   },
+   {
+    "a": 18.6,
+    "b": 21.3,
+    "img": "/tmp/claude-0/s/926565226940/scratchpad/web/img/guarida-obra-30.jpeg",
+    "from": [
+     0.3,
+     0.35,
+     1.6
+    ],
+    "to": [
+     0.3,
+     0.35,
+     1.85
+    ],
+    "badge": "PREGUNTÁ CUÁNDO Y CUÁNTO",
+    "label": "Foto real de obra · Guarida X"
+   },
+   {
+    "a": 21.3,
+    "b": 24.6,
+    "img": "/tmp/claude-0/s/926565226940/scratchpad/web/img/guarida-obra-31.jpeg",
+    "from": [
+     0.5,
+     0.5,
+     1.0
+    ],
+    "to": [
+     0.5,
+     0.42,
+     1.2
+    ],
+    "badge": "GUARDALO",
+    "label": "Foto real de obra · Guarida X"
+   }
+  ]
  }
 ]

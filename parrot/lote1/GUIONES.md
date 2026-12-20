@@ -159,7 +159,7 @@ Noticia del mercado + qué significa para el que compra. Placas verdes con núme
 - "Es 11,1% menos que en octubre y casi igual que hace un año." (−0,2% interanual)
 - "¿Qué te dice si comprás en pozo? Que la escritura llega después: preguntá cuándo se escritura y cuánto cuesta." (enlaza con la pregunta 3 de Lora)
 - Fuente en pantalla: Colegio de Escribanos de Córdoba, Monitor de Actividad Notarial, nov. 2026.
-- ⚠ Los números salen de notas que citan al Colegio; la página del Colegio está bloqueada desde acá. No se publica hasta verificarla en la fuente original.
+- ✅ Verificado el 20/12 en escribanos.org.ar: 5.013 escrituras (compraventas, hipotecas y donaciones), −11,1% vs. octubre (5.642), −0,2% vs. noviembre 2025 (5.022).
 Formato repetible: una noticia por semana (escrituras, créditos hipotecarios UVA, obras del barrio), siempre con fuente.
 
-Con estas 3, el piloto queda: **listos** 1, 2, 10 · **se arman ya** 11, 12 · **falta verificar** 13 · **falta que grabe Lora** 3, 4, 8 · **falta material** 6.
+Con estas 3, el piloto queda: **listos** 1, 2, 10, 11, 12, 13 (hojas de vistas parte 1 y 2) · **falta que grabe Lora** 3, 4, 8 · **falta material** 6.
