@@ -67,3 +67,4 @@
 | 2026-12-20 12:15 | L6-10 "Taza" (exploración, atrasado) | "Mandáselo a quien nunca lava su taza." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhLMtnoA-Zp/ | ver lote6/publicados.json |
 | 2026-12-20 13:00 | L7-01 "Ex hablar" (motor cita/ex) | "Tu ex: ¿podemos hablar? Paso a las 20. Son las 18." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhLSI8ShJU4/ | ver lote7/publicados.json |
 | 2026-12-20 14:00 | L8-01 "Técnico" (exploración) | "Viene el técnico entre las 8 y las 20" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhLZAUWORg2/ | ver lote8/publicados.json |
+| 2026-12-20 15:00 | L8-02 "Vieja ratito" (exploración) | "Tu vieja avisó que viene un ratito" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhLf9PXzdV-/ | ver lote8/publicados.json |
