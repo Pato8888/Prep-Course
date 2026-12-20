@@ -12,3 +12,4 @@
 | 20/12 | Etapa 4 aprobada. Etapa 5: guiones de los 10 Reels del piloto (piloto/guiones.md), enviados para aprobar |
 | 20/12 | Guiones aprobados. Sumados ajustes y variantes del chat de contenido orgánico (sin showroom, cierre fábrica desde 1975). Arranca el render |
 | 20/12 | Render de los 10 Reels (piloto/videos), voz Pablo (Córdoba) de ElevenLabs, música generada con ElevenLabs, hoja de vistas enviada para aprobar |
+| 20/12 | Feedback: los 10 Reels del piloto quedaron aburridos. No aprobados. Pausa hasta retomar |
