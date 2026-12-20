@@ -90,11 +90,13 @@
      "cuáles": "cuáles son"
     }
    }
-  ]
+  ],
+  "music": "/home/user/Prep-Course/parrot/musica/parrot-fondo-01.mp3",
+  "music_vol": 0.12
  },
  {
   "slug": "02-asi-va-guarida-x",
-  "hook_dur": 4.4,
+  "hook_dur": 2.1,
   "hide_subs_in_hook": true,
   "hook": [
    "VÉLEZ SARSFIELD",
@@ -123,6 +125,26 @@
   "stills": [
    {
     "a": 0,
+    "b": 2.1,
+    "img": "/home/user/Prep-Course/parrot/material/mapas/guarida-x-google-maps.png",
+    "from": [
+     0.5,
+     0.48,
+     1.0
+    ],
+    "to": [
+     0.5,
+     0.48,
+     1.6
+    ],
+    "pin": [
+     1300,
+     965
+    ],
+    "label": "Google Maps"
+   },
+   {
+    "a": 2.1,
     "b": 4.4,
     "img": "/tmp/claude-0/s/926565226940/scratchpad/web/img/guarida-obra-30-1.jpeg",
     "from": [
@@ -133,21 +155,21 @@
     "to": [
      0.5,
      0.3,
-     1.65
+     1.75
     ],
     "label": "Foto real de obra"
    },
    {
     "a": 4.4,
-    "b": 7.8,
+    "b": 6.1,
     "img": "/tmp/claude-0/s/926565226940/scratchpad/web/img/guarida-obra-30-2.jpeg",
     "from": [
-     0.4,
+     0.35,
      0.3,
      1.45
     ],
     "to": [
-     0.6,
+     0.5,
      0.3,
      1.45
     ],
@@ -155,8 +177,25 @@
     "label": "Foto real de obra"
    },
    {
+    "a": 6.1,
+    "b": 7.8,
+    "img": "/tmp/claude-0/s/926565226940/scratchpad/web/img/guarida-obra-30-2.jpeg",
+    "from": [
+     0.55,
+     0.2,
+     2.0
+    ],
+    "to": [
+     0.6,
+     0.2,
+     2.3
+    ],
+    "badge": "57 DEPTOS DE 1 DORMITORIO",
+    "label": "Foto real de obra"
+   },
+   {
     "a": 7.8,
-    "b": 10.7,
+    "b": 9.3,
     "img": "/tmp/claude-0/s/926565226940/scratchpad/web/img/guarida-obra-30.jpeg",
     "from": [
      0.4,
@@ -164,16 +203,33 @@
      1.0
     ],
     "to": [
-     0.35,
+     0.4,
      0.45,
-     1.2
+     1.15
+    ],
+    "badge": "EXTERNOS · CON COCHERA",
+    "label": "Foto real de obra"
+   },
+   {
+    "a": 9.3,
+    "b": 10.7,
+    "img": "/tmp/claude-0/s/926565226940/scratchpad/web/img/guarida-obra-30.jpeg",
+    "from": [
+     0.3,
+     0.35,
+     1.6
+    ],
+    "to": [
+     0.3,
+     0.35,
+     1.85
     ],
     "badge": "EXTERNOS · CON COCHERA",
     "label": "Foto real de obra"
    },
    {
     "a": 10.7,
-    "b": 14.2,
+    "b": 12.4,
     "img": "/tmp/claude-0/s/926565226940/scratchpad/web/img/guarida-obra-31.jpeg",
     "from": [
      0.5,
@@ -182,25 +238,59 @@
     ],
     "to": [
      0.5,
-     0.42,
-     1.2
+     0.45,
+     1.15
+    ],
+    "badge": "NUEVA CÓRDOBA",
+    "label": "Foto real de obra"
+   },
+   {
+    "a": 12.4,
+    "b": 14.2,
+    "img": "/tmp/claude-0/s/926565226940/scratchpad/web/img/guarida-obra-31.jpeg",
+    "from": [
+     0.3,
+     0.4,
+     1.6
+    ],
+    "to": [
+     0.35,
+     0.4,
+     1.8
     ],
     "badge": "NUEVA CÓRDOBA",
     "label": "Foto real de obra"
    },
    {
     "a": 14.2,
-    "b": 17.5,
+    "b": 15.9,
     "img": "/tmp/claude-0/s/926565226940/scratchpad/web/img/guarida-obra-30-3.jpeg",
     "from": [
      0.55,
      0.5,
-     1.2
+     1.0
     ],
     "to": [
      0.55,
      0.5,
-     1.0
+     1.15
+    ],
+    "badge": "ENTREGA ABRIL 2028",
+    "label": "Foto real de obra"
+   },
+   {
+    "a": 15.9,
+    "b": 17.5,
+    "img": "/tmp/claude-0/s/926565226940/scratchpad/web/img/guarida-obra-30-3.jpeg",
+    "from": [
+     0.7,
+     0.45,
+     1.7
+    ],
+    "to": [
+     0.7,
+     0.4,
+     1.95
     ],
     "badge": "ENTREGA ABRIL 2028",
     "label": "Foto real de obra"
@@ -217,11 +307,17 @@
     "to": [
      0.5,
      0.55,
-     1.25
+     1.35
     ],
     "label": "Foto real de obra"
    }
-  ]
+  ],
+  "speed": 1.15,
+  "music": "/home/user/Prep-Course/parrot/musica/parrot-fondo-01.mp3",
+  "fix": {
+   "Guarida": "Guarida X.",
+   "X.": ""
+  }
  },
  {
   "slug": "01-cuanto-pagarias",
@@ -252,7 +348,7 @@
   "stills": [
    {
     "a": 0,
-    "b": 3.1,
+    "b": 1.5,
     "img": "/tmp/claude-0/s/926565226940/scratchpad/web/img/esquiu-brochure-facade-dusk-Bvawu7DU.png",
     "from": [
      0.56,
@@ -262,26 +358,46 @@
     "to": [
      0.56,
      0.5,
-     1.12
+     1.1
+    ],
+    "label": "Imagen de referencia"
+   },
+   {
+    "a": 1.5,
+    "b": 3.1,
+    "img": "/tmp/claude-0/s/926565226940/scratchpad/web/img/esquiu-brochure-facade-dusk-Bvawu7DU.png",
+    "from": [
+     0.52,
+     0.35,
+     1.5
+    ],
+    "to": [
+     0.52,
+     0.35,
+     1.7
     ],
     "label": "Imagen de referencia"
    },
    {
     "a": 3.1,
     "b": 5.8,
-    "img": "/tmp/claude-0/s/926565226940/scratchpad/web/img/esquiu-brochure-rooftop-sunset-BXGzfr5I.png",
+    "img": "/home/user/Prep-Course/parrot/material/mapas/esquiu-556-google-maps.png",
     "from": [
      0.5,
-     0.55,
+     0.48,
      1.0
     ],
     "to": [
      0.5,
-     0.5,
-     1.12
+     0.48,
+     1.6
+    ],
+    "pin": [
+     1300,
+     965
     ],
     "badge": "1 DORMITORIO · GENERAL PAZ",
-    "label": "Imagen de referencia"
+    "label": "Google Maps"
    },
    {
     "a": 5.8,
@@ -304,23 +420,40 @@
     "to": [
      0.45,
      0.28,
-     1.7
+     1.8
     ],
     "badge": "TERRAZA CON PISCINA",
     "label": "Imagen de referencia"
    },
    {
     "a": 12.9,
-    "b": 16.4,
+    "b": 14.6,
     "img": "/tmp/claude-0/s/926565226940/scratchpad/web/img/esquiu-brochure-facade-dusk-Bvawu7DU.png",
     "from": [
-     0.5,
+     0.45,
      0.45,
      1.15
     ],
     "to": [
      0.62,
      0.45,
+     1.15
+    ],
+    "badge": "ENTREGA AGOSTO 2029",
+    "label": "Imagen de referencia"
+   },
+   {
+    "a": 14.6,
+    "b": 16.4,
+    "img": "/tmp/claude-0/s/926565226940/scratchpad/web/img/esquiu-brochure-rooftop-sunset-BXGzfr5I.png",
+    "from": [
+     0.5,
+     0.6,
+     1.0
+    ],
+    "to": [
+     0.5,
+     0.55,
      1.15
     ],
     "badge": "ENTREGA AGOSTO 2029",
@@ -342,7 +475,7 @@
     "from": [
      0.56,
      0.5,
-     1.12
+     1.15
     ],
     "to": [
      0.56,
@@ -352,6 +485,8 @@
     "badge": "COMENTÁ ESQUIU",
     "label": "Imagen de referencia"
    }
-  ]
+  ],
+  "speed": 1.15,
+  "music": "/home/user/Prep-Course/parrot/musica/parrot-fondo-01.mp3"
  }
 ]

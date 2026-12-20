@@ -1,6 +1,6 @@
 # Piloto Parrot · 10 Reels · Guiones para aprobar
 
-Reglas aplicadas (guía de Parrot): sin música, voz de Lora, Montserrat, verde #708A46, renders con rótulo "imagen de referencia", nada de rentabilidad prometida, sin nombres de otras empresas, cierre con logo animado.
+Reglas aplicadas (guía de Parrot): música de fondo suave (pedida el 20/12, pista propia generada con ElevenLabs), voz de Lora, Montserrat, verde #708A46, renders con rótulo "imagen de referencia", nada de rentabilidad prometida, sin nombres de otras empresas, cierre con logo animado.
 Números: todos de parrotdesarrollos.com/esquiu-depto-en-venta y de las páginas de proyecto (lista de preventa del 30/09/2026).
 `{{…}}` = dato que falta confirmar. Si no se confirma, esa línea se saca.
 
@@ -126,3 +126,40 @@ Subir todo a **Piloto Reels / 01 Lora a cámara**.
 ## Estado del render (15/12)
 - Reel 10, 1 y 2: armados (`parrot-L1-*.mp4`), hoja de vistas `hoja-vistas-L1-parte1.jpg`.
 - Reels 1 y 2 usan **voz provisoria** de ElevenLabs ("Argie", mujer argentina): se reemplaza por la de Lora cuando grabe la hoja de arriba. Script: `build_parrot.py` + `specs.json`.
+
+## Cambios del 20/12 (pedidos por Pato)
+- Reels 1 y 2: 15% más rápidos, más cortes (cada foto aparece 1,5–2 s), "golpe" de zoom y flash suave en cada corte, subtítulos y etiquetas que entran con rebote, números que cuentan (47,86 m² / USD 69.922).
+- Mapa de Google Maps con un punto que late cuando se nombra la ubicación (Reel 1: Esquiú 556 · Reel 2: Vélez Sarsfield y Perú). Capturas en `material/mapas/`.
+- Música de fondo en los 3 (`musica/parrot-fondo-01.mp3`, instrumental propia de ElevenLabs, baja sola cuando habla la voz). En el 10 va más baja.
+
+---
+# 3 ideas nuevas (reemplazan a los Reels 5, 7 y 9, que esperan OK del cliente o material)
+
+## 11 · 15:00 · "¿Dónde queda Esquiú 556?" · ~18 s · se puede armar ya
+Mapa + renders + datos. Valor: la gente ve el lugar exacto sin preguntar.
+| Seg | Se ve | Voz (provisoria hasta que grabe Lora) | Texto |
+|---|---|---|---|
+| 0–3 | Google Maps de Córdoba, zoom rápido hasta el punto que late | "¿Dónde queda Esquiú 556?" | Hook: ¿DÓNDE QUEDA / **ESQUIÚ 556?** |
+| 3–7 | Mapa cerca: el punto y el parque verde al lado | "En General Paz, a metros del Parque José María Paz." | A METROS DEL PARQUE JOSÉ MARÍA PAZ |
+| 7–11 | Fachada (imagen de referencia) | "Ocho plantas, de uno a tres dormitorios." | 1, 2 Y 3 DORMITORIOS |
+| 11–14 | Terraza con piscina (imagen de referencia) | "Terraza con piscina. Entrega agosto 2029." | ENTREGA AGOSTO 2029 |
+| 14–18 | Logo | "Comentá ESQUIU y te mandamos la ubicación y el plano." | Comentá ESQUIU |
+Datos: web de Parrot ("a metros del Parque José María Paz" es la frase de su propia pauta).
+
+## 12 · 18:00 · "Frase + obra" · ~12 s · se puede armar ya
+La frase es de Lora, de sus tomas del 20/08 (su voz real), sobre fotos reales de obra de Guarida X + música.
+> "No solo ver un render, sino evaluar y sentir cuáles son las personas que están detrás de cada proyecto."
+- Texto en pantalla, frase por frase: NO ALCANZA CON UN RENDER. → MIRÁ QUIÉN ESTÁ DETRÁS. → (obra real) ASÍ VA GUARIDA X.
+- Cierre: logo + "Desarrollos conscientes".
+Valor: confianza (el miedo #1 del que compra en pozo) y muestra obra real.
+
+## 13 · 21:00 · "La noticia de la semana" · ~20 s · dato a verificar antes de publicar
+Noticia del mercado + qué significa para el que compra. Placas verdes con números que cuentan + obra de fondo + fuente en pantalla.
+- Hook: CÓRDOBA FIRMÓ **5.013 ESCRITURAS** EN NOVIEMBRE
+- "Es 11,1% menos que en octubre y casi igual que hace un año." (−0,2% interanual)
+- "¿Qué te dice si comprás en pozo? Que la escritura llega después: preguntá cuándo se escritura y cuánto cuesta." (enlaza con la pregunta 3 de Lora)
+- Fuente en pantalla: Colegio de Escribanos de Córdoba, Monitor de Actividad Notarial, nov. 2026.
+- ⚠ Los números salen de notas que citan al Colegio; la página del Colegio está bloqueada desde acá. No se publica hasta verificarla en la fuente original.
+Formato repetible: una noticia por semana (escrituras, créditos hipotecarios UVA, obras del barrio), siempre con fuente.
+
+Con estas 3, el piloto queda: **listos** 1, 2, 10 · **se arman ya** 11, 12 · **falta verificar** 13 · **falta que grabe Lora** 3, 4, 8 · **falta material** 6.
