@@ -1,4 +1,8 @@
-# Conexión del Instagram de Plenty (estado 18/12/2026)
+# Conexión del Instagram de Plenty
+
+**20/12/2026: pasos 1 y 2 listos.** `list_instagram_accounts` muestra @plentyoficial (página "Plenty Colchones", 1.155 seguidores, 130 posts) y las otras 12 cuentas volvieron a leer bien. Falta el paso 3 (PUBLISH_ACCOUNTS), que necesita el OK de Pato.
+
+## Historial (18/12/2026)
 
 ## Lo que encontré
 - `list_instagram_accounts` (Toro Dashboard IG): Plenty no aparece. Además, **las 12 cuentas** (Duo0 incluida) dan error:
