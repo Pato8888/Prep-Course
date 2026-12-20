@@ -8,3 +8,4 @@
 | 2026-12-20 | IG conectado: @plentyoficial aparece en Toro Dashboard; token OK para todas las cuentas | falta PUBLISH_ACCOUNTS (con OK) |
 | 2026-12-20 | Etapa 1 aprobada por Pato | OK |
 | 2026-12-20 | Etapa 2 catálogo Drive (523 fotos, 0 videos) + etapa 3 auditoría (0 posts en 90 días, último 11/3/2026) | esperando OK |
+| 20/12 | Etapa 4: dirección creativa completa (doc + plenty/direccion-creativa.md), enviada para aprobar |
