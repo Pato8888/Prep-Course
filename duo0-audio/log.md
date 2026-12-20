@@ -71,3 +71,4 @@
 | 2026-12-20 16:00 | L7-03 "Crush peli" (motor cita) | "Tu crush viene a ver una peli a las 21. Son las 19." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhLmuQPyTJY/ | ver lote7/publicados.json |
 | 2026-12-20 17:00 | L8-03 "Asado facu" (exploración) | "Vienen los de la facu a comer asado" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhLtsurI9bK/ | ver lote8/publicados.json |
 | 2026-12-20 18:00 | L7-10 "Ropa silla" (compartible) | "Mandáselo a quien deja la ropa en la silla" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhL0iryuE2Q/ | ver lote7/publicados.json |
+| 2026-12-20 19:00 | L8-04 "POV hijo" (exploración) | "POV: limpiaste todo y tu hijo vuelve de la plaza" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhL7UMVglkI/ | ver lote8/publicados.json |
