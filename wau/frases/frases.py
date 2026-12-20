@@ -36,6 +36,26 @@ FRASES = [
 ]
 
 
+FRASES2 = [
+    {"slug": "v2-01-mejor-vendedor", "parte1": ["Tu mejor vendedor", "no es tu mayor activo."], "parte2": ["Es tu mayor riesgo."],
+     "planos": [("S10", 0.9, 8.6)]},
+    {"slug": "v2-02-ayudantes", "parte1": ["Si para vender más", "tenés que estar vos,", "no tenés un equipo."], "parte2": ["Tenés ayudantes."],
+     "planos": [("S11", 0.5, 9.0)]},
+    {"slug": "v2-03-te-aviso", "parte1": ["Nadie te dice que no."], "parte2": ["Te dicen", "“lo veo y te aviso”."],
+     "planos": [("J705", 0.3, 5.8), ("S08", 0.0, 2.5)]},
+    {"slug": "v2-04-precio", "parte1": ["Bajar el precio"], "parte2": ["es la forma más cara", "de vender."],
+     "planos": [("J709", 0.4, 8.2)]},
+    {"slug": "v2-05-socios", "parte1": ["Los socios no discuten", "por plata."], "parte2": ["Discuten porque miran", "números distintos."],
+     "planos": [("V18", 0.3, 5.8), ("S11", 1.0, 4.5)]},
+    {"slug": "v2-06-facturar", "parte1": ["Facturar más"], "parte2": ["no es lo mismo", "que vender mejor."],
+     "planos": [("J703", 0.0, 4.6), ("S10", 4.0, 7.0)]},
+    {"slug": "v2-07-dos-veces", "parte1": ["Una venta perdida", "sin motivo anotado"], "parte2": ["se pierde dos veces."],
+     "planos": [("S08", 0.0, 5.9), ("J707", 0.4, 2.4)]},
+    {"slug": "v2-08-seguimiento", "parte1": ["Hacer seguimiento", "no es insistir."], "parte2": ["Es tener un motivo", "para volver a llamar."],
+     "planos": [("V18", 0.3, 5.8), ("J707", 2.5, 6.0)]},
+]
+
+
 def ids():
     return {x["cod"]: x["id"] for x in json.load(open(f"{WAU}/catalogo/codigos.json"))}
 
@@ -97,7 +117,7 @@ def build(f):
     os.makedirs(OUT, exist_ok=True)
     capas(f, T)
     dur = round(fondo(f, T), 2)
-    t2 = 1.6 if len(f["parte1"]) == 1 else 2.2  # la segunda parte entra cuando ya se leyó la primera
+    t2 = 1.0 + 0.6 * len(f["parte1"])  # la segunda parte entra cuando ya se leyó la primera
     fc = (f"[0:v]drawbox=x=0:y=0:w=iw:h=ih:color=black@0.46:t=fill[bg];"
           f"[1:v]format=rgba,fade=t=in:st=0.35:d=0.45:alpha=1[a];"
           f"[2:v]format=rgba,fade=t=in:st={t2}:d=0.45:alpha=1[b];"
@@ -118,6 +138,8 @@ def build(f):
 
 if __name__ == "__main__":
     pedidas = sys.argv[1:]
-    for f in FRASES:
+    lista = FRASES2 if pedidas[:1] == ["v2"] else FRASES
+    pedidas = pedidas[1:] if pedidas[:1] == ["v2"] else pedidas
+    for f in lista:
         if not pedidas or f["slug"] in pedidas:
             build(f)
