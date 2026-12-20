@@ -150,3 +150,9 @@ Nuestro esquema para cada presupuesto:
 Cuatro fechas, un responsable y todo registrado.
 
 Guardala para tu próximo presupuesto.
+
+---
+
+# Copys finales (versión 2, 20/12)
+
+Reemplazan a los de arriba. Estructura: primera línea que engancha sola (antes del "más"), una idea no obvia, una herramienta para usar esa semana y un cierre. Los textos completos están en `COPYS-v2.md`.
