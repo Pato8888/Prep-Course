@@ -74,3 +74,4 @@
 | 2026-12-20 19:00 | L8-04 "POV hijo" (exploración) | "POV: limpiaste todo y tu hijo vuelve de la plaza" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhL7UMVglkI/ | ver lote8/publicados.json |
 | 2026-12-20 20:00 | L7-04 "Siempre así" (motor cita) | "Le dijiste que tu casa siempre está así. Viene a las 20." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhMCL6BxBHu/ | ver lote7/publicados.json |
 | 2026-12-21 08:30 | L8-05 "Perro" (exploración, era dom 21:00, demorado por límite de Meta) | "Tu perro rompió el almohadón" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhMJD9MgXyw/ | ver lote8/publicados.json |
+| 2026-12-21 09:00 | L8-06 "Consorcio" (exploración) | "Reunión de consorcio" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhNbc8EhfP2/ | ver lote8/publicados.json |
