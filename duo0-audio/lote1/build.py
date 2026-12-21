@@ -3,6 +3,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 W,H=1080,1920; FPS=30
 V='/tmp/claude-0/-home-user-Prep-Course/b6f0f4eb-f511-5f0d-b969-417055985b66/scratchpad/videos/IMG_'
 V2='/tmp/claude-0/-home-user-Prep-Course/b6f0f4eb-f511-5f0d-b969-417055985b66/scratchpad/videos2/'
+V3='/tmp/claude-0/-home-user-Prep-Course/b6f0f4eb-f511-5f0d-b969-417055985b66/scratchpad/videos3/N'
 HF='/home/user/Prep-Course/duo0-audio/higgsfield/kling25-'
 MU='/home/user/Prep-Course/duo0-audio/musica/'
 F='/usr/local/share/fonts/montserrat/Montserrat-'; LOGO_W='/home/user/Prep-Course/duo0-audio/logo-duo0-blanco.png'
@@ -22,7 +23,7 @@ def card(path, lines, y, emoji=None):
         e=Image.new('RGBA',(160,160),(0,0,0,0)); ImageDraw.Draw(e).text((0,0),emoji,font=ImageFont.truetype('/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf',109),embedded_color=True)
         e=e.crop(e.getbbox()); sz=int(fnt.size*1.05); e=e.resize((sz,sz)); im.alpha_composite(e,(int(bb[2]+14),int(ly-sz/2)))
     im.save(path); return path
-def src(s): return {'V':V,'V2':V2,'HF':HF}[s[0]]+s[1]
+def src(s): return {'V':V,'V2':V2,'V3':V3,'HF':HF}[s[0]]+s[1]
 def build(spec):
     T=f"/tmp/claude-0/{spec.get('prefix','L1')}/{spec['slug']}/"; os.makedirs(T,exist_ok=True)
     shots=spec['shots']+[('HF',spec['closer'][0],spec['closer'][1],3.0)]

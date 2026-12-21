@@ -81,3 +81,8 @@ Mezcla ajustada: 6 cita/ex/pareja (ex quiere hablar, se queda a dormir, crush pe
 - Domingo cada 1 h (13 a 23): ex-hablar · técnico · vieja ratito · crush · asado · ropa silla · POV hijo · siempre así · perro · red flag · Ma familia (12 con taza).
 - Lunes cada 1 h (9 a 20): consorcio · volvés ex · cuarto hijo · cuenta sábado · dormir · vivir solo · Navidad · amigas novio · hermano depto · Ma 24 · vacaciones · POV ex (12).
 - Martes: 10 normales; máximo 3 de cita/ex/pareja por día. Usar L8-14 mudanza-amigo.
+
+## Lunes 21: material nuevo de diciembre
+- El usuario avisó que hay crudos nuevos con chicas nuevas. Catalogados en `catalogo-diciembre.md` (50 videos, carpeta DICIEMBRE 2026).
+- Desde el lote 9 (martes): cada Reel usa al menos 1 toma nueva (`['V3','<nro>.mov',t,dur]`), y los cierres preferentemente con tomas reales a cámara del material nuevo (3455, 3459, 3461, 3476, 3494) en vez de Higgsfield. Variar caras.
+- Si el contenedor se reinició: volver a bajar los videos con los IDs del catálogo a scratchpad/videos3/N<nro>.mov.
