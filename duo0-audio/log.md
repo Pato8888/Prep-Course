@@ -76,3 +76,4 @@
 | 2026-12-21 08:30 | L8-05 "Perro" (exploración, era dom 21:00, demorado por límite de Meta) | "Tu perro rompió el almohadón" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhMJD9MgXyw/ | ver lote8/publicados.json |
 | 2026-12-21 09:00 | L8-06 "Consorcio" (exploración) | "Reunión de consorcio" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhNbc8EhfP2/ | ver lote8/publicados.json |
 | 2026-12-21 10:00 | L7-05 "Volvés ex" (motor ex) | "Volvés con tu ex. Viene a las 21. Son las 19." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhNiUQXB1FL/ | ver lote7/publicados.json |
+| 2026-12-21 11:00 | L8-07 "Cuarto hijo" (exploración) | "Tu hijo dice que ordenó su cuarto" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhNpLcRBWwH/ | ver lote8/publicados.json |
