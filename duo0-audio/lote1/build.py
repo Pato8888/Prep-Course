@@ -26,7 +26,7 @@ def card(path, lines, y, emoji=None):
 def src(s): return {'V':V,'V2':V2,'V3':V3,'HF':HF}[s[0]]+s[1]
 def build(spec):
     T=f"/tmp/claude-0/{spec.get('prefix','L1')}/{spec['slug']}/"; os.makedirs(T,exist_ok=True)
-    shots=spec['shots']+[('HF',spec['closer'][0],spec['closer'][1],3.0)]
+    c=spec['closer']; shots=spec['shots']+[(c[0],c[1],c[2],3.0) if len(c)==3 else ('HF',c[0],c[1],3.0)]
     parts=[]
     for i,(k,f,ss,d) in enumerate(shots):
         o=f'{T}s{i:02d}.mp4'; parts.append(o)

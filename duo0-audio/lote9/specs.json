@@ -1,0 +1,623 @@
+[
+ {
+  "slug": "01-crush-sube",
+  "music": "picaro.mp3",
+  "closer": [
+   "V3",
+   "3459.mov",
+   1
+  ],
+  "y_remate": 1130,
+  "hook": [
+   [
+    "Tu crush pasa a buscarte.",
+    "EB60"
+   ],
+   [
+    "\"Subo un segundo.\"",
+    "EB68"
+   ]
+  ],
+  "mid": [
+   [
+    "1 hora · 2 personas",
+    "EB60"
+   ],
+   [
+    "$31.000",
+    "EB68"
+   ]
+  ],
+  "mid_emoji": null,
+  "remate": [
+   [
+    "Que suba",
+    "EB60"
+   ],
+   [
+    "tranquilo.",
+    "EB60"
+   ]
+  ],
+  "shots": [
+   [
+    "V3",
+    "3485.mov",
+    3,
+    1.5
+   ],
+   [
+    "V3",
+    "3536.mov",
+    5,
+    1.5
+   ],
+   [
+    "V3",
+    "3506.mov",
+    4,
+    1.5
+   ],
+   [
+    "V3",
+    "3562.mov",
+    5,
+    1.5
+   ]
+  ],
+  "caption": "Para cuando dice \"subo un segundo\", Comentá INFO y te paso cómo reservar.\n\nUn Duo0 son 2 personas por 1 hora: $31.000. Vos elegís qué se limpia. De lunes a lunes, de 8 a 20, en Córdoba, Buenos Aires, Mendoza, Santa Fe y Entre Ríos.\n\n#limpieza #limpiezadecasas #duo0",
+  "prefix": "L9"
+ },
+ {
+  "slug": "02-plomero",
+  "music": "jugueton.mp3",
+  "closer": [
+   "V3",
+   "3476.mov",
+   2
+  ],
+  "y_remate": 1130,
+  "hook": [
+   [
+    "Viene el plomero.",
+    "EB60"
+   ],
+   [
+    "Va a ver el baño.",
+    "EB68"
+   ]
+  ],
+  "mid": [
+   [
+    "1 hora · 2 personas",
+    "EB60"
+   ],
+   [
+    "$31.000",
+    "EB68"
+   ]
+  ],
+  "mid_emoji": null,
+  "remate": [
+   [
+    "Que mire la cañería,",
+    "EB60"
+   ],
+   [
+    "no el resto.",
+    "EB60"
+   ]
+  ],
+  "shots": [
+   [
+    "V3",
+    "3534.mov",
+    3,
+    1.5
+   ],
+   [
+    "V3",
+    "3537.mov",
+    8,
+    1.5
+   ],
+   [
+    "V3",
+    "3563.mov",
+    6,
+    1.5
+   ],
+   [
+    "V",
+    "8799.mov",
+    20,
+    1.5
+   ]
+  ],
+  "caption": "Para cuando viene el plomero, Comentá INFO y te paso cómo reservar.\n\nUn Duo0 son 2 personas por 1 hora: $31.000. Vos elegís qué se limpia. De lunes a lunes, de 8 a 20, en Córdoba, Buenos Aires, Mendoza, Santa Fe y Entre Ríos.\n\n#limpieza #limpiezadecasas #duo0",
+  "prefix": "L9"
+ },
+ {
+  "slug": "03-mates",
+  "music": "domingo.mp3",
+  "closer": [
+   "V3",
+   "3461.mov",
+   2
+  ],
+  "y_remate": 1130,
+  "hook": [
+   [
+    "Le dijiste \"pasá a tomar",
+    "EB60"
+   ],
+   [
+    "unos mates\". Son las 17.",
+    "EB60"
+   ]
+  ],
+  "mid": [
+   [
+    "1 hora · 2 personas",
+    "EB60"
+   ],
+   [
+    "$31.000",
+    "EB68"
+   ]
+  ],
+  "mid_emoji": null,
+  "remate": [
+   [
+    "Los mates",
+    "EB60"
+   ],
+   [
+    "los cebás vos.",
+    "EB60"
+   ]
+  ],
+  "shots": [
+   [
+    "V3",
+    "3456.mov",
+    1,
+    1.5
+   ],
+   [
+    "V3",
+    "3573.mov",
+    8,
+    1.5
+   ],
+   [
+    "V3",
+    "3575.mov",
+    5,
+    1.5
+   ],
+   [
+    "V3",
+    "3460.mov",
+    2,
+    1.5
+   ]
+  ],
+  "caption": "Para los mates de las 17, Comentá INFO y te paso cómo reservar.\n\nUn Duo0 son 2 personas por 1 hora: $31.000. Vos elegís qué se limpia. De lunes a lunes, de 8 a 20, en Córdoba, Buenos Aires, Mendoza, Santa Fe y Entre Ríos.\n\n#limpieza #limpiezadecasas #duo0",
+  "prefix": "L9"
+ },
+ {
+  "slug": "04-amigo-invisible",
+  "music": "diciembre.mp3",
+  "closer": [
+   "V3",
+   "3494.mov",
+   2
+  ],
+  "y_remate": 1130,
+  "hook": [
+   [
+    "Amigo invisible en tu casa.",
+    "EB60"
+   ],
+   [
+    "Son las 19.",
+    "EB68"
+   ]
+  ],
+  "mid": [
+   [
+    "1 hora · 2 personas",
+    "EB60"
+   ],
+   [
+    "$31.000",
+    "EB68"
+   ]
+  ],
+  "mid_emoji": null,
+  "remate": [
+   [
+    "El regalo de $5.000",
+    "EB60"
+   ],
+   [
+    "sigue siendo tuyo.",
+    "EB60"
+   ]
+  ],
+  "shots": [
+   [
+    "V3",
+    "3488.mov",
+    5,
+    1.5
+   ],
+   [
+    "V3",
+    "3550.mov",
+    4,
+    1.5
+   ],
+   [
+    "V3",
+    "3547.mov",
+    3,
+    1.5
+   ],
+   [
+    "V3",
+    "3571.mov",
+    4,
+    1.5
+   ]
+  ],
+  "caption": "Para el amigo invisible, Comentá INFO y te paso cómo reservar.\n\nUn Duo0 son 2 personas por 1 hora: $31.000. Vos elegís qué se limpia. De lunes a lunes, de 8 a 20, en Córdoba, Buenos Aires, Mendoza, Santa Fe y Entre Ríos.\n\n#limpieza #limpiezadecasas #duo0",
+  "prefix": "L9"
+ },
+ {
+  "slug": "05-pov-timbre",
+  "music": "satisfying.mp3",
+  "closer": [
+   "V3",
+   "3455.mov",
+   1
+  ],
+  "y_remate": 1130,
+  "hook": [
+   [
+    "POV: tocan el timbre",
+    "EB60"
+   ],
+   [
+    "y son ellas.",
+    "EB68"
+   ]
+  ],
+  "mid": [
+   [
+    "1 hora · 2 personas",
+    "EB60"
+   ],
+   [
+    "$31.000",
+    "EB68"
+   ]
+  ],
+  "mid_emoji": null,
+  "remate": [
+   [
+    "Ahora sí,",
+    "EB60"
+   ],
+   [
+    "a disfrutar.",
+    "EB60"
+   ]
+  ],
+  "shots": [
+   [
+    "V3",
+    "3485.mov",
+    10,
+    1.5
+   ],
+   [
+    "V3",
+    "3536.mov",
+    12,
+    1.5
+   ],
+   [
+    "V3",
+    "3562.mov",
+    10,
+    1.5
+   ],
+   [
+    "V3",
+    "3577.mov",
+    4,
+    1.5
+   ]
+  ],
+  "caption": "Cuando tocan el timbre y son ellas, Comentá INFO y te paso cómo reservar.\n\nUn Duo0 son 2 personas por 1 hora: $31.000. Vos elegís qué se limpia. De lunes a lunes, de 8 a 20, en Córdoba, Buenos Aires, Mendoza, Santa Fe y Entre Ríos.\n\n#limpieza #limpiezadecasas #duo0",
+  "prefix": "L9"
+ },
+ {
+  "slug": "06-navidad-pareja",
+  "music": "picaro.mp3",
+  "closer": [
+   "V3",
+   "3459.mov",
+   4
+  ],
+  "y_remate": 1130,
+  "hook": [
+   [
+    "Primera Navidad en pareja.",
+    "EB60"
+   ],
+   [
+    "En tu casa.",
+    "EB68"
+   ]
+  ],
+  "mid": [
+   [
+    "1 hora · 2 personas",
+    "EB60"
+   ],
+   [
+    "$31.000",
+    "EB68"
+   ]
+  ],
+  "mid_emoji": null,
+  "remate": [
+   [
+    "Los regalos",
+    "EB60"
+   ],
+   [
+    "los envolvés vos.",
+    "EB60"
+   ]
+  ],
+  "shots": [
+   [
+    "V3",
+    "3489.mov",
+    4,
+    1.5
+   ],
+   [
+    "V3",
+    "3558.mov",
+    3,
+    1.5
+   ],
+   [
+    "V3",
+    "3570.mov",
+    5,
+    1.5
+   ],
+   [
+    "V3",
+    "3453.mov",
+    1,
+    1.5
+   ]
+  ],
+  "caption": "Para la primera Navidad en pareja, Comentá INFO y te paso cómo reservar.\n\nUn Duo0 son 2 personas por 1 hora: $31.000. Vos elegís qué se limpia. De lunes a lunes, de 8 a 20, en Córdoba, Buenos Aires, Mendoza, Santa Fe y Entre Ríos.\n\n#limpieza #limpiezadecasas #duo0",
+  "prefix": "L9"
+ },
+ {
+  "slug": "07-dormido-almuerzo",
+  "music": "jugueton.mp3",
+  "closer": [
+   "V3",
+   "3476.mov",
+   6
+  ],
+  "y_remate": 1130,
+  "hook": [
+   [
+    "Te quedaste dormido.",
+    "EB60"
+   ],
+   [
+    "Almuerzo a las 13. Son las 12.",
+    "EB60"
+   ]
+  ],
+  "mid": [
+   [
+    "1 hora · 2 personas",
+    "EB60"
+   ],
+   [
+    "$31.000",
+    "EB68"
+   ]
+  ],
+  "mid_emoji": null,
+  "remate": [
+   [
+    "El almuerzo",
+    "EB60"
+   ],
+   [
+    "lo pedís.",
+    "EB60"
+   ]
+  ],
+  "shots": [
+   [
+    "V3",
+    "3451.mov",
+    1,
+    1.5
+   ],
+   [
+    "V3",
+    "3544.mov",
+    6,
+    1.5
+   ],
+   [
+    "V3",
+    "3513.mov",
+    4,
+    1.5
+   ],
+   [
+    "V3",
+    "3563.mov",
+    15,
+    1.5
+   ]
+  ],
+  "caption": "Para cuando te quedaste dormido, Comentá INFO y te paso cómo reservar.\n\nUn Duo0 son 2 personas por 1 hora: $31.000. Vos elegís qué se limpia. De lunes a lunes, de 8 a 20, en Córdoba, Buenos Aires, Mendoza, Santa Fe y Entre Ríos.\n\n#limpieza #limpiezadecasas #duo0",
+  "prefix": "L9"
+ },
+ {
+  "slug": "08-pileta",
+  "music": "domingo.mp3",
+  "closer": [
+   "V3",
+   "3461.mov",
+   6
+  ],
+  "y_remate": 1130,
+  "hook": [
+   [
+    "La pileta está lista.",
+    "EB60"
+   ],
+   [
+    "La casa, no. Vienen a las 15.",
+    "EB60"
+   ]
+  ],
+  "mid": [
+   [
+    "1 hora · 2 personas",
+    "EB60"
+   ],
+   [
+    "$31.000",
+    "EB68"
+   ]
+  ],
+  "mid_emoji": null,
+  "remate": [
+   [
+    "El protector",
+    "EB60"
+   ],
+   [
+    "lo traen ellos.",
+    "EB60"
+   ]
+  ],
+  "shots": [
+   [
+    "V3",
+    "3577.mov",
+    6,
+    1.5
+   ],
+   [
+    "V3",
+    "3565.mov",
+    4,
+    1.5
+   ],
+   [
+    "V3",
+    "3546.mov",
+    5,
+    1.5
+   ],
+   [
+    "V3",
+    "3572.mov",
+    6,
+    1.5
+   ]
+  ],
+  "caption": "Para la tarde de pileta, Comentá INFO y te paso cómo reservar.\n\nUn Duo0 son 2 personas por 1 hora: $31.000. Vos elegís qué se limpia. De lunes a lunes, de 8 a 20, en Córdoba, Buenos Aires, Mendoza, Santa Fe y Entre Ríos.\n\n#limpieza #limpiezadecasas #duo0",
+  "prefix": "L9"
+ },
+ {
+  "slug": "09-suegra-pandulce",
+  "music": "confesion.mp3",
+  "closer": [
+   "V3",
+   "3455.mov",
+   3
+  ],
+  "y_remate": 1130,
+  "hook": [
+   [
+    "Tu suegra trae el pan dulce.",
+    "EB60"
+   ],
+   [
+    "Llega en 20 minutos.",
+    "EB68"
+   ]
+  ],
+  "mid": [
+   [
+    "1 hora · 2 personas",
+    "EB60"
+   ],
+   [
+    "$31.000",
+    "EB68"
+   ]
+  ],
+  "mid_emoji": null,
+  "remate": [
+   [
+    "El pan dulce",
+    "EB60"
+   ],
+   [
+    "te lo comés igual.",
+    "EB60"
+   ]
+  ],
+  "shots": [
+   [
+    "V3",
+    "3487.mov",
+    3,
+    1.5
+   ],
+   [
+    "V3",
+    "3535.mov",
+    4,
+    1.5
+   ],
+   [
+    "V3",
+    "3543.mov",
+    8,
+    1.5
+   ],
+   [
+    "V3",
+    "3559.mov",
+    3,
+    1.5
+   ]
+  ],
+  "caption": "Para cuando llega la suegra con el pan dulce, Comentá INFO y te paso cómo reservar.\n\nUn Duo0 son 2 personas por 1 hora: $31.000. Vos elegís qué se limpia. De lunes a lunes, de 8 a 20, en Córdoba, Buenos Aires, Mendoza, Santa Fe y Entre Ríos.\n\n#limpieza #limpiezadecasas #duo0",
+  "prefix": "L9"
+ }
+]
