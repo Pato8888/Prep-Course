@@ -85,3 +85,4 @@
 | 2026-12-22 15:00 | L9-05 "POV timbre" (POV) | "POV: tocan el timbre y son ellas." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhQpcOdJRii/ | ver lote9/publicados.json |
 | 2026-12-22 16:30 | L8-14 "Mudanza amigo" (cotidiano) | "Tu amigo se muda y te pidió ayuda 'un rato'." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhQzw9bBkcp/ | ver lote9/publicados.json |
 | 2026-12-22 18:00 | L9-06 "Navidad pareja" (cita) | "Primera Navidad en pareja. En tu casa." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhQ-DGSNACD/ | ver lote9/publicados.json |
+| 2026-12-22 19:30 | L9-01 "Crush sube" (cita) | "Tu crush pasa a buscarte. 'Subo un segundo.'" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhRIWvjCwwj/ | ver lote9/publicados.json |
