@@ -83,3 +83,4 @@
 | 2026-12-22 12:00 | L9-03 "Mates" (cita) | "Le dijiste 'pasá a tomar unos mates'. Son las 17." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhQU2K7AUG3/ | ver lote9/publicados.json |
 | 2026-12-22 13:30 | L9-04 "Amigo invisible" (fiestas) | "Amigo invisible en tu casa. Son las 19." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhQfJSNORAL/ | ver lote9/publicados.json |
 | 2026-12-22 15:00 | L9-05 "POV timbre" (POV) | "POV: tocan el timbre y son ellas." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhQpcOdJRii/ | ver lote9/publicados.json |
+| 2026-12-22 16:30 | L8-14 "Mudanza amigo" (cotidiano) | "Tu amigo se muda y te pidió ayuda 'un rato'." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhQzw9bBkcp/ | ver lote9/publicados.json |
