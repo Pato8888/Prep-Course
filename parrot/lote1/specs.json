@@ -684,35 +684,36 @@
   ]
  },
  {
-  "slug": "12-frase-render",
-  "speed": 1.0,
+  "slug": "12-desarrolladora-vs-constructora",
+  "speed": 1.15,
   "music": "/home/user/Prep-Course/parrot/musica/parrot-fondo-01.mp3",
-  "music_vol": 0.16,
-  "hook_dur": 2.4,
+  "hook_dur": 2.7,
+  "hide_subs_in_hook": true,
   "hook": [
-   "NO ALCANZA CON",
-   "UN RENDER."
+   "¿DESARROLLADORA",
+   "O CONSTRUCTORA?"
   ],
   "keywords": [
-   "render",
-   "personas",
-   "detrás",
-   "proyecto."
+   "idea:",
+   "obra:",
+   "pozo,",
+   "quién.",
+   "Guardalo,"
   ],
+  "fix": {
+   "¿Desarrolladora": "¿Desarrolladora"
+  },
   "closer_text": [
    "Desarrollos",
    "conscientes."
   ],
-  "voice": "/tmp/claude-0/s/926565226940/scratchpad/lora/frase12.wav",
-  "words": "/tmp/claude-0/s/926565226940/scratchpad/lora/w12.json",
-  "fix": {
-   "cuáles": "cuáles son"
-  },
+  "voice": "/home/user/Prep-Course/parrot/voces/r12-desarrolladora.mp3",
+  "words": "/home/user/Prep-Course/parrot/voces/er12-desarrolladora.json",
   "stills": [
    {
     "a": 0,
-    "b": 2.4,
-    "img": "/tmp/claude-0/s/926565226940/scratchpad/web/img/guarida-facade-2-BjAcgINz.jpg",
+    "b": 2.7,
+    "img": "/tmp/claude-0/s/926565226940/scratchpad/web/img/guarida-obra-31.jpeg",
     "from": [
      0.5,
      0.5,
@@ -721,64 +722,72 @@
     "to": [
      0.5,
      0.45,
-     1.15
+     1.25
     ],
-    "label": "Imagen de referencia"
+    "label": "Foto real de obra · Guarida X"
    },
    {
-    "a": 2.4,
-    "b": 4.1,
+    "a": 2.7,
+    "b": 4.2,
+    "img": "/tmp/claude-0/s/926565226940/scratchpad/web/img/guarida-obra-30-2.jpeg",
+    "from": [
+     0.5,
+     0.28,
+     1.8
+    ],
+    "to": [
+     0.5,
+     0.28,
+     2.0
+    ],
+    "badge": "NO ES LO MISMO",
+    "label": "Foto real de obra · Guarida X"
+   },
+   {
+    "a": 4.2,
+    "b": 6.5,
+    "card": [
+     "DESARROLLADORA",
+     "tiene la idea"
+    ]
+   },
+   {
+    "a": 6.5,
+    "b": 8.0,
     "img": "/tmp/claude-0/s/926565226940/scratchpad/web/img/guarida-obra-30-1.jpeg",
     "from": [
      0.5,
-     0.3,
-     1.4
-    ],
-    "to": [
-     0.5,
-     0.3,
-     1.7
-    ],
-    "badge": "ESTO ES LA OBRA REAL",
-    "label": "Foto real de obra · Guarida X"
-   },
-   {
-    "a": 4.1,
-    "b": 5.5,
-    "img": "/tmp/claude-0/s/926565226940/scratchpad/web/img/guarida-obra-30.jpeg",
-    "from": [
      0.4,
-     0.45,
      1.0
     ],
     "to": [
+     0.5,
      0.4,
-     0.45,
-     1.15
+     1.25
     ],
-    "badge": "MIRÁ QUIÉN ESTÁ DETRÁS",
+    "badge": "BUSCA EL TERRENO",
     "label": "Foto real de obra · Guarida X"
    },
    {
-    "a": 5.5,
-    "b": 6.7,
-    "img": "/tmp/claude-0/s/926565226940/scratchpad/web/img/guarida-obra-30.jpeg",
+    "a": 8.0,
+    "b": 9.4,
+    "img": "/tmp/claude-0/s/926565226940/scratchpad/web/img/guarida-obra-30-3.jpeg",
     "from": [
-     0.3,
-     0.35,
-     1.6
+     0.5,
+     0.5,
+     1.2
     ],
     "to": [
-     0.3,
-     0.35,
-     1.85
+     0.5,
+     0.5,
+     1.0
     ],
-    "badge": "MIRÁ QUIÉN ESTÁ DETRÁS",
+    "badge": "DISEÑA EL PROYECTO",
     "label": "Foto real de obra · Guarida X"
    },
    {
-    "a": 6.7,
-    "b": 8.3,
+    "a": 9.4,
+    "b": 11.8,
     "img": "/tmp/claude-0/s/926565226940/scratchpad/web/img/guarida-obra-31-1.jpeg",
     "from": [
      0.5,
@@ -788,9 +797,68 @@
     "to": [
      0.5,
      0.55,
-     1.25
+     1.3
     ],
-    "badge": "MIRÁ QUIÉN ESTÁ DETRÁS",
+    "badge": "LO FINANCIA Y LO VENDE",
+    "label": "Foto real de obra · Guarida X"
+   },
+   {
+    "a": 11.8,
+    "b": 14.0,
+    "card": [
+     "CONSTRUCTORA",
+     "hace la obra"
+    ]
+   },
+   {
+    "a": 14.0,
+    "b": 16.8,
+    "img": "/tmp/claude-0/s/926565226940/scratchpad/web/img/guarida-obra-30.jpeg",
+    "from": [
+     0.4,
+     0.45,
+     1.0
+    ],
+    "to": [
+     0.35,
+     0.4,
+     1.35
+    ],
+    "badge": "LADRILLO POR LADRILLO",
+    "label": "Foto real de obra · Guarida X"
+   },
+   {
+    "a": 16.8,
+    "b": 21.0,
+    "img": "/tmp/claude-0/s/926565226940/scratchpad/web/img/guarida-obra-31.jpeg",
+    "from": [
+     0.4,
+     0.5,
+     1.4
+    ],
+    "to": [
+     0.5,
+     0.5,
+     1.1
+    ],
+    "badge": "¿QUIÉN ES QUIÉN?",
+    "label": "Foto real de obra · Guarida X"
+   },
+   {
+    "a": 21.0,
+    "b": 24.3,
+    "img": "/tmp/claude-0/s/926565226940/scratchpad/web/img/guarida-obra-30-2.jpeg",
+    "from": [
+     0.5,
+     0.28,
+     2.0
+    ],
+    "to": [
+     0.5,
+     0.28,
+     1.8
+    ],
+    "badge": "GUARDALO",
     "label": "Foto real de obra · Guarida X"
    }
   ]

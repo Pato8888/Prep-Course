@@ -146,14 +146,14 @@ Mapa + renders + datos. Valor: la gente ve el lugar exacto sin preguntar.
 | 14–18 | Logo | "Comentá ESQUIU y te mandamos la ubicación y el plano." | Comentá ESQUIU |
 Datos: web de Parrot ("a metros del Parque José María Paz" es la frase de su propia pauta).
 
-## 12 · 18:00 · "Frase + obra" · ~12 s · se puede armar ya
-La frase es de Lora, de sus tomas del 20/08 (su voz real), sobre fotos reales de obra de Guarida X + música.
-> "No solo ver un render, sino evaluar y sentir cuáles son las personas que están detrás de cada proyecto."
-- Texto en pantalla, frase por frase: NO ALCANZA CON UN RENDER. → MIRÁ QUIÉN ESTÁ DETRÁS. → (obra real) ASÍ VA GUARIDA X.
-- Cierre: logo + "Desarrollos conscientes".
-Valor: confianza (el miedo #1 del que compra en pozo) y muestra obra real.
+## 12 · 18:00 · "Desarrolladora vs. constructora" · 21 s · LISTO (22/12)
+Reemplaza a "Frase + obra" (no gustó). Es la versión en Reel de su post con más interacciones (20/10: 122 interacciones, 15 comentarios). Voz provisoria (Argie) + fotos reales de obra de Guarida X + 2 placas verdes + música.
+> "¿Desarrolladora o constructora? No es lo mismo. La desarrolladora tiene la idea: busca el terreno, diseña el proyecto, lo financia y lo vende. La constructora hace la obra: la levanta, ladrillo por ladrillo. Cuando comprás en pozo, es clave saber quién es quién. Guardalo, y mandáselo a quien esté por comprar."
+- Pantalla: ¿DESARROLLADORA O CONSTRUCTORA? → NO ES LO MISMO → placa DESARROLLADORA / tiene la idea → BUSCA EL TERRENO → DISEÑA EL PROYECTO → LO FINANCIA Y LO VENDE → placa CONSTRUCTORA / hace la obra → LADRILLO POR LADRILLO → ¿QUIÉN ES QUIÉN? → GUARDALO → logo "Desarrollos conscientes".
+- La foto 30-2 va recortada arriba: abajo tiene carteles de otras empresas.
+- Explicación general del rubro, sin datos de Parrot ni promesas.
 
-## 13 · 21:00 · "La noticia de la semana" · ~20 s · dato a verificar antes de publicar
+## 13 · 21:00 · "La noticia de la semana" · 24 s · LISTO (dato verificado; lleva captura de la nota oficial del 18/12/2026)
 Noticia del mercado + qué significa para el que compra. Placas verdes con números que cuentan + obra de fondo + fuente en pantalla.
 - Hook: CÓRDOBA FIRMÓ **5.013 ESCRITURAS** EN NOVIEMBRE
 - "Es 11,1% menos que en octubre y casi igual que hace un año." (−0,2% interanual)
