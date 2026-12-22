@@ -1,0 +1,174 @@
+[
+ {
+  "slug": "01-sena",
+  "area": "propiedades",
+  "voice_id": "2bR6QUAaV8UlgJ7EUZeP",
+  "hook": "Dejaste la seña. Ahora te querés bajar.",
+  "tema": "La seña",
+  "fuente": "Código Civil y Comercial, art. 1059",
+  "voz": [
+   "Dejaste dos millones de seña por un departamento y te querés bajar. ¿Los perdés?",
+   "Depende de una frase del recibo.",
+   "Por ley, la seña confirma la compra. No es una puerta para arrepentirse.",
+   "Solo si el recibo dice que las partes pueden arrepentirse, el que dejó la seña la pierde.",
+   "Y si el que se arrepiente es el vendedor, te la devuelve doblada: cuatro millones.",
+   "Si el recibo no dice nada, la compra queda confirmada.",
+   "Antes de firmar una seña, buscá esa frase.",
+   "Guardalo para cuando firmes."
+  ],
+  "fotos": [
+   {
+    "foto": "f08.jpg"
+   },
+   {
+    "foto": "f06.jpg",
+    "en": "Por ley"
+   },
+   {
+    "foto": "f07.jpg",
+    "en": "Y si el que"
+   },
+   {
+    "foto": "f01.jpg",
+    "en": "Antes de firmar"
+   }
+  ],
+  "pantalla": [
+   {
+    "en": "dos millones",
+    "texto": "$2.000.000",
+    "sub": "de seña"
+   },
+   {
+    "en": "Depende de una",
+    "texto": "¿Qué dice",
+    "sub": "el recibo?",
+    "rojo": false
+   },
+   {
+    "en": "la seña confirma",
+    "texto": "Confirma",
+    "sub": "la compra"
+   },
+   {
+    "en": "Solo si el",
+    "texto": "¿Pueden arrepentirse?",
+    "sub": "Lo tiene que decir",
+    "rojo": false
+   },
+   {
+    "en": "el que dejó",
+    "texto": "La pierde",
+    "sub": "quien la dejó"
+   },
+   {
+    "en": "Y si el",
+    "texto": "¿Y el vendedor?",
+    "sub": "te la devuelve doblada",
+    "rojo": false
+   },
+   {
+    "en": "cuatro millones",
+    "texto": "$4.000.000",
+    "sub": "si se arrepiente el vendedor"
+   },
+   {
+    "en": "Si el recibo no",
+    "texto": "Sin esa frase:",
+    "sub": "compra confirmada",
+    "rojo": false
+   },
+   {
+    "en": "Guardalo",
+    "texto": "Guardalo",
+    "sub": "para cuando firmes"
+   }
+  ]
+ },
+ {
+  "slug": "01-sena-voz-juan",
+  "area": "propiedades",
+  "voice_id": "8V6uV7pm7KNCQXum6ylr",
+  "hook": "Dejaste la seña. Ahora te querés bajar.",
+  "tema": "La seña",
+  "fuente": "Código Civil y Comercial, art. 1059",
+  "voz": [
+   "Dejaste dos millones de seña por un departamento y te querés bajar. ¿Los perdés?",
+   "Depende de una frase del recibo.",
+   "Por ley, la seña confirma la compra. No es una puerta para arrepentirse.",
+   "Solo si el recibo dice que las partes pueden arrepentirse, el que dejó la seña la pierde.",
+   "Y si el que se arrepiente es el vendedor, te la devuelve doblada: cuatro millones.",
+   "Si el recibo no dice nada, la compra queda confirmada.",
+   "Antes de firmar una seña, buscá esa frase.",
+   "Guardalo para cuando firmes."
+  ],
+  "fotos": [
+   {
+    "foto": "f08.jpg"
+   },
+   {
+    "foto": "f06.jpg",
+    "en": "Por ley"
+   },
+   {
+    "foto": "f07.jpg",
+    "en": "Y si el que"
+   },
+   {
+    "foto": "f01.jpg",
+    "en": "Antes de firmar"
+   }
+  ],
+  "pantalla": [
+   {
+    "en": "dos millones",
+    "texto": "$2.000.000",
+    "sub": "de seña"
+   },
+   {
+    "en": "Depende de una",
+    "texto": "¿Qué dice",
+    "sub": "el recibo?",
+    "rojo": false
+   },
+   {
+    "en": "la seña confirma",
+    "texto": "Confirma",
+    "sub": "la compra"
+   },
+   {
+    "en": "Solo si el",
+    "texto": "¿Pueden arrepentirse?",
+    "sub": "Lo tiene que decir",
+    "rojo": false
+   },
+   {
+    "en": "el que dejó",
+    "texto": "La pierde",
+    "sub": "quien la dejó"
+   },
+   {
+    "en": "Y si el",
+    "texto": "¿Y el vendedor?",
+    "sub": "te la devuelve doblada",
+    "rojo": false
+   },
+   {
+    "en": "cuatro millones",
+    "texto": "$4.000.000",
+    "sub": "si se arrepiente el vendedor"
+   },
+   {
+    "en": "Si el recibo no",
+    "texto": "Sin esa frase:",
+    "sub": "compra confirmada",
+    "rojo": false
+   },
+   {
+    "en": "Guardalo",
+    "texto": "Guardalo",
+    "sub": "para cuando firmes"
+   }
+  ]
+ }
+]
