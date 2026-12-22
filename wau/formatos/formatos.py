@@ -336,10 +336,281 @@ def checklist_frames(D):
         yield c
 
 
+# ---------------------------------------------------------------- 2b. CUENTA (dos casos lado a lado)
+def tarjeta_caso(titulo, col_tit, filas, ancho, resalte=None):
+    """filas: [(etiqueta, valor, color)]. resalte: color del recuadro de la última fila."""
+    f_t, f_l, f_v = fuente(800, 32), fuente(500, 38), fuente(800, 74)
+    im = Image.new("RGBA", (ancho, 500), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    d.rounded_rectangle([0, 0, ancho - 1, 499], 40, fill=NEGRO + (238,), outline=(80, 74, 72, 255), width=3)
+    tw = d.textlength(titulo, font=f_t) + 44
+    d.rounded_rectangle([(ancho - tw) / 2, 30, (ancho + tw) / 2, 86], 28, fill=col_tit)
+    d.text((ancho / 2, 58), titulo, font=f_t, fill=NEGRO, anchor="mm")
+    for k, (lab, val, col) in enumerate(filas):
+        y = 150 + k * 112 + (24 if k == 2 else 0)
+        if k == 2:
+            d.line([36, y - 40, ancho - 36, y - 40], fill=(90, 84, 82), width=3)
+            if resalte:
+                d.rounded_rectangle([20, y - 26, ancho - 20, y + 64], 22, outline=resalte, width=5)
+        d.text((44, y + 19), lab, font=f_l, fill=BLANCO if k == 2 else GRIS, anchor="lm")
+        d.text((ancho - 44, y + 19), str(val), font=f_v, fill=col, anchor="rm")
+    return im
+
+
+def bloques(n, color, lado=110):
+    im = Image.new("RGBA", (n * lado + (n - 1) * 24, lado), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    for k in range(n):
+        x = k * (lado + 24)
+        d.rounded_rectangle([x, 0, x + lado, lado], 26, fill=color)
+        d.text((x + lado / 2, lado / 2), "$", font=fuente(800, 60), fill=NEGRO, anchor="mm")
+    return im
+
+
+def cuenta2_frames(D):
+    h1 = texto_centrado(["Antes de dar un descuento,"], fuente(800, 64), BLANCO)
+    h2 = texto_centrado(["hacé esta cuenta."], serif(110), LIMA)
+    AN, XL, XR, Y = 440, 80, 560, 540
+    izq = tarjeta_caso("SIN DESCUENTO", BLANCO, [("Precio", 100, BLANCO), ("Costo", 80, BLANCO), ("Te queda", 20, LIMA)], AN)
+    nota = texto_centrado(["Ejemplo con números redondos."], fuente(500, 28), GRIS, sombra=False)
+    T_IZQ, T_DER, T_BAJA, T_MITAD, T_VENTAS, T_FIN = 1.0, 2.6, 3.2, 4.6, 6.6, 10.4
+    for i in range(int(D * FPS)):
+        t = i / FPS
+        c = capa()
+        fin = 1 - ease(prog(t, T_FIN, 0.4))
+        pegar(c, h1, 0, 280, ease(prog(t, 0.1, 0.4)))
+        pegar(c, h2, 0, 360, ease(prog(t, 0.6, 0.4)))
+        a = ease(prog(t, T_IZQ, 0.4))
+        res = LIMA if t >= T_MITAD else None
+        izq_ = tarjeta_caso("SIN DESCUENTO", BLANCO, [("Precio", 100, BLANCO), ("Costo", 80, BLANCO), ("Te queda", 20, LIMA)], AN, res)
+        pegar(c, izq_, XL, Y + (1 - a) * 40, a * fin)
+        b = ease(prog(t, T_DER, 0.4))
+        if b > 0:
+            k = ease(prog(t, T_BAJA, 1.0))
+            der = tarjeta_caso("CON 10% MENOS", CREMA,
+                               [("Precio", round(100 - 10 * k), CREMA if k > 0 else BLANCO), ("Costo", 80, BLANCO),
+                                ("Te queda", round(20 - 10 * k), CREMA)], AN, CREMA if t >= T_MITAD else None)
+            pegar(c, der, XR, Y + (1 - b) * 40, b * fin)
+        pegar(c, nota, 0, Y + 512, a * fin)
+        # "la mitad" entre las dos tarjetas
+        m = ease(prog(t, T_MITAD + 0.3, 0.4)) * (1 - prog(t, T_VENTAS - 0.3, 0.3))
+        pegar(c, texto_centrado(["De 20 a 10: la mitad."], serif(100), CREMA), 0, 1100, m)
+        # cuántas ventas hacen falta para ganar 20
+        v = ease(prog(t, T_VENTAS, 0.4)) * fin
+        pegar(c, texto_centrado(["Para ganar 20:"], fuente(700, 50), BLANCO), 0, 1090, v)
+        b1 = bloques(1, LIMA)
+        pegar(c, b1, XL + (AN - b1.width) / 2, 1190, pop(prog(t, T_VENTAS + 0.4, 0.35)) * fin)
+        for n in (1, 2):
+            if t >= T_VENTAS + 0.4 + 0.5 * n:
+                bb = bloques(n, CREMA)
+                pegar(c, bb, XR + (AN - bb.width) / 2, 1190, fin)
+        f_v = fuente(700, 38)
+        pegar(c, texto_centrado(["1 venta"], f_v, LIMA, ancho=AN), XL, 1310, ease(prog(t, T_VENTAS + 0.6, 0.3)) * fin)
+        pegar(c, texto_centrado(["2 ventas"], f_v, CREMA, ancho=AN), XR, 1310, ease(prog(t, T_VENTAS + 1.6, 0.3)) * fin)
+        # cierre
+        if t >= T_FIN:
+            p1 = texto_centrado(["Bajar 10% el precio"], fuente(800, 70), BLANCO)
+            p2 = texto_centrado(["te obliga a vender", "el doble."], serif(118), LIMA)
+            pegar(c, p1, 0, 720, ease(prog(t, T_FIN + 0.3, 0.4)))
+            pegar(c, p2, 0, 810, ease(prog(t, T_FIN + 0.9, 0.4)))
+            pegar(c, nota, 0, 1090, ease(prog(t, T_FIN + 1.2, 0.4)))
+            lg = logo()
+            pegar(c, lg, (W - lg.width) / 2, 1250, ease(prog(t, T_FIN + 1.8, 0.5)))
+        yield c
+
+
+# ---------------------------------------------------------------- 4. ESTO VS ESTO
+def burbuja(texto, ancho_max, fill, tc, font):
+    lin = wrap(texto, font, ancho_max - 48)
+    d0 = ImageDraw.Draw(Image.new("RGBA", (4, 4)))
+    bw = int(max(d0.textlength(l, font=font) for l in lin) + 48)
+    alto = int(font.size * 1.25)
+    bh = len(lin) * alto + 34
+    im = Image.new("RGBA", (bw, bh), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    d.rounded_rectangle([0, 0, bw - 1, bh - 1], 26, fill=fill)
+    for k, l in enumerate(lin):
+        d.text((24, 17 + k * alto + alto / 2), l, font=font, fill=tc, anchor="lm")
+    return im
+
+
+def vs_frames(D):
+    h1 = texto_centrado(["La reunión de ventas del lunes."], fuente(800, 58), BLANCO)
+    f_h, f_b = fuente(800, 40), fuente(500, 34)
+    CW, XL, XR, Y0 = 470, 50, 560, 520
+    izq = [(1.6, "jefe", "¿Cómo venimos?"), (2.6, "eq", "Bien, hay varias cosas andando."),
+           (3.8, "eq", "Un par están por cerrar."), (5.0, "eq", "Este mes viene bien, creo.")]
+    der = [(1.6, "jefe", "¿Cómo venimos?"), (2.6, "eq", "12 presupuestos abiertos."),
+           (3.8, "eq", "4 sin seguimiento hace 2 semanas. Hoy los llamamos."),
+           (5.0, "eq", "2 cierran esta semana.")]
+    T_FIN = 8.2
+    for i in range(int(D * FPS)):
+        t = i / FPS
+        c = capa()
+        d = ImageDraw.Draw(c)
+        fin = 1 - ease(prog(t, T_FIN, 0.4))
+        pegar(c, h1, 0, 270, ease(prog(t, 0.1, 0.4)))
+        a = ease(prog(t, 0.7, 0.4)) * fin
+        for x, tit, col in ((XL, "ASÍ NO", CREMA), (XR, "ASÍ SÍ", LIMA)):
+            pil = Image.new("RGBA", (CW, 70), (0, 0, 0, 0))
+            dp = ImageDraw.Draw(pil)
+            tw = dp.textlength(tit, font=f_h) + 50
+            dp.rounded_rectangle([(CW - tw) / 2, 0, (CW + tw) / 2, 68], 34, fill=col)
+            dp.text((CW / 2, 34), tit, font=f_h, fill=NEGRO, anchor="mm")
+            pegar(c, pil, x, 400, a)
+        if a > 0:
+            d.line([W / 2, 400, W / 2, 400 + 1000 * a], fill=(255, 251, 232, int(90 * fin)), width=3)
+        for x, lista, col in ((XL, izq, CREMA), (XR, der, LIMA)):
+            y = Y0 + 30
+            for t0, quien, txt in lista:
+                if t < t0:
+                    break
+                e = ease(prog(t, t0, 0.3))
+                if quien == "jefe":
+                    bb = burbuja(txt, CW - 60, (70, 64, 62, 255), BLANCO, f_b)
+                    bx = x + 10
+                else:
+                    bb = burbuja(txt, CW - 60, col + (255,), NEGRO, f_b)
+                    bx = x + CW - bb.width - 10
+                pegar(c, bb, bx, y + (1 - e) * 24, e * fin)
+                y += bb.height + 22
+        if t >= T_FIN:
+            p1 = texto_centrado(["Una reunión de ventas"], fuente(800, 70), BLANCO)
+            p2 = texto_centrado(["sin números", "es una charla."], serif(126), LIMA)
+            p3 = texto_centrado(["Llevá a la próxima: abiertos, vencidos", "y los que cierran esta semana."], fuente(700, 40), BLANCO)
+            pegar(c, p1, 0, 640, ease(prog(t, T_FIN + 0.3, 0.4)))
+            pegar(c, p2, 0, 730, ease(prog(t, T_FIN + 0.9, 0.4)))
+            pegar(c, p3, 0, 1060, ease(prog(t, T_FIN + 1.9, 0.4)))
+            lg = logo()
+            pegar(c, lg, (W - lg.width) / 2, 1260, ease(prog(t, T_FIN + 2.6, 0.5)))
+        yield c
+
+
+# ---------------------------------------------------------------- 5. ELEGÍ A O B
+def opcion(letra, texto, estado, ancho=860):
+    """estado: 0 normal, 1 correcta, -1 descartada."""
+    f_l, f_t = fuente(800, 56), fuente(700, 44)
+    lin = wrap(texto, f_t, ancho - 200)
+    h = max(150, len(lin) * 56 + 70)
+    im = Image.new("RGBA", (ancho, h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    fondo = {0: NEGRO + (235,), 1: LIMA + (255,), -1: NEGRO + (150,)}[estado]
+    borde = {0: (90, 84, 82, 255), 1: LIMA + (255,), -1: (60, 56, 56, 160)}[estado]
+    tc = {0: BLANCO, 1: NEGRO, -1: (120, 114, 110)}[estado]
+    d.rounded_rectangle([0, 0, ancho - 1, h - 1], 36, fill=fondo, outline=borde, width=3)
+    d.ellipse([34, h / 2 - 44, 122, h / 2 + 44], fill=NEGRO if estado == 1 else LIMA if estado == 0 else (70, 64, 62))
+    d.text((78, h / 2), letra, font=f_l, fill=LIMA if estado == 1 else NEGRO, anchor="mm")
+    for k, l in enumerate(lin):
+        d.text((160, h / 2 + (k - (len(lin) - 1) / 2) * 56), l, font=f_t, fill=tc, anchor="lm")
+    return im
+
+
+def quiz_frames(D):
+    h1 = texto_centrado(["¿Qué número te avisa antes", "que vas a vender menos?"], fuente(800, 62), BLANCO)
+    T_A, T_B, T_CUENTA, T_REV, T_FIN = 1.4, 2.0, 3.0, 6.0, 10.2
+    X = 110
+    for i in range(int(D * FPS)):
+        t = i / FPS
+        c = capa()
+        d = ImageDraw.Draw(c)
+        fin = 1 - ease(prog(t, T_FIN, 0.4))
+        pegar(c, h1, 0, 270, ease(prog(t, 0.1, 0.4)))
+        rev = t >= T_REV
+        oa = opcion("A", "Lo que facturaste este mes.", -1 if rev else 0)
+        ob = opcion("B", "Los presupuestos nuevos de esta semana.", 1 if rev else 0)
+        pegar(c, oa, X + (1 - ease(prog(t, T_A, 0.35))) * -40, 520, ease(prog(t, T_A, 0.35)) * fin)
+        esc = pop(prog(t, T_REV, 0.35)) if rev else 1
+        if rev and esc != 1:
+            ob = ob.resize((int(ob.width * (0.94 + 0.06 * esc)), int(ob.height * (0.94 + 0.06 * esc))), Image.LANCZOS)
+        pegar(c, ob, (W - ob.width) / 2 + (1 - ease(prog(t, T_B, 0.35))) * 40, 520 + 200 - (ob.height - 150) / 2,
+              ease(prog(t, T_B, 0.35)) * fin)
+        # cuenta regresiva: "Pensalo" + 3, 2, 1 con un aro que se cierra
+        if T_CUENTA <= t < T_REV:
+            n = 3 - int(t - T_CUENTA)
+            fr = (t - T_CUENTA) % 1
+            cx, cy, r = W / 2, 1110, 78
+            d.ellipse([cx - r, cy - r, cx + r, cy + r], outline=(255, 251, 232, 60), width=10)
+            d.arc([cx - r, cy - r, cx + r, cy + r], -90, -90 + 360 * (1 - fr), fill=LIMA, width=10)
+            d.text((cx, cy), str(n), font=fuente(800, 84), fill=BLANCO, anchor="mm")
+            pegar(c, texto_centrado(["Pensalo antes de que aparezca."], fuente(500, 34), GRIS, sombra=False), 0, 1210, 1)
+        if rev:
+            r1 = texto_centrado(["La facturación te cuenta lo que ya pasó."], fuente(700, 42), BLANCO)
+            r2 = texto_centrado(["Los presupuestos nuevos,", "lo que viene."], serif(96), LIMA)
+            pegar(c, r1, 0, 1000, ease(prog(t, T_REV + 0.6, 0.4)) * fin)
+            pegar(c, r2, 0, 1070, ease(prog(t, T_REV + 1.4, 0.4)) * fin)
+        if t >= T_FIN:
+            p1 = texto_centrado(["Si esta semana entran", "menos pedidos,"], fuente(800, 68), BLANCO)
+            p2 = texto_centrado(["no esperes a fin", "de mes para verlo."], serif(116), LIMA)
+            pegar(c, p1, 0, 620, ease(prog(t, T_FIN + 0.3, 0.4)))
+            pegar(c, p2, 0, 800, ease(prog(t, T_FIN + 0.9, 0.4)))
+            lg = logo()
+            pegar(c, lg, (W - lg.width) / 2, 1150, ease(prog(t, T_FIN + 1.8, 0.5)))
+        yield c
+
+
+# ---------------------------------------------------------------- 6. NOTIFICACIONES
+def noti(icono, col, titulo, texto, ancho=900):
+    f_t, f_x, f_h = fuente(700, 36), fuente(500, 34), fuente(500, 28)
+    lin = wrap(texto, f_x, ancho - 190)
+    h = 92 + len(lin) * 44
+    im = Image.new("RGBA", (ancho, h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    d.rounded_rectangle([0, 0, ancho - 1, h - 1], 38, fill=(58, 54, 52, 232))
+    d.ellipse([28, 28, 100, 100], fill=col)
+    d.text((64, 64), icono, font=fuente(800, 36), fill=NEGRO, anchor="mm")
+    d.text((128, 46), titulo, font=f_t, fill=BLANCO, anchor="lm")
+    d.text((ancho - 34, 46), "ahora", font=f_h, fill=GRIS, anchor="rm")
+    for k, l in enumerate(lin):
+        d.text((128, 92 + k * 44), l, font=f_x, fill=(225, 220, 212), anchor="lm")
+    return im
+
+
+def notis_frames(D):
+    seq = [
+        (1.2, "V", LIMA, "Tu mejor vendedor", "¿Tenés 5 minutos? Tengo que contarte algo."),
+        (3.0, "C", CREMA, "Cliente", "Hola, ¿quién me atiende ahora?"),
+        (4.1, "C", CREMA, "Cliente", "Yo siempre hablaba con él. ¿Sigue lo que habíamos acordado?"),
+        (5.2, "C", CREMA, "Cliente", "¿Me pasás el precio que me había dado?"),
+        (6.3, "E", BLANCO, "Equipo", "¿Alguien sabe qué le había ofrecido a este cliente?"),
+    ]
+    cards = [noti(*s[1:]) for s in seq]
+    T_FIN = 8.3
+    for i in range(int(D * FPS)):
+        t = i / FPS
+        c = capa()
+        fin = 1 - ease(prog(t, T_FIN, 0.5))
+        reloj = texto_centrado(["8:12"], fuente(800, 170), BLANCO, sombra=False)
+        dia = texto_centrado(["Lunes"], fuente(500, 40), BLANCO, sombra=False)
+        pegar(c, dia, 0, 250, ease(prog(t, 0.1, 0.4)) * fin)
+        pegar(c, reloj, 0, 290, ease(prog(t, 0.1, 0.4)) * fin)
+        # la más nueva arriba; las demás bajan
+        y = 560
+        vis = [k for k, s in enumerate(seq) if t >= s[0]]
+        for k in reversed(vis):
+            e = ease(prog(t, seq[k][0], 0.35))
+            card = cards[k]
+            pegar(c, card, (W - card.width) / 2, y - (1 - e) * 60, e * fin)
+            y += (card.height + 18) * e
+        if t >= T_FIN:
+            p1 = texto_centrado(["Si tus clientes", "son de tu vendedor,"], fuente(800, 70), BLANCO)
+            p2 = texto_centrado(["no son tuyos."], serif(150), LIMA)
+            p3 = texto_centrado(["Cada cliente, cada precio y cada acuerdo,", "anotados en un solo lugar."], fuente(700, 40), BLANCO)
+            pegar(c, p1, 0, 620, ease(prog(t, T_FIN + 0.4, 0.4)))
+            pegar(c, p2, 0, 800, ease(prog(t, T_FIN + 1.0, 0.4)))
+            pegar(c, p3, 0, 1010, ease(prog(t, T_FIN + 2.0, 0.4)))
+            lg = logo()
+            pegar(c, lg, (W - lg.width) / 2, 1210, ease(prog(t, T_FIN + 2.7, 0.5)))
+        yield c
+
+
 FORMATOS = {
     "chat": dict(gen=chat_frames, dur=13.6, broll=("S08", 0.0, 5.9), oscuro=0.62),
     "cuenta": dict(gen=cuenta_frames, dur=13.6, broll=("J709", 0.4, 8.2), oscuro=0.58),
     "checklist": dict(gen=checklist_frames, dur=14.4, broll=("S11", 0.5, 9.0), oscuro=0.60),
+    "cuenta2": dict(gen=cuenta2_frames, dur=14.4, broll=("J709", 0.4, 8.2), oscuro=0.62),
+    "vs": dict(gen=vs_frames, dur=13.6, broll=("S10", 0.9, 8.6), oscuro=0.64),
+    "quiz": dict(gen=quiz_frames, dur=14.2, broll=("J703", 0.0, 4.6), oscuro=0.62),
+    "notis": dict(gen=notis_frames, dur=13.8, broll=("V18", 0.3, 5.8), oscuro=0.55),
 }
 
 
