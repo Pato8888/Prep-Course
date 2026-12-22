@@ -15,3 +15,4 @@
 | 20/12 | Feedback: los 10 Reels del piloto quedaron aburridos. No aprobados. Pausa hasta retomar |
 | 20/12 | Piloto v2 en el estilo de los carruseles de fiestas (comunicado, último momento, POV, starter pack, detective, contador, diccionario, checklist). 10 Reels en plenty/piloto/v2, enviados para aprobar. Criterios: sin Córdoba, sin showroom, CTA link en bio, sin hashtags |
 | 20/12 | Piloto v2 corregido según feedback: V01 in memoriam con retratos, V02 nuevo hook "el agujerito", V04 "intentos fallidos", fotos con ropa de cama (edición IA de fotos reales de la web) en V01, V05, V06, V07 y V10, músicas sin repetir. Enviado para aprobar |
+| 22/12 | Piloto v2 aprobado. Cargados en el programador de ig-clientes-mcp (commit a1242fc en main) como Reels de prueba con pase automático: 23/12 de 08:30 a 22:00, uno cada 1,5 h. Precio Marino verificado hoy ($660.898). El programador está PAUSADO (SCHEDULER_PAUSED): no sale nada hasta que se despause |
