@@ -78,3 +78,4 @@
 | 2026-12-21 10:00 | L7-05 "Volvés ex" (motor ex) | "Volvés con tu ex. Viene a las 21. Son las 19." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhNiUQXB1FL/ | ver lote7/publicados.json |
 | 2026-12-21 11:00 | L8-07 "Cuarto hijo" (exploración) | "Tu hijo dice que ordenó su cuarto" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhNpLcRBWwH/ | ver lote8/publicados.json |
 | 2026-12-21 21:30 (demorado) | L7-02 "Se queda a dormir" (cita) | "Primera vez que se queda a dormir. Son las 19." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhN6WLkhVay/ | ver lote7/publicados.json |
+| 2026-12-22 09:00 | L9-07 "Dormido almuerzo" (cotidiano) | "Te quedaste dormido. Almuerzo a las 13. Son las 12." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhQARuPhQ9o/ | ver lote9/publicados.json |
