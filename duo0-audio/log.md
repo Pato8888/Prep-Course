@@ -81,3 +81,4 @@
 | 2026-12-22 09:00 | L9-07 "Dormido almuerzo" (cotidiano) | "Te quedaste dormido. Almuerzo a las 13. Son las 12." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhQARuPhQ9o/ | ver lote9/publicados.json |
 | 2026-12-22 10:30 | L9-02 "Plomero" (cotidiano) | "Viene el plomero. Va a ver el baño." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhQKjO-PvLZ/ | ver lote9/publicados.json |
 | 2026-12-22 12:00 | L9-03 "Mates" (cita) | "Le dijiste 'pasá a tomar unos mates'. Son las 17." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhQU2K7AUG3/ | ver lote9/publicados.json |
+| 2026-12-22 13:30 | L9-04 "Amigo invisible" (fiestas) | "Amigo invisible en tu casa. Son las 19." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhQfJSNORAL/ | ver lote9/publicados.json |
