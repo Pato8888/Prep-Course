@@ -851,24 +851,36 @@
    {
     "a": 3.3,
     "b": 6.0,
-    "card": [
-     "5.013",
-     "ESCRITURAS",
-     "en noviembre 2026",
-     "compraventas, hipotecas",
-     "y donaciones"
+    "img": "/home/user/Prep-Course/parrot/material/mapas/escribanos-nota-nov2026.png",
+    "from": [
+     0.21,
+     0.22,
+     2.3
     ],
-    "label": "Fuente: Colegio de Escribanos de Córdoba"
+    "to": [
+     0.21,
+     0.22,
+     2.45
+    ],
+    "label": "Captura: escribanos.org.ar · 18/12/2026",
+    "nosub": true
    },
    {
     "a": 6.0,
     "b": 9.8,
-    "card": [
-     "−11,1%",
-     "VS. OCTUBRE",
-     "−0,2% vs. noviembre 2025"
+    "img": "/home/user/Prep-Course/parrot/material/mapas/escribanos-nota-nov2026.png",
+    "from": [
+     0.27,
+     0.78,
+     2.1
     ],
-    "label": "Fuente: Colegio de Escribanos de Córdoba"
+    "to": [
+     0.21,
+     0.92,
+     2.6
+    ],
+    "label": "Captura: escribanos.org.ar · 18/12/2026",
+    "nosub": true
    },
    {
     "a": 9.8,

@@ -180,7 +180,7 @@ def make_stills_base(spec, T):
     timeline = []
     for s in segs:
         timeline.append({'a': s['a'], 'b': s['b'], 'badge': s.get('badge'), 'label': s.get('label'),
-                         'nosub': 'card' in s, 'words': [w for w in words if s['a'] <= w['a'] < s['b']]})
+                         'nosub': 'card' in s or s.get('nosub', False), 'words': [w for w in words if s['a'] <= w['a'] < s['b']]})
     return timeline, END
 
 
@@ -269,6 +269,9 @@ def build(spec, T):
         fl = font(38, 600)
         for seg in timeline:
             if seg.get('label') and seg['a'] <= t < seg['b']:
+                d = ImageDraw.Draw(im)
+                bx = d.textbbox((SAFE_X, H - SAFE_B - 30), seg['label'], font=fl, anchor='ls')
+                d.rounded_rectangle((bx[0] - 18, bx[1] - 12, bx[2] + 18, bx[3] + 12), 16, fill=(0, 0, 0, 120))
                 shadow_text(im, (SAFE_X, H - SAFE_B - 30), [(seg['label'], BLANCO)], fl)
         return im
 
