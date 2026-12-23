@@ -18,3 +18,4 @@
 | 22/12 | Piloto v2 aprobado. Cargados en el programador de ig-clientes-mcp (commit a1242fc en main) como Reels de prueba con pase automático: 23/12 de 08:30 a 22:00, uno cada 1,5 h. Precio Marino verificado hoy ($660.898). El programador está PAUSADO (SCHEDULER_PAUSED): no sale nada hasta que se despause |
 | 22/12 13:05 | Con OK de la usuaria: borrada SCHEDULER_PAUSED en Netlify y sitio republicado. El programador corrió: historia 22-h1 publicada; 21-h1, 21-volvimos y 21-h2 quedaron vencidas. Reels de prueba pendientes para el 23/12. Chequeo programado 23/12 08:50 |
 | 22/12 13:30 | Usuaria: avanzar únicamente con los 10 Reels de prueba desde el 23/12 a la mañana. Frenadas (pausada: true en el JSON) las 13 publicaciones de fiestas que quedaban; no se reprograma VOLVIMOS. Activos solo los 10 Reels del 23/12 |
+| 23/12 08:50 | Chequeo: prueba-V02-agujerito publicado sin errores https://www.instagram.com/reel/DhShkhtTcGf/ . Los otros 9 siguen pendientes en horario |
