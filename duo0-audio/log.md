@@ -88,3 +88,4 @@
 | 2026-12-22 19:30 | L9-01 "Crush sube" (cita) | "Tu crush pasa a buscarte. 'Subo un segundo.'" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhRIWvjCwwj/ | ver lote9/publicados.json |
 | 2026-12-22 21:00 | L9-09 "Suegra pan dulce" (fiestas) | "Tu suegra trae el pan dulce. Llega en 20 minutos." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhRSqKLhPDj/ | ver lote9/publicados.json |
 | 2026-12-22 22:30 | L9-08 "Pileta" (verano) | "La pileta está lista. La casa, no. Vienen a las 15." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhRc8IqMoFj/ | ver lote9/publicados.json |
+| 2026-12-23 16:00 | L8-12 "Ma 24" (familia) | "Ma, el 24 cocinás vos. Limpiar, no." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhTUdsKyZvj/ | ver lote10/publicados.json |
