@@ -87,3 +87,4 @@
 | 2026-12-22 18:00 | L9-06 "Navidad pareja" (cita) | "Primera Navidad en pareja. En tu casa." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhQ-DGSNACD/ | ver lote9/publicados.json |
 | 2026-12-22 19:30 | L9-01 "Crush sube" (cita) | "Tu crush pasa a buscarte. 'Subo un segundo.'" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhRIWvjCwwj/ | ver lote9/publicados.json |
 | 2026-12-22 21:00 | L9-09 "Suegra pan dulce" (fiestas) | "Tu suegra trae el pan dulce. Llega en 20 minutos." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhRSqKLhPDj/ | ver lote9/publicados.json |
+| 2026-12-22 22:30 | L9-08 "Pileta" (verano) | "La pileta está lista. La casa, no. Vienen a las 15." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhRc8IqMoFj/ | ver lote9/publicados.json |
