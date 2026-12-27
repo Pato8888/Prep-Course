@@ -19,3 +19,4 @@
 | 22/12 13:05 | Con OK de la usuaria: borrada SCHEDULER_PAUSED en Netlify y sitio republicado. El programador corrió: historia 22-h1 publicada; 21-h1, 21-volvimos y 21-h2 quedaron vencidas. Reels de prueba pendientes para el 23/12. Chequeo programado 23/12 08:50 |
 | 22/12 13:30 | Usuaria: avanzar únicamente con los 10 Reels de prueba desde el 23/12 a la mañana. Frenadas (pausada: true en el JSON) las 13 publicaciones de fiestas que quedaban; no se reprograma VOLVIMOS. Activos solo los 10 Reels del 23/12 |
 | 23/12 08:50 | Chequeo: prueba-V02-agujerito publicado sin errores https://www.instagram.com/reel/DhShkhtTcGf/ . Los otros 9 siguen pendientes en horario |
+| 27/12 01:30 | Métricas 72 h no disponibles: el sitio ig-clientes-mcp de Netlify responde 503 "usage_exceeded" (se agotó el uso del plan de Netlify). Cae el conector Toro Dashboard IG y el programador. Avisado a la usuaria |
