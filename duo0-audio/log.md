@@ -94,3 +94,4 @@
 | 2026-12-28 15:05 | L8-09 "Vivir solo" (cotidiano) | "Lo que nadie te dice de vivir solo: el baño no se limpia solo." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhgGx4VBe40/ | ver lote10/publicados.json |
 | 2026-12-28 16:30 | L7-09 "Red flag" (humor) | "Red flag: 'limpio el finde' y es miércoles." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhgQg9uM77-/ | ver lote10/publicados.json |
 | 2026-12-28 18:00 | L8-11 "Hermano depto" (familia) | "Le prestaste el depto a tu hermano un fin de semana." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dhga2PHSP5K/ | ver lote10/publicados.json |
+| 2026-12-28 19:30 | L7-08 "POV ex historias" (cita) | "POV: tu ex ve tus historias y la casa está impecable" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhglGg3BYg4/ | ver lote10/publicados.json |
