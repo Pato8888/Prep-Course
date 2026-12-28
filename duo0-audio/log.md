@@ -91,3 +91,4 @@
 | 2026-12-23 16:00 | L8-12 "Ma 24" (familia) | "Ma, el 24 cocinás vos. Limpiar, no." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhTUdsKyZvj/ | ver lote10/publicados.json |
 | 2026-12-23 17:30 | L8-10 "Navidad" (fiestas) | "Este año la Navidad es en tu casa. Son 22." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhTfadpNFjm/ | ver lote10/publicados.json |
 | 2026-12-23 19:00 | L7-06 "Amigas novio" (cita) | "Tus amigas vienen a conocer a tu novio. Son las 18." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhTpz5SsAtH/ | ver lote10/publicados.json |
+| 2026-12-28 15:05 | L8-09 "Vivir solo" (cotidiano) | "Lo que nadie te dice de vivir solo: el baño no se limpia solo." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhgGx4VBe40/ | ver lote10/publicados.json |
