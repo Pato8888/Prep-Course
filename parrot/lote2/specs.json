@@ -1,0 +1,179 @@
+[
+ {
+  "slug": "pozo-1-de-5",
+  "speed": 1.06,
+  "hook_dur": 2.6,
+  "hook": [
+   "PREGUNTA 1 DE 5",
+   "ANTES DE INVERTIR",
+   "EN POZO"
+  ],
+  "keywords": [
+   "documentación",
+   "terreno,",
+   "permisos",
+   "planos",
+   "municipalidad."
+  ],
+  "closer_text": [
+   "Seguí la serie.",
+   "Mañana: pregunta 2."
+  ],
+  "music": "/home/user/Prep-Course/parrot/musica/parrot-fondo-01.mp3",
+  "music_vol": 0.12,
+  "segments": [
+   {
+    "src": "/tmp/claude-0/s/926565226940/scratchpad/lora/in/v7.mp4",
+    "words": "/tmp/claude-0/s/926565226940/scratchpad/lora/w7.json",
+    "ss": 0.0,
+    "to": 9.6,
+    "badge": "1 · DOCUMENTACIÓN",
+    "fix": {}
+   }
+  ]
+ },
+ {
+  "slug": "pozo-2-de-5",
+  "speed": 1.06,
+  "hook_dur": 2.6,
+  "hook": [
+   "PREGUNTA 2 DE 5",
+   "ANTES DE INVERTIR",
+   "EN POZO"
+  ],
+  "keywords": [
+   "plazos",
+   "entrega.",
+   "etapa",
+   "porcentaje",
+   "avance"
+  ],
+  "closer_text": [
+   "Seguí la serie.",
+   "Mañana: pregunta 3."
+  ],
+  "music": "/home/user/Prep-Course/parrot/musica/parrot-fondo-01.mp3",
+  "music_vol": 0.12,
+  "segments": [
+   {
+    "src": "/tmp/claude-0/s/926565226940/scratchpad/lora/in/v6.mp4",
+    "words": "/tmp/claude-0/s/926565226940/scratchpad/lora/w6.json",
+    "ss": 0.0,
+    "to": 16.8,
+    "badge": "2 · AVANCE DE OBRA",
+    "fix": {
+     "estima": "estimada",
+     "tapa": "etapa"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "pozo-3-de-5",
+  "speed": 1.06,
+  "hook_dur": 2.6,
+  "hook": [
+   "PREGUNTA 3 DE 5",
+   "ANTES DE INVERTIR",
+   "EN POZO"
+  ],
+  "keywords": [
+   "incluido",
+   "precio.",
+   "posesión,",
+   "escritura,",
+   "comisiones,"
+  ],
+  "closer_text": [
+   "Seguí la serie.",
+   "Mañana: pregunta 4."
+  ],
+  "music": "/home/user/Prep-Course/parrot/musica/parrot-fondo-01.mp3",
+  "music_vol": 0.12,
+  "segments": [
+   {
+    "src": "/tmp/claude-0/s/926565226940/scratchpad/lora/in/v4.mp4",
+    "words": "/tmp/claude-0/s/926565226940/scratchpad/lora/w4.json",
+    "ss": 0.0,
+    "to": 13.5,
+    "badge": "3 · QUÉ INCLUYE EL PRECIO",
+    "fix": {
+     "pota.": "cuota.",
+     "Tenía": "Tener"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "pozo-4-de-5",
+  "speed": 1.06,
+  "hook_dur": 2.6,
+  "hook": [
+   "PREGUNTA 4 DE 5",
+   "ANTES DE INVERTIR",
+   "EN POZO"
+  ],
+  "keywords": [
+   "cuotas,",
+   "fijas",
+   "actualizan,",
+   "índice"
+  ],
+  "closer_text": [
+   "Seguí la serie.",
+   "Mañana: pregunta 5."
+  ],
+  "music": "/home/user/Prep-Course/parrot/musica/parrot-fondo-01.mp3",
+  "music_vol": 0.12,
+  "segments": [
+   {
+    "src": "/tmp/claude-0/s/926565226940/scratchpad/lora/in/v5.mp4",
+    "words": "/tmp/claude-0/s/926565226940/scratchpad/lora/w5.json",
+    "ss": 0.0,
+    "to": 12.2,
+    "badge": "4 · CUOTAS FIJAS O AJUSTABLES",
+    "fix": {
+     "se@1.0": "",
+     "haría": "sería",
+     "cuantos": "cuánto"
+    }
+   }
+  ]
+ },
+ {
+  "slug": "pozo-5-de-5",
+  "speed": 1.06,
+  "hook_dur": 2.6,
+  "hook": [
+   "PREGUNTA 5 DE 5",
+   "ANTES DE INVERTIR",
+   "EN POZO"
+  ],
+  "keywords": [
+   "antecedentes",
+   "terminados,",
+   "humana",
+   "transparencia",
+   "honestidad",
+   "personas"
+  ],
+  "closer_text": [
+   "Guardalo para cuando",
+   "te toque decidir."
+  ],
+  "music": "/home/user/Prep-Course/parrot/musica/parrot-fondo-01.mp3",
+  "music_vol": 0.12,
+  "segments": [
+   {
+    "src": "/tmp/claude-0/s/926565226940/scratchpad/lora/in/v2.mp4",
+    "words": "/tmp/claude-0/s/926565226940/scratchpad/lora/w2.json",
+    "ss": 0.0,
+    "to": 29.8,
+    "badge": "5 · QUIÉN ESTÁ DETRÁS",
+    "fix": {
+     "cuáles": "cuáles son"
+    }
+   }
+  ]
+ }
+]
