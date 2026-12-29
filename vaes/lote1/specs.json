@@ -86,21 +86,19 @@
   ]
  },
  {
-  "slug": "01-sena-voz-juan",
-  "area": "propiedades",
-  "voice_id": "8V6uV7pm7KNCQXum6ylr",
-  "hook": "Dejaste la seña. Ahora te querés bajar.",
-  "tema": "La seña",
-  "fuente": "Código Civil y Comercial, art. 1059",
+  "slug": "02-irse-antes",
+  "area": "administracion",
+  "voice_id": "2bR6QUAaV8UlgJ7EUZeP",
+  "hook": "Te querés ir del alquiler 10 meses antes.",
+  "tema": "Irse antes",
+  "fuente": "DNU 70/2023, art. 262 (art. 1221 CCyC)",
   "voz": [
-   "Dejaste dos millones de seña por un departamento y te querés bajar. ¿Los perdés?",
-   "Depende de una frase del recibo.",
-   "Por ley, la seña confirma la compra. No es una puerta para arrepentirse.",
-   "Solo si el recibo dice que las partes pueden arrepentirse, el que dejó la seña la pierde.",
-   "Y si el que se arrepiente es el vendedor, te la devuelve doblada: cuatro millones.",
-   "Si el recibo no dice nada, la compra queda confirmada.",
-   "Antes de firmar una seña, buscá esa frase.",
-   "Guardalo para cuando firmes."
+   "Firmaste dos años de alquiler y te querés ir antes. ¿Cuánto pagás?",
+   "Con las reglas actuales, podés irte cuando quieras pagando el diez por ciento de lo que falta del contrato.",
+   "Ejemplo: pagás quinientos mil por mes y te faltan diez meses. Lo que falta son cinco millones. El diez por ciento: quinientos mil, o sea un mes.",
+   "Avisalo por escrito.",
+   "Y fijate la fecha de tu contrato: los firmados antes de fines de 2023 pueden tener otras reglas.",
+   "Mandáselo a quien alquila."
   ],
   "fotos": [
    {
@@ -108,66 +106,671 @@
    },
    {
     "foto": "f06.jpg",
-    "en": "Por ley"
-   },
-   {
-    "foto": "f07.jpg",
-    "en": "Y si el que"
+    "en": "Ejemplo"
    },
    {
     "foto": "f01.jpg",
-    "en": "Antes de firmar"
+    "en": "Avisalo"
    }
   ],
   "pantalla": [
    {
-    "en": "dos millones",
-    "texto": "$2.000.000",
-    "sub": "de seña"
-   },
-   {
-    "en": "Depende de una",
-    "texto": "¿Qué dice",
-    "sub": "el recibo?",
+    "en": "dos años",
+    "texto": "2 años",
+    "sub": "de contrato",
     "rojo": false
    },
    {
-    "en": "la seña confirma",
-    "texto": "Confirma",
-    "sub": "la compra"
+    "en": "diez por ciento de",
+    "texto": "10%",
+    "sub": "de lo que falta"
    },
    {
-    "en": "Solo si el",
-    "texto": "¿Pueden arrepentirse?",
-    "sub": "Lo tiene que decir",
+    "en": "quinientos mil por",
+    "texto": "$500.000",
+    "sub": "por mes",
     "rojo": false
    },
    {
-    "en": "el que dejó",
-    "texto": "La pierde",
-    "sub": "quien la dejó"
-   },
-   {
-    "en": "Y si el",
-    "texto": "¿Y el vendedor?",
-    "sub": "te la devuelve doblada",
+    "en": "te faltan",
+    "texto": "× 10 meses",
     "rojo": false
    },
    {
-    "en": "cuatro millones",
-    "texto": "$4.000.000",
-    "sub": "si se arrepiente el vendedor"
+    "en": "cinco millones",
+    "texto": "$5.000.000",
+    "sub": "lo que falta",
+    "rojo": false
    },
    {
-    "en": "Si el recibo no",
-    "texto": "Sin esa frase:",
-    "sub": "compra confirmada",
+    "en": "El diez",
+    "texto": "10% = $500.000",
+    "sub": "un mes de alquiler"
+   },
+   {
+    "en": "Avisalo",
+    "texto": "Por escrito",
+    "rojo": false
+   },
+   {
+    "en": "Y fijate",
+    "texto": "¿Antes de fines de 2023?",
+    "sub": "pueden ser otras reglas",
+    "rojo": false
+   },
+   {
+    "en": "Mandáselo",
+    "texto": "Mandáselo",
+    "sub": "a quien alquila"
+   }
+  ]
+ },
+ {
+  "slug": "03-escriturar",
+  "area": "propiedades",
+  "voice_id": "2bR6QUAaV8UlgJ7EUZeP",
+  "hook": "Escriturar en Córdoba: la cuenta que nadie te hace.",
+  "tema": "Escriturar",
+  "fuente": "Ley Impositiva Córdoba 2026, Impuesto de Sellos",
+  "voz": [
+   "Vas a comprar en Córdoba. Además del precio, hay gastos.",
+   "El primero: el impuesto de sellos. En dos mil veintiséis bajó: la compraventa paga cero coma siete por ciento si se inscribe por los canales virtuales del Registro. En una casa de cien millones, son setecientos mil.",
+   "Después vienen los honorarios del escribano, los informes y otros gastos, que dependen de cada operación.",
+   "Quién paga cada cosa se acuerda entre comprador y vendedor.",
+   "Pedile al escribano el presupuesto completo antes de firmar el boleto.",
+   "Comentá INFO y te pasamos la lista de gastos."
+  ],
+  "fotos": [
+   {
+    "foto": "f02.jpg"
+   },
+   {
+    "foto": "f03.jpg",
+    "en": "Después vienen"
+   },
+   {
+    "foto": "f09.jpg",
+    "en": "Pedile"
+   }
+  ],
+  "pantalla": [
+   {
+    "en": "hay gastos",
+    "texto": "+ gastos",
+    "sub": "además del precio",
+    "rojo": false
+   },
+   {
+    "en": "impuesto de sellos",
+    "texto": "Sellos",
+    "sub": "el primero",
+    "rojo": false
+   },
+   {
+    "en": "cero coma",
+    "texto": "0,7%",
+    "sub": "antes 1%"
+   },
+   {
+    "en": "cien millones",
+    "texto": "$100.000.000",
+    "rojo": false
+   },
+   {
+    "en": "setecientos mil",
+    "texto": "$700.000",
+    "sub": "de sellos"
+   },
+   {
+    "en": "Después vienen",
+    "texto": "+ escribano",
+    "sub": "+ informes + otros",
+    "rojo": false
+   },
+   {
+    "en": "Quién paga",
+    "texto": "¿Quién paga?",
+    "sub": "se acuerda",
+    "rojo": false
+   },
+   {
+    "en": "Pedile",
+    "texto": "Presupuesto",
+    "sub": "antes del boleto"
+   },
+   {
+    "en": "Comentá",
+    "texto": "Comentá INFO",
+    "sub": "y te pasamos la lista"
+   }
+  ]
+ },
+ {
+  "slug": "04-mito-iti",
+  "area": "propiedades",
+  "voice_id": "2bR6QUAaV8UlgJ7EUZeP",
+  "hook": "Si vendés, ¿pagás 1,5%? Ya no.",
+  "tema": "Mito o verdad",
+  "fuente": "Ley 27.743, art. 67 · ARCA 10/07/2024",
+  "voz": [
+   "Mucha gente que vende su casa todavía resta un uno coma cinco por ciento de impuesto. Es el ITI, el impuesto a la transferencia de inmuebles.",
+   "Desde julio de dos mil veinticuatro ya no existe: lo derogó la ley veintisiete mil setecientos cuarenta y tres.",
+   "¿Quiere decir que vender no tiene ningún impuesto? No necesariamente. Según cuándo y cómo compraste, puede haber otros, y eso lo mira tu contador o tu escribano.",
+   "Pero ese uno coma cinco ya no lo restes.",
+   "Si estás por vender, comentá INFO."
+  ],
+  "fotos": [
+   {
+    "foto": "f09.jpg"
+   },
+   {
+    "foto": "f03.jpg",
+    "en": "Desde julio"
+   },
+   {
+    "foto": "f04.jpg",
+    "en": "¿Quiere decir"
+   },
+   {
+    "foto": "f02.jpg",
+    "en": "Pero ese"
+   }
+  ],
+  "pantalla": [
+   {
+    "en": "uno coma cinco",
+    "texto": "1,5%",
+    "sub": "¿todavía lo restás?",
+    "rojo": false
+   },
+   {
+    "en": "Es el ITI",
+    "texto": "ITI",
+    "sub": "impuesto a la transferencia",
+    "rojo": false
+   },
+   {
+    "en": "Desde julio",
+    "texto": "ITI 1,5%",
+    "sub": "Derogado · julio 2024",
+    "estilo": "tachado"
+   },
+   {
+    "en": "¿Quiere decir",
+    "texto": "¿Cero impuestos?",
+    "sub": "no necesariamente",
+    "rojo": false
+   },
+   {
+    "en": "tu contador",
+    "texto": "Contador o escribano",
+    "sub": "miran tu caso",
+    "rojo": false
+   },
+   {
+    "en": "Pero ese",
+    "texto": "ITI 1,5%",
+    "sub": "ya no lo restes",
+    "estilo": "tachado"
+   },
+   {
+    "en": "comentá INFO",
+    "texto": "Comentá INFO",
+    "sub": "si estás por vender"
+   }
+  ]
+ },
+ {
+  "slug": "05-lo-firmarias",
+  "area": "administracion",
+  "voice_id": "2bR6QUAaV8UlgJ7EUZeP",
+  "hook": "¿Lo firmarías?",
+  "tema": "¿Lo firmarías?",
+  "fuente": "Código Civil y Comercial, art. 1209",
+  "voz": [
+   "¿Lo firmarías? Esta cláusula aparece en muchos contratos: el inquilino paga el impuesto inmobiliario y la tasa municipal.",
+   "Por ley, los impuestos que pesan sobre la propiedad, como el inmobiliario, los paga el dueño. El inquilino paga lo que sale del uso que le da.",
+   "Pero la ley permite pactar otra cosa. Si está en el contrato y lo firmaste, vale.",
+   "No es buena ni mala: es parte del precio. Sumala a la cuenta cuando compares alquileres.",
+   "Guardalo para tu próximo contrato."
+  ],
+  "fotos": [
+   {
+    "foto": "f06.jpg"
+   },
+   {
+    "foto": "f05.jpg",
+    "en": "Por ley"
+   },
+   {
+    "foto": "f08.jpg",
+    "en": "No es buena"
+   }
+  ],
+  "pantalla": [
+   {
+    "en": "Esta cláusula",
+    "texto": "“El inquilino paga",
+    "sub": "el inmobiliario y la tasa”",
+    "rojo": false
+   },
+   {
+    "en": "Por ley",
+    "texto": "Ley: paga el dueño",
+    "sub": "impuestos de la propiedad"
+   },
+   {
+    "en": "El inquilino paga",
+    "texto": "Inquilino:",
+    "sub": "lo que sale del uso",
+    "rojo": false
+   },
+   {
+    "en": "Pero la ley",
+    "texto": "Salvo pacto",
+    "sub": "si lo firmaste, vale"
+   },
+   {
+    "en": "es parte",
+    "texto": "Parte del precio",
+    "sub": "sumalo a la cuenta",
     "rojo": false
    },
    {
     "en": "Guardalo",
     "texto": "Guardalo",
-    "sub": "para cuando firmes"
+    "sub": "para tu próximo contrato"
+   }
+  ]
+ },
+ {
+  "slug": "06-boleto-embargo",
+  "area": "propiedades",
+  "voice_id": "2bR6QUAaV8UlgJ7EUZeP",
+  "hook": "Pagaste el boleto y le embargan la casa al vendedor.",
+  "tema": "Boleto y embargo",
+  "fuente": "Código Civil y Comercial, arts. 1170 y 1171",
+  "voz": [
+   "Compraste con boleto, pagaste una parte y, antes de escriturar, le embargan la casa al vendedor. ¿Perdés todo?",
+   "Si compraste de buena fe, la ley te da prioridad cuando se cumplen cuatro cosas.",
+   "Uno: le compraste a quien figura como dueño en el Registro.",
+   "Dos: pagaste al menos el veinticinco por ciento antes del embargo.",
+   "Tres: el boleto tiene fecha cierta, por ejemplo con firmas certificadas.",
+   "Y cuatro: la compra se conoce: ya estás viviendo ahí o está registrada.",
+   "Si falta alguna, es otra historia. Por eso el boleto no se firma de cualquier manera.",
+   "Guardalo."
+  ],
+  "fotos": [
+   {
+    "foto": "f02.jpg"
+   },
+   {
+    "foto": "f01.jpg",
+    "en": "Uno"
+   },
+   {
+    "foto": "f07.jpg",
+    "en": "Tres"
+   },
+   {
+    "foto": "f09.jpg",
+    "en": "Si falta"
+   }
+  ],
+  "pantalla": [
+   {
+    "en": "le embargan",
+    "texto": "Embargo",
+    "sub": "antes de escriturar",
+    "rojo": false
+   },
+   {
+    "en": "¿Perdés",
+    "texto": "¿Perdés todo?",
+    "rojo": false
+   },
+   {
+    "en": "cuatro cosas",
+    "texto": "4 condiciones",
+    "sub": "y buena fe"
+   },
+   {
+    "en": "Uno",
+    "texto": "1 · Dueño",
+    "sub": "según el Registro",
+    "rojo": false
+   },
+   {
+    "en": "Dos",
+    "texto": "2 · 25% pagado",
+    "sub": "antes del embargo"
+   },
+   {
+    "en": "Tres",
+    "texto": "3 · Fecha cierta",
+    "sub": "firmas certificadas",
+    "rojo": false
+   },
+   {
+    "en": "Y cuatro",
+    "texto": "4 · Se conoce",
+    "sub": "vivís ahí o registrada"
+   },
+   {
+    "en": "Si falta",
+    "texto": "¿Falta alguna?",
+    "sub": "otra historia",
+    "rojo": false
+   },
+   {
+    "en": "Guardalo",
+    "texto": "Guardalo"
+   }
+  ]
+ },
+ {
+  "slug": "07-sellos-alquiler",
+  "area": "administracion",
+  "voice_id": "2bR6QUAaV8UlgJ7EUZeP",
+  "hook": "Tu alquiler en Córdoba puede no pagar sellos.",
+  "tema": "Sellos del alquiler",
+  "fuente": "Rentas Córdoba · Ley Impositiva 2026, art. 45",
+  "voz": [
+   "¿Tu contrato de alquiler paga sellos en Córdoba? Puede que no.",
+   "En dos mil veintiséis, los contratos de vivienda y comerciales están exentos si el alquiler promedio mensual no supera un millón doscientos treinta mil pesos.",
+   "Si lo supera, paga el cero coma cinco por ciento del total del contrato. Y si lo pagás por la web de Rentas, tenés un treinta por ciento de descuento.",
+   "Ejemplo: dos años a un millón y medio por mes son treinta y seis millones. El cero coma cinco por ciento son ciento ochenta mil. Con el descuento, ciento veintiséis mil.",
+   "Quién lo paga se acuerda en el contrato.",
+   "Mandáselo a quien está por alquilar."
+  ],
+  "fotos": [
+   {
+    "foto": "f06.jpg"
+   },
+   {
+    "foto": "f08.jpg",
+    "en": "Si lo supera"
+   },
+   {
+    "foto": "f11.jpg",
+    "en": "Ejemplo"
+   },
+   {
+    "foto": "f05.jpg",
+    "en": "Quién lo paga"
+   }
+  ],
+  "pantalla": [
+   {
+    "en": "Puede que",
+    "texto": "¿Sellos?",
+    "sub": "puede que no",
+    "rojo": false
+   },
+   {
+    "en": "un millón doscientos",
+    "texto": "Hasta $1.230.000",
+    "sub": "por mes: exento"
+   },
+   {
+    "en": "cero coma cinco por ciento del",
+    "texto": "0,5%",
+    "sub": "del total del contrato",
+    "rojo": false
+   },
+   {
+    "en": "treinta por ciento",
+    "texto": "−30%",
+    "sub": "pagando en la web"
+   },
+   {
+    "en": "un millón y medio",
+    "texto": "$1.500.000 × 24",
+    "rojo": false
+   },
+   {
+    "en": "treinta y seis",
+    "texto": "$36.000.000",
+    "sub": "total del contrato",
+    "rojo": false
+   },
+   {
+    "en": "ciento ochenta",
+    "texto": "$180.000",
+    "sub": "0,5%",
+    "rojo": false
+   },
+   {
+    "en": "ciento veintiséis",
+    "texto": "$126.000",
+    "sub": "con descuento web"
+   },
+   {
+    "en": "Quién lo paga",
+    "texto": "¿Quién paga?",
+    "sub": "se acuerda",
+    "rojo": false
+   },
+   {
+    "en": "Mandáselo",
+    "texto": "Mandáselo",
+    "sub": "a quien está por alquilar"
+   }
+  ]
+ },
+ {
+  "slug": "08-banco-75",
+  "area": "propiedades",
+  "voice_id": "2bR6QUAaV8UlgJ7EUZeP",
+  "hook": "El banco te presta el 75%. ¿Y el resto?",
+  "tema": "Crédito hipotecario",
+  "fuente": "Banco Nación, Créditos Hipotecarios (20/12/2026)",
+  "voz": [
+   "Querés comprar con crédito del Banco Nación. ¿Cuánto te prestan?",
+   "Hasta el setenta y cinco por ciento, calculado sobre lo menor entre el precio y la tasación del banco.",
+   "Ejemplo: el departamento sale cien millones y el banco lo tasa en noventa. El setenta y cinco por ciento se calcula sobre noventa: sesenta y siete millones y medio.",
+   "Te faltan treinta y dos millones y medio, más los gastos de escritura.",
+   "Ese es el número que tenés que juntar. Y además hay un tope máximo según la línea de crédito.",
+   "Comentá INFO y armamos tu cuenta."
+  ],
+  "fotos": [
+   {
+    "foto": "f08.jpg"
+   },
+   {
+    "foto": "f07.jpg",
+    "en": "Ejemplo"
+   },
+   {
+    "foto": "f04.jpg",
+    "en": "Te faltan"
+   },
+   {
+    "foto": "f06.jpg",
+    "en": "Ese es"
+   }
+  ],
+  "pantalla": [
+   {
+    "en": "¿Cuánto te",
+    "texto": "¿Cuánto te prestan?",
+    "rojo": false
+   },
+   {
+    "en": "setenta y cinco por ciento,",
+    "texto": "Hasta 75%",
+    "sub": "del menor: precio o tasación"
+   },
+   {
+    "en": "sale cien",
+    "texto": "Precio $100M",
+    "rojo": false
+   },
+   {
+    "en": "lo tasa",
+    "texto": "Tasación $90M",
+    "sub": "se usa la menor",
+    "rojo": false
+   },
+   {
+    "en": "sesenta y siete",
+    "texto": "75% = $67,5M",
+    "sub": "te prestan"
+   },
+   {
+    "en": "Te faltan",
+    "texto": "Te falta $32,5M",
+    "sub": "+ gastos de escritura"
+   },
+   {
+    "en": "tope máximo",
+    "texto": "+ tope máximo",
+    "sub": "según la línea",
+    "rojo": false
+   },
+   {
+    "en": "Comentá",
+    "texto": "Comentá INFO",
+    "sub": "y armamos tu cuenta"
+   }
+  ]
+ },
+ {
+  "slug": "09-firma-conyuge",
+  "area": "propiedades",
+  "voice_id": "2bR6QUAaV8UlgJ7EUZeP",
+  "hook": "Está a tu nombre y no la podés vender.",
+  "tema": "Firma del cónyuge",
+  "fuente": "Código Civil y Comercial, arts. 456 y 470",
+  "voz": [
+   "La casa está a tu nombre. Pero si estás casado, puede que no la puedas vender solo.",
+   "Si es la casa donde vive la familia, hace falta la conformidad por escrito de tu cónyuge, aunque la casa sea solo tuya.",
+   "Y en el régimen de comunidad, el más común, si la compraste durante el matrimonio también la necesitás, aunque no vivan ahí.",
+   "Se llama asentimiento conyugal y lo pide el escribano. Sin eso, la venta se puede anular.",
+   "Si te separaste o estás por hacerlo, consultá antes de poner la casa en venta.",
+   "Guardalo."
+  ],
+  "fotos": [
+   {
+    "foto": "f09.jpg"
+   },
+   {
+    "foto": "f01.jpg",
+    "en": "Si es la casa"
+   },
+   {
+    "foto": "f03.jpg",
+    "en": "Se llama"
+   },
+   {
+    "foto": "f02.jpg",
+    "en": "Si te separaste"
+   }
+  ],
+  "pantalla": [
+   {
+    "en": "a tu nombre",
+    "texto": "A tu nombre",
+    "sub": "no la vendés solo",
+    "rojo": false
+   },
+   {
+    "en": "Si es la casa",
+    "texto": "Vivienda familiar",
+    "sub": "necesita firma del cónyuge"
+   },
+   {
+    "en": "Y en el",
+    "texto": "Comprada en el matrimonio",
+    "sub": "necesita firma del cónyuge",
+    "rojo": false
+   },
+   {
+    "en": "asentimiento",
+    "texto": "Asentimiento conyugal",
+    "sub": "lo pide el escribano"
+   },
+   {
+    "en": "se puede anular",
+    "texto": "Sin firma",
+    "sub": "la venta se puede anular",
+    "rojo": false
+   },
+   {
+    "en": "Si te separaste",
+    "texto": "Consultá antes",
+    "sub": "de poner en venta",
+    "rojo": false
+   },
+   {
+    "en": "Guardalo.",
+    "texto": "Guardalo"
+   }
+  ]
+ },
+ {
+  "slug": "10-comision",
+  "area": "propiedades",
+  "voice_id": "2bR6QUAaV8UlgJ7EUZeP",
+  "hook": "¿Cuánto cobra una inmobiliaria en Córdoba?",
+  "tema": "Comisión en Córdoba",
+  "fuente": "Ley 9445 de Córdoba, arts. 18, 24 y 25",
+  "voz": [
+   "¿Cuánto cobra una inmobiliaria en Córdoba?",
+   "La ley dice que los honorarios se pactan entre las partes. Si no se pactaron, rige una escala.",
+   "En una compraventa: tres por ciento el comprador y tres por ciento el vendedor.",
+   "En un alquiler: cinco por ciento del total del contrato, a cargo del inquilino.",
+   "Y solo puede cobrar un corredor público inmobiliario matriculado. Pedí siempre la matrícula.",
+   "Comentá INFO."
+  ],
+  "fotos": [
+   {
+    "foto": "f10.jpg"
+   },
+   {
+    "foto": "f02.jpg",
+    "en": "En una compraventa"
+   },
+   {
+    "foto": "f06.jpg",
+    "en": "En un alquiler"
+   },
+   {
+    "foto": "f10.jpg",
+    "en": "Y solo"
+   }
+  ],
+  "pantalla": [
+   {
+    "en": "La ley dice",
+    "texto": "Se pacta",
+    "sub": "entre las partes",
+    "rojo": false
+   },
+   {
+    "en": "rige una escala",
+    "texto": "Sin pacto: escala",
+    "sub": "Ley 9445"
+   },
+   {
+    "en": "En una compraventa",
+    "texto": "Comprar: 3% + 3%",
+    "sub": "comprador y vendedor"
+   },
+   {
+    "en": "En un alquiler",
+    "texto": "Alquilar: 5%",
+    "sub": "a cargo del inquilino"
+   },
+   {
+    "en": "Y solo",
+    "texto": "Matrícula CPI",
+    "sub": "solo cobra un matriculado",
+    "rojo": false
+   },
+   {
+    "en": "Comentá",
+    "texto": "Comentá INFO"
    }
   ]
  }

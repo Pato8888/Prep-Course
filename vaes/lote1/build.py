@@ -30,12 +30,12 @@ def voz(spec):
     os.makedirs(CACHE, exist_ok=True)
     key = f"{spec['slug']}-{spec['voice_id']}"
     js = os.path.join(CACHE, key + '.json')
-    texto = ' '.join(spec['voz'])
+    texto = ' '.join(spec['voz']) + f" |speed={spec.get('speed', 1.1)}"
     if os.path.exists(js) and json.load(open(js)).get('texto') == texto:
         d = json.load(open(js))
     else:
-        body = json.dumps({'text': texto, 'model_id': spec.get('model', 'eleven_multilingual_v2'),
-                           'voice_settings': {'stability': 0.5, 'similarity_boost': 0.8, 'style': 0.15,
+        body = json.dumps({'text': texto.split(' |speed=')[0], 'model_id': spec.get('model', 'eleven_multilingual_v2'),
+                           'voice_settings': {'stability': 0.5, 'similarity_boost': 0.8, 'style': 0.15, 'speed': spec.get('speed', 1.1),
                                               'use_speaker_boost': True}}).encode()
         req = urllib.request.Request(
             f"https://api.elevenlabs.io/v1/text-to-speech/{spec['voice_id']}/with-timestamps?output_format=mp3_44100_128",
@@ -170,6 +170,7 @@ def build(spec):
     F_HOOK, F_TEMA = font('Black', 78), font('Bold', 44)
     F_SUB = font('ExtraBold', 64)
     F_BIG, F_MID = font('Black', 112), font('Bold', 58)
+    F_BIG2, F_BIG3 = font('Black', 92), font('Black', 76)
     F_SMALL = font('Medium', 32)
     # foto: tarjeta de 960x600 en y=560
     PX, PY, PW, PH = 60, 560, 960, 560
@@ -220,7 +221,7 @@ def build(spec):
                 d.line((bb[0] - 10, (bb[1] + bb[3]) / 2, bb[2] + 10, (bb[1] + bb[3]) / 2), fill=ROJO, width=12)
                 if e.get('sub'): d.text((W / 2, yb + 60), e['sub'], font=F_MID, fill=ROJO, anchor='mm')
             else:
-                f = F_BIG if d.textlength(e['texto'], font=F_BIG) <= 960 else F_MID
+                f = next((x for x in (F_BIG, F_BIG2, F_BIG3) if d.textlength(e['texto'], font=x) <= 960), F_MID)
                 d.text((W / 2, yb - 30), e['texto'], font=f, fill=ROJO if e.get('rojo', True) else NEGRO, anchor='mm')
                 if e.get('sub'): d.text((W / 2, yb + 60), e['sub'], font=F_MID, fill=NEGRO, anchor='mm')
         # subtítulos alternados: caja roja / texto negro
