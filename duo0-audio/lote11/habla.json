@@ -1,0 +1,195 @@
+[
+ {
+  "slug": "09-amiga-descubri",
+  "prefix": "L11",
+  "music": "jugueton.mp3",
+  "mv_speech": 0.07,
+  "mv_free": 0.8,
+  "segs": [
+   [
+    "V3",
+    "3483.mov",
+    0.4,
+    11.4,
+    true
+   ]
+  ],
+  "subs": [
+   [
+    [
+     [
+      "Amiga, no sabés",
+      "EB60"
+     ],
+     [
+      "lo que descubrí.",
+      "EB60"
+     ]
+    ],
+    0,
+    2.1,
+    1250
+   ],
+   [
+    [
+     [
+      "¿Qué?",
+      "EB68"
+     ]
+    ],
+    2.1,
+    4.2,
+    1250
+   ],
+   [
+    [
+     [
+      "Hay un servicio",
+      "EB60"
+     ],
+     [
+      "que se llama Duo0",
+      "EB60"
+     ]
+    ],
+    4.2,
+    6.8,
+    1250
+   ],
+   [
+    [
+     [
+      "van dos personas",
+      "EB60"
+     ],
+     [
+      "y te limpian la casa",
+      "EB60"
+     ]
+    ],
+    6.8,
+    9.3,
+    1250
+   ],
+   [
+    [
+     [
+      "dos juntas,",
+      "EB60"
+     ],
+     [
+      "en una hora.",
+      "EB60"
+     ]
+    ],
+    9.3,
+    11.4,
+    1250
+   ],
+   [
+    [
+     [
+      "1 hora · 2 personas",
+      "EB60"
+     ],
+     [
+      "$31.000",
+      "EB68"
+     ]
+    ],
+    8.6,
+    11.4,
+    380
+   ]
+  ],
+  "caption": "Mandáselo a tu amiga 👀 Comentá INFO y te paso cómo reservar.\n\nUn Duo0 son 2 personas por 1 hora: $31.000. Vos elegís qué se limpia. De lunes a lunes, de 8 a 20, en Córdoba, Buenos Aires, Mendoza, Santa Fe y Entre Ríos.\n\n#limpieza #limpiezadecasas #duo0"
+ },
+ {
+  "slug": "10-hoy-van",
+  "prefix": "L11",
+  "music": "satisfying.mp3",
+  "mv_speech": 0.08,
+  "mv_free": 0.9,
+  "segs": [
+   [
+    "V3",
+    "3536.mov",
+    12,
+    1.4,
+    false
+   ],
+   [
+    "V3",
+    "3562.mov",
+    14,
+    1.4,
+    false
+   ],
+   [
+    "V3",
+    "3506.mov",
+    6,
+    1.4,
+    false
+   ],
+   [
+    "V3",
+    "3563.mov",
+    20,
+    1.4,
+    false
+   ],
+   [
+    "V3",
+    "3494.mov",
+    0.7,
+    3.9,
+    true
+   ]
+  ],
+  "subs": [
+   [
+    [
+     [
+      "¿Limpieza",
+      "EB68"
+     ],
+     [
+      "para hoy?",
+      "EB68"
+     ]
+    ],
+    0,
+    5.6,
+    380
+   ],
+   [
+    [
+     [
+      "Las pedís hoy",
+      "EB60"
+     ],
+     [
+      "y hoy van.",
+      "EB60"
+     ]
+    ],
+    5.6,
+    7.9,
+    1250
+   ],
+   [
+    [
+     [
+      "De lunes a lunes.",
+      "EB60"
+     ]
+    ],
+    7.9,
+    9.5,
+    1250
+   ]
+  ],
+  "caption": "¿Para hoy? Comentá INFO y te paso cómo reservar.\n\nUn Duo0 son 2 personas por 1 hora: $31.000. Vos elegís qué se limpia. De lunes a lunes, de 8 a 20, en Córdoba, Buenos Aires, Mendoza, Santa Fe y Entre Ríos.\n\n#limpieza #limpiezadecasas #duo0"
+ }
+]
