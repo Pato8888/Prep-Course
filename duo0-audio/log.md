@@ -97,3 +97,4 @@
 | 2026-12-28 19:30 | L7-08 "POV ex historias" (cita) | "POV: tu ex ve tus historias y la casa está impecable" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhglGg3BYg4/ | ver lote10/publicados.json |
 | 2026-12-28 21:00 | L8-08 "Cuenta sábado" (cotidiano) | "Hacé la cuenta: 1 hora de Duo0 o tu sábado entero." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dhgvd48BOuD/ | ver lote10/publicados.json |
 | 2026-12-28 22:30 | L7-07 "Ma familia" (familia) | "Ma, podés esperar a la familia sin limpiar por $31.000" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dhg5t4CxL_j/ | ver lote10/publicados.json |
+| 2026-12-29 09:00 | L8-13 "Vacaciones" (verano) | "Te vas de vacaciones mañana. La casa, así." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhiB4wWv87c/ | ver lote10/publicados.json |
