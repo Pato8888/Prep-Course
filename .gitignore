@@ -5,4 +5,5 @@ package-lock.json
 # Eleventy
 _dist
 _cache
-/_src/localStyles__pycache__/
+/_src/localStyles
+__pycache__/
