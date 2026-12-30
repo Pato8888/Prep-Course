@@ -105,3 +105,4 @@
 | 2026-12-30 15:00 | L11-10 "Hoy van" (formato nuevo: satisfying + chica a cámara) | "¿Limpieza para hoy? / Las pedís hoy y hoy van." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhlP34nuMZ6/ | ver lote11/publicados.json |
 | 2026-12-30 16:30 | L11-08 "Amigos 31" (Año Nuevo) | "Tus amigos se quedan a dormir el 31." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhlaIEQBas1/ | ver lote11/publicados.json |
 | 2026-12-30 18:00 | L11-06 "Lista propósitos" (Año Nuevo) | "Propósitos: gym, ahorrar y ordenar la casa." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhlkZeyM-nH/ | ver lote11/publicados.json |
+| 2026-12-30 19:30 | L11-04 "Crush brindis" (Año Nuevo) | "Tu crush viene a brindar después de las 12." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dhlut6nN_Jz/ | ver lote11/publicados.json |
