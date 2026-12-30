@@ -23,3 +23,4 @@
 | 28/12 | Métricas 72 h: 8 Reels de prueba publicados, 0 a 37 vistas, ningún motor. V10 y V09 vencidos por la caída de Netlify. Ver piloto/v2/metricas-72h.md |
 | 29/12 16:10 | Usuaria: seguir con Reels de prueba. Reprogramados V10 (29/12 20:00) y V09 (30/12 20:00) como prueba, pero frenados (pausada) porque el token de Plenty perdió acceso a la cuenta de IG (GraphMethodException, solo Plenty falla). Falta reconectar en /setup |
 | 30/12 16:45 | Token de Plenty reconectado (puede publicar). Liberados: V10 30/12 20:00 y V09 31/12 11:00, como Reels de prueba. Chequeo programado 30/12 20:15 |
+| 30/12 20:15 | Chequeo: prueba2-V10-sin-chamuyo publicado https://www.instagram.com/reel/DhlyGw4JfiF/ . V09 pendiente 31/12 11:00 |
