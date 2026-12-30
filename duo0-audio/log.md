@@ -102,3 +102,4 @@
 | 2026-12-30 10:30 | L11-09 "Amiga descubrí" (formato nuevo: chicas a cámara) | "Amiga, no sabés lo que descubrí." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dhkw64epFy9/ | ver lote11/publicados.json |
 | 2026-12-30 12:00 | L11-05 "Propósito sábados" (Año Nuevo) | "Propósito 2027: no limpiar más los sábados." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dhk7QfkM7st/ | ver lote11/publicados.json |
 | 2026-12-30 13:30 | L11-03 "Año Nuevo suegros" (Año Nuevo) | "Año Nuevo con tus suegros. En tu casa." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhlFfweRu65/ | ver lote11/publicados.json |
+| 2026-12-30 15:00 | L11-10 "Hoy van" (formato nuevo: satisfying + chica a cámara) | "¿Limpieza para hoy? / Las pedís hoy y hoy van." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhlP34nuMZ6/ | ver lote11/publicados.json |
