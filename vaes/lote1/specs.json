@@ -2,7 +2,7 @@
  {
   "slug": "01-sena",
   "area": "propiedades",
-  "voice_id": "2bR6QUAaV8UlgJ7EUZeP",
+  "voice_id": "kulszILr6ees0ArU8miO",
   "hook": "Dejaste la seña. Ahora te querés bajar.",
   "tema": "La seña",
   "fuente": "Código Civil y Comercial, art. 1059",
@@ -88,7 +88,7 @@
  {
   "slug": "02-irse-antes",
   "area": "administracion",
-  "voice_id": "2bR6QUAaV8UlgJ7EUZeP",
+  "voice_id": "kulszILr6ees0ArU8miO",
   "hook": "Te querés ir del alquiler 10 meses antes.",
   "tema": "Irse antes",
   "fuente": "DNU 70/2023, art. 262 (art. 1221 CCyC)",
@@ -168,7 +168,7 @@
  {
   "slug": "03-escriturar",
   "area": "propiedades",
-  "voice_id": "2bR6QUAaV8UlgJ7EUZeP",
+  "voice_id": "kulszILr6ees0ArU8miO",
   "hook": "Escriturar en Córdoba: la cuenta que nadie te hace.",
   "tema": "Escriturar",
   "fuente": "Ley Impositiva Córdoba 2026, Impuesto de Sellos",
@@ -248,7 +248,7 @@
  {
   "slug": "04-mito-iti",
   "area": "propiedades",
-  "voice_id": "2bR6QUAaV8UlgJ7EUZeP",
+  "voice_id": "kulszILr6ees0ArU8miO",
   "hook": "Si vendés, ¿pagás 1,5%? Ya no.",
   "tema": "Mito o verdad",
   "fuente": "Ley 27.743, art. 67 · ARCA 10/07/2024",
@@ -323,7 +323,7 @@
  {
   "slug": "05-lo-firmarias",
   "area": "administracion",
-  "voice_id": "2bR6QUAaV8UlgJ7EUZeP",
+  "voice_id": "kulszILr6ees0ArU8miO",
   "hook": "¿Lo firmarías?",
   "tema": "¿Lo firmarías?",
   "fuente": "Código Civil y Comercial, art. 1209",
@@ -386,7 +386,7 @@
  {
   "slug": "06-boleto-embargo",
   "area": "propiedades",
-  "voice_id": "2bR6QUAaV8UlgJ7EUZeP",
+  "voice_id": "kulszILr6ees0ArU8miO",
   "hook": "Pagaste el boleto y le embargan la casa al vendedor.",
   "tema": "Boleto y embargo",
   "fuente": "Código Civil y Comercial, arts. 1170 y 1171",
@@ -471,7 +471,7 @@
  {
   "slug": "07-sellos-alquiler",
   "area": "administracion",
-  "voice_id": "2bR6QUAaV8UlgJ7EUZeP",
+  "voice_id": "kulszILr6ees0ArU8miO",
   "hook": "Tu alquiler en Córdoba puede no pagar sellos.",
   "tema": "Sellos del alquiler",
   "fuente": "Rentas Córdoba · Ley Impositiva 2026, art. 45",
@@ -561,7 +561,7 @@
  {
   "slug": "08-banco-75",
   "area": "propiedades",
-  "voice_id": "2bR6QUAaV8UlgJ7EUZeP",
+  "voice_id": "kulszILr6ees0ArU8miO",
   "hook": "El banco te presta el 75%. ¿Y el resto?",
   "tema": "Crédito hipotecario",
   "fuente": "Banco Nación, Créditos Hipotecarios (20/12/2026)",
@@ -638,7 +638,7 @@
  {
   "slug": "09-firma-conyuge",
   "area": "propiedades",
-  "voice_id": "2bR6QUAaV8UlgJ7EUZeP",
+  "voice_id": "kulszILr6ees0ArU8miO",
   "hook": "Está a tu nombre y no la podés vender.",
   "tema": "Firma del cónyuge",
   "fuente": "Código Civil y Comercial, arts. 456 y 470",
@@ -711,7 +711,7 @@
  {
   "slug": "10-comision",
   "area": "propiedades",
-  "voice_id": "2bR6QUAaV8UlgJ7EUZeP",
+  "voice_id": "kulszILr6ees0ArU8miO",
   "hook": "¿Cuánto cobra una inmobiliaria en Córdoba?",
   "tema": "Comisión en Córdoba",
   "fuente": "Ley 9445 de Córdoba, arts. 18, 24 y 25",
