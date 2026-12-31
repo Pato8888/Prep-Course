@@ -107,3 +107,4 @@
 | 2026-12-30 18:00 | L11-06 "Lista propósitos" (Año Nuevo) | "Propósitos: gym, ahorrar y ordenar la casa." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhlkZeyM-nH/ | ver lote11/publicados.json |
 | 2026-12-30 19:30 | L11-04 "Crush brindis" (Año Nuevo) | "Tu crush viene a brindar después de las 12." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dhlut6nN_Jz/ | ver lote11/publicados.json |
 | 2026-12-30 21:00 | L11-07 "Vuelta costa" (verano) | "Volvés de la costa el 3. La casa quedó así." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dhl5BJ_i2VN/ | ver lote11/publicados.json |
+| 2026-12-30 22:30 | L11-02 "1 de enero" (Año Nuevo) | "1 de enero. La casa después del brindis." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhmDTqbSIi3/ | ver lote11/publicados.json |
