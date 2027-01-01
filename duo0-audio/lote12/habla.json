@@ -1,0 +1,195 @@
+[
+ {
+  "slug": "09-inmobiliario",
+  "prefix": "L12",
+  "music": "satisfying.mp3",
+  "mv_speech": 0.07,
+  "mv_free": 0.8,
+  "segs": [
+   [
+    "V3",
+    "3464.mov",
+    1.1,
+    5.9,
+    true
+   ],
+   [
+    "V3",
+    "3537.mov",
+    20,
+    1.3,
+    false
+   ],
+   [
+    "V3",
+    "3547.mov",
+    8,
+    1.3,
+    false
+   ]
+  ],
+  "subs": [
+   [
+    [
+     [
+      "¿Sos inmobiliario?",
+      "EB68"
+     ]
+    ],
+    0,
+    1.4,
+    380
+   ],
+   [
+    [
+     [
+      "Con Duo0 podés limpiar hoy",
+      "EB60"
+     ],
+     [
+      "esa propiedad que tenés",
+      "EB60"
+     ]
+    ],
+    1.4,
+    4.5,
+    1250
+   ],
+   [
+    [
+     [
+      "para entregar",
+      "EB60"
+     ],
+     [
+      "esta tarde.",
+      "EB60"
+     ]
+    ],
+    4.5,
+    5.9,
+    1250
+   ],
+   [
+    [
+     [
+      "Pedila hoy,",
+      "EB60"
+     ],
+     [
+      "limpia hoy.",
+      "EB68"
+     ]
+    ],
+    5.9,
+    8.5,
+    380
+   ]
+  ],
+  "caption": "Si sos inmobiliario, comentá INFO y te paso cómo reservar.\n\nUn Duo0 son 2 personas por 1 hora: $31.000. Lo pedís hoy y dejás la propiedad lista para entregar. De lunes a lunes, de 8 a 20, en Córdoba, Buenos Aires, Mendoza, Santa Fe y Entre Ríos.\n\n#limpieza #inmobiliaria #duo0"
+ },
+ {
+  "slug": "10-arquitecto",
+  "prefix": "L12",
+  "music": "confesion.mp3",
+  "mv_speech": 0.07,
+  "mv_free": 0.8,
+  "segs": [
+   [
+    "V3",
+    "3476.mov",
+    0.9,
+    7.6,
+    true
+   ],
+   [
+    "V3",
+    "3570.mov",
+    10,
+    1.3,
+    false
+   ],
+   [
+    "V3",
+    "3575.mov",
+    16,
+    1.3,
+    false
+   ]
+  ],
+  "subs": [
+   [
+    [
+     [
+      "¿Sos arquitecto?",
+      "EB68"
+     ]
+    ],
+    0,
+    2.5,
+    380
+   ],
+   [
+    [
+     [
+      "Si sos arquitecto,",
+      "EB60"
+     ]
+    ],
+    0,
+    1.5,
+    1250
+   ],
+   [
+    [
+     [
+      "podés cotizar",
+      "EB60"
+     ],
+     [
+      "tu final de obra",
+      "EB60"
+     ],
+     [
+      "en el momento",
+      "EB60"
+     ]
+    ],
+    1.5,
+    5.2,
+    1250
+   ],
+   [
+    [
+     [
+      "y contratarlo",
+      "EB60"
+     ],
+     [
+      "para el día siguiente.",
+      "EB60"
+     ]
+    ],
+    5.2,
+    7.6,
+    1250
+   ],
+   [
+    [
+     [
+      "Final de obra,",
+      "EB60"
+     ],
+     [
+      "mañana mismo.",
+      "EB68"
+     ]
+    ],
+    7.6,
+    10.2,
+    380
+   ]
+  ],
+  "caption": "Si sos arquitecto o constructor, comentá INFO y te paso cómo cotizar tu final de obra.\n\nCotizás en el momento y lo contratás para el día siguiente. De lunes a lunes, de 8 a 20, en Córdoba, Buenos Aires, Mendoza, Santa Fe y Entre Ríos.\n\n#finaldeobra #limpieza #duo0"
+ }
+]
