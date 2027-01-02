@@ -109,3 +109,4 @@
 | 2026-12-30 21:00 | L11-07 "Vuelta costa" (verano) | "Volvés de la costa el 3. La casa quedó así." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dhl5BJ_i2VN/ | ver lote11/publicados.json |
 | 2026-12-30 22:30 | L11-02 "1 de enero" (Año Nuevo) | "1 de enero. La casa después del brindis." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhmDTqbSIi3/ | ver lote11/publicados.json |
 | 2027-01-02 09:00 | L12-01 "Post fiestas" (enero) | "2 de enero. La casa todavía festeja." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhsVBc6P2HZ/ | ver lote12/publicados.json |
+| 2027-01-02 10:30 | L12-09 "Inmobiliario" (formato nuevo: chica a cámara B2B) | "¿Sos inmobiliario?" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhsfR4dslve/ | ver lote12/publicados.json |
