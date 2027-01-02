@@ -110,3 +110,4 @@
 | 2026-12-30 22:30 | L11-02 "1 de enero" (Año Nuevo) | "1 de enero. La casa después del brindis." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhmDTqbSIi3/ | ver lote11/publicados.json |
 | 2027-01-02 09:00 | L12-01 "Post fiestas" (enero) | "2 de enero. La casa todavía festeja." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhsVBc6P2HZ/ | ver lote12/publicados.json |
 | 2027-01-02 10:30 | L12-09 "Inmobiliario" (formato nuevo: chica a cámara B2B) | "¿Sos inmobiliario?" | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/DhsfR4dslve/ | ver lote12/publicados.json |
+| 2027-01-02 12:00 | L12-02 "Primos de la costa" (enero) | "Tus primos vuelven de la costa. Paran en tu casa. Hoy." | Reel de prueba auto · clave INFO | https://www.instagram.com/reel/Dhspn69J0-s/ | ver lote12/publicados.json |
